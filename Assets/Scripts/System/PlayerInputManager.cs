@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -7,6 +8,7 @@ public class PlayerInputManager : MonoBehaviour
     [SerializeField] private GameObject playerPrefab;
     [SerializeField] private Transform[] spawnPoints;
     
+    private HashSet<Gamepad> joinedGamepads = new HashSet<Gamepad>();
     private bool arrowsJoined = false;
     private bool wasdJoined = false;
 
@@ -31,23 +33,22 @@ public class PlayerInputManager : MonoBehaviour
         if (!arrowsJoined && Keyboard.current.rightShiftKey.wasPressedThisFrame)
         {
             var player = PlayerInput.Instantiate(playerPrefab,
-                controlScheme: "Arrows",
+                controlScheme: "ArrowKeys",
                 pairWithDevice: Keyboard.current);
 
             if (spawnPoints.Length > 1)
             {
                 player.transform.position = spawnPoints[1].position;
             }
-            wasdJoined = true;
+            arrowsJoined = true;
         }
 
-        foreach (var gamePad in Gamepad.all)
+        foreach (var gamepad in Gamepad.all)
         {
-            if (gamePad.buttonSouth.wasPressedThisFrame)
+            if (gamepad.buttonSouth.wasPressedThisFrame && !joinedGamepads.Contains(gamepad))
             {
-                PlayerInput.Instantiate(playerPrefab,
-                    controlScheme: "Gamepad",
-                    pairWithDevice: gamePad);
+                PlayerInput.Instantiate(playerPrefab, controlScheme: "Gamepad", pairWithDevice: gamepad);
+                joinedGamepads.Add(gamepad);
             }
         }
 

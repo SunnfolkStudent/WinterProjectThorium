@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -7718233616091575007}
   - component: {fileID: -3886645348023025491}
   - component: {fileID: 6331895700305463972}
-  - component: {fileID: -2480539789428335857}
+  - component: {fileID: 4590765734381029346}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -226,7 +226,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd89ee6d24df36c458898da00ee37343, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
---- !u!114 &-2480539789428335857
+--- !u!114 &4590765734381029346
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -254,35 +254,15 @@ MonoBehaviour:
   - m_PersistentCalls:
       m_Calls: []
     m_ActionId: 7463951e-0c40-48d5-9c41-dcd9ff163f24
-    m_ActionName: 'Gameplay/Move[/XInputControllerWindows/leftStick]'
+    m_ActionName: 'Gameplay/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
   - m_PersistentCalls:
       m_Calls: []
-    m_ActionId: cca5d4c1-d164-4461-9f91-792bdacf0979
-    m_ActionName: 'Gameplay/Jump[/XInputControllerWindows/buttonSouth,/Keyboard/space,/Keyboard/numpad1]'
+    m_ActionId: 663025e2-dace-4aa9-945d-c9f28096e757
+    m_ActionName: 'Gameplay/Interact[/Keyboard/space,/Keyboard/rightCtrl]'
   - m_PersistentCalls:
       m_Calls: []
-    m_ActionId: f7a37d4f-3c09-4907-84d9-40c77741dd4c
-    m_ActionName: 'Gameplay/Attack[/XInputControllerWindows/buttonWest,/Mouse/leftButton,/Keyboard/numpad0]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: a8db2567-c526-4d72-84e9-7d1e921a9c21
-    m_ActionName: 'Gameplay/Interact[/XInputControllerWindows/buttonNorth,/Keyboard/f,/Keyboard/numpad3]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 457022cb-a04e-45dc-9565-add0ed45fb43
-    m_ActionName: 'Gameplay/Up[/Keyboard/w,/Keyboard/upArrow]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 4ba956e8-f220-4d0c-b36b-bb631fc1c2a6
-    m_ActionName: 'Gameplay/Down[/Keyboard/s,/Keyboard/downArrow]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 2c2aaefe-d15b-40d1-b231-e5019918b0df
-    m_ActionName: 'Gameplay/Left[/Keyboard/a,/Keyboard/leftArrow]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 803177ce-3c76-4a90-b63a-a452aadf4fe7
-    m_ActionName: 'Gameplay/Right[/Keyboard/d,/Keyboard/rightArrow]'
+    m_ActionId: 2fe58ef1-f961-4f21-85bd-44c99def7b48
+    m_ActionName: 'Gameplay/Attack[/Keyboard/space,/Keyboard/rightCtrl]'
   m_NeverAutoSwitchControlSchemes: 1
   m_DefaultControlScheme: 
   m_DefaultActionMap: Gameplay
