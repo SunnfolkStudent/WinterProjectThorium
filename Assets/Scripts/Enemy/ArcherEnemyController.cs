@@ -22,7 +22,7 @@ public class ArcherEnemyController : MonoBehaviour
     [SerializeField] private float fleeRange = 4f;
 
     [Header("Attack")] 
-    [SerializeField] private float attackInterval = 2f;
+    [SerializeField] private float attackInterval;
     private float _attackIntervalCounter;
     private bool _isDead;
     public GameObject archerProjectile;
@@ -126,9 +126,15 @@ public class ArcherEnemyController : MonoBehaviour
         {
             _attackIntervalCounter = Time.time + attackInterval;
             
-            Instantiate(archerProjectile, transform.position, Quaternion.identity);
-            archerProjectile.TryGetComponent(out Rigidbody2D PRB);
+            var projectileClone = Instantiate(archerProjectile, transform.position, Quaternion.identity);
+            
+            projectileClone.TryGetComponent(out Rigidbody2D PRB);
             PRB.linearVelocity = _playerDirection * projectileSpeed;
+            
+            var angle = Mathf.Atan2(_playerDirection.y, _playerDirection.x) * Mathf.Rad2Deg;
+            PRB.transform.rotation = Quaternion.Euler(0, 0, angle);
+            
+            Destroy(projectileClone, 4f);
         }
         
         

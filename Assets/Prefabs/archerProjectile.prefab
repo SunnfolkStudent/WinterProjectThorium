@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 9171396611418007318}
   - component: {fileID: 1083783471288426107}
   - component: {fileID: 8561838709606660394}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: archerProjectile
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -100,7 +100,7 @@ CircleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 719703045242365937}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
