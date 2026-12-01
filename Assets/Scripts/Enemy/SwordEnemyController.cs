@@ -106,6 +106,7 @@ public class SwordEnemyController : MonoBehaviour
         {
             _state = States.Attack;
             _agent.speed = attackMoveSpeed;
+        
         }
 
         #endregion
