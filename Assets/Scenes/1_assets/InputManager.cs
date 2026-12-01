@@ -11,7 +11,7 @@ public class InputManager : MonoBehaviour
 {
     #region Variables
 
-    public MultiplayerInput MultiplayerInput { get; set; }
+    /*public MultiplayerInput MultiplayerInput { get; set; }*/
     private MultiplayerInput _inputSystemActions;
     
     public InputUser CurrentPlayer { get; set; }
@@ -29,11 +29,16 @@ public class InputManager : MonoBehaviour
     
     private void Awake()
     {
-        _inputSystemActions = MultiplayerInput;
+        _inputSystemActions =  new MultiplayerInput();
         var listenForUnpairedDeviceActivity = InputUser.listenForUnpairedDeviceActivity;
     }
 
     private void Start() => LookDirection = Vector2.right;
+
+    private void OnEnable()
+    {
+        _inputSystemActions.Enable();
+    }
 
     private void Update()
     {
@@ -61,41 +66,41 @@ public class InputManager : MonoBehaviour
     {
         #region Horizontal and Vertical Movement
         
-        _DIR8[0] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone ||
-                   MultiplayerInput.Gameplay.Left.IsPressed(); 
+        _DIR8[0] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone ||
+                   _inputSystemActions.Gameplay.Left.IsPressed(); 
         
-        _DIR8[1] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone ||
-                   MultiplayerInput.Gameplay.Right.IsPressed(); 
+        _DIR8[1] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone ||
+                   _inputSystemActions.Gameplay.Right.IsPressed(); 
         
-        _DIR8[2] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone ||
-                   MultiplayerInput.Gameplay.Up.IsPressed(); 
+        _DIR8[2] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone ||
+                   _inputSystemActions.Gameplay.Up.IsPressed(); 
         
-        _DIR8[3] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone ||
-                   MultiplayerInput.Gameplay.Down.IsPressed(); 
+        _DIR8[3] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone ||
+                   _inputSystemActions.Gameplay.Down.IsPressed(); 
         
         #endregion
 
         #region Diagonal Movement
         
-        _DIR8[4] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
-                   MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
-                   MultiplayerInput.Gameplay.Left.IsPressed() && 
-                   MultiplayerInput.Gameplay.Up.IsPressed();
+        _DIR8[4] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
+                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
+                   _inputSystemActions.Gameplay.Left.IsPressed() && 
+                   _inputSystemActions.Gameplay.Up.IsPressed();
         
-        _DIR8[5] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
-                   MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
-                   MultiplayerInput.Gameplay.Right.IsPressed() && 
-                   MultiplayerInput.Gameplay.Up.IsPressed();
+        _DIR8[5] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
+                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
+                   _inputSystemActions.Gameplay.Right.IsPressed() && 
+                   _inputSystemActions.Gameplay.Up.IsPressed();
         
-        _DIR8[6] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
-                   MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
-                   MultiplayerInput.Gameplay.Left.IsPressed() && 
-                   MultiplayerInput.Gameplay.Down.IsPressed();
+        _DIR8[6] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
+                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
+                   _inputSystemActions.Gameplay.Left.IsPressed() && 
+                   _inputSystemActions.Gameplay.Down.IsPressed();
         
-        _DIR8[7] = MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
-                   MultiplayerInput.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
-                   MultiplayerInput.Gameplay.Right.IsPressed() && 
-                   MultiplayerInput.Gameplay.Down.IsPressed();
+        _DIR8[7] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
+                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone ||
+                   _inputSystemActions.Gameplay.Right.IsPressed() && 
+                   _inputSystemActions.Gameplay.Down.IsPressed();
         #endregion
 
         for (int i = 0; i < _DIR8.Length; i++)
