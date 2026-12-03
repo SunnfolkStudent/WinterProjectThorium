@@ -1122,7 +1122,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3639073535640943927, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.8415
+      value: 2.119014
       objectReference: {fileID: 0}
     - target: {fileID: 3639073535640943927, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalScale.z
@@ -1130,7 +1130,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3639073535640943927, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.41
+      value: -1.6075
       objectReference: {fileID: 0}
     - target: {fileID: 4052714156048768585, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_Name
@@ -1149,12 +1149,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 678202836208538271}
     - target: {fileID: 4257932474325592425, guid: dc6c8730d8966a940913f814b0652511, type: 3}
+      propertyPath: atkDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4257932474325592425, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: attackRange
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4257932474325592425, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: attackInterval
-      value: 0.6
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4257932474325592425, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: attackMoveSpeed
