@@ -42,7 +42,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639317323979374696
+  lastModified: 639318937210583921
   FileSizes: []
   Exists: 1
 --- !u!114 &-1066315897543576391
@@ -60,7 +60,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639317323979395072
+  lastModified: 639318937210608329
   FileSizes:
   - Name: 
     Value: 836
@@ -89,10 +89,12 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639317323979395072
+  cacheTime: 639318937210608329
   SerializableEventsDict:
-  - key: event:/Players/Buck/Tail_Swipe
+  - key: event:/Dragons/Buck/Tail_Swipe
     index: 0
+  - key: event:/Dragons/Buck/Headbutt
+    index: 1
 --- !u!114 &4340764220166584593
 MonoBehaviour:
   m_ObjectHideFlags: 0
