@@ -7,6 +7,7 @@ public class PlayerController : MonoBehaviour
     private PlayerAttack _attack;
     private InputManager _input;
     private Vector2 movementInput;
+    private PlayerAnimation _playerAnimation;
     
     
 
@@ -15,11 +16,13 @@ public class PlayerController : MonoBehaviour
         _movement = GetComponent<PlayerMovement>();
         _attack = GetComponent<PlayerAttack>(); 
         _input = GetComponent<InputManager>();
+        _playerAnimation = GetComponent<PlayerAnimation>();
     }
 
     private void Update()
     {
-        _attack.UpdateAttack(_input.AttackPressed, _input.LookDirection); 
+        _attack.UpdateAttack(_input.AttackPressed, _input.LookDirection);
+        _playerAnimation.UpdateAnimation(_input.MoveDirection, _input.AttackPressed);
     }
 
     private void FixedUpdate()
