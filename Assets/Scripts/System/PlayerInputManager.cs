@@ -9,9 +9,11 @@ public class PlayerInputManager : MonoBehaviour
     [SerializeField] private Transform[] spawnPoints;
     
     private HashSet<Gamepad> joinedGamepads = new HashSet<Gamepad>();
-    private bool arrowsJoined = false;
-    private bool wasdJoined = false;
+    public bool arrowsJoined = false;
+    public bool wasdJoined = false;
 
+    private PlayerInputManager _input;
+    public List<GameObject> players;
 
     private void Update()
     {
@@ -20,9 +22,12 @@ public class PlayerInputManager : MonoBehaviour
         if (!wasdJoined && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             var player = PlayerInput.Instantiate(playerPrefab,
-                controlScheme: "WASD",
+                controlScheme: "Keyboard&Mouse",
                 pairWithDevice: Keyboard.current);
-
+            players.Add(player.gameObject);
+            
+           // print("asdasd");
+            
             if (spawnPoints.Length > 0)
             {
                 player.transform.position = spawnPoints[0].position;
@@ -35,7 +40,7 @@ public class PlayerInputManager : MonoBehaviour
             var player = PlayerInput.Instantiate(playerPrefab,
                 controlScheme: "ArrowKeys",
                 pairWithDevice: Keyboard.current);
-
+            players.Add(player.gameObject);
             if (spawnPoints.Length > 1)
             {
                 player.transform.position = spawnPoints[1].position;
@@ -47,8 +52,9 @@ public class PlayerInputManager : MonoBehaviour
         {
             if (gamepad.buttonSouth.wasPressedThisFrame && !joinedGamepads.Contains(gamepad))
             {
-                PlayerInput.Instantiate(playerPrefab, controlScheme: "Gamepad", pairWithDevice: gamepad);
+                var player = PlayerInput.Instantiate(playerPrefab, controlScheme: "Gamepad", pairWithDevice: gamepad);
                 joinedGamepads.Add(gamepad);
+                players.Add(player.gameObject);
             }
         }
 
