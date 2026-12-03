@@ -11,6 +11,7 @@ public class PlayerController : MonoBehaviour
     private InputManager _input;
     private Vector2 movementInput;
     
+    
 
     private void Start()
     {

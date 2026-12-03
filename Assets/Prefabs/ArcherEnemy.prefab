@@ -170,12 +170,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46cdc4f860e545549a8a1c1d81584bb4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcherEnemyController
-  _target: {fileID: 0}
+  _target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
   _canMove: 1
   followRange: 8
   attackRange: 6
   fleeRange: 2
-  attackInterval: 0
+  attackInterval: 2
+  archerProjectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}
+  projectileSpeed: 4
   _state: 0
   hasLineOfSight: 0
 --- !u!195 &4338961455315717699

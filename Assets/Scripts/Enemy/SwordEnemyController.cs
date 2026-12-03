@@ -126,8 +126,8 @@ public class SwordEnemyController : MonoBehaviour
 
         if (_attackIntervalCounter < Time.time)
         {
-            enemySwordAttackDuration = ESDurationReset;
             Attack();
+            enemySwordAttackDuration = ESDurationReset;
             _attackIntervalCounter = Time.time + attackInterval;
         }
 
@@ -149,7 +149,6 @@ public class SwordEnemyController : MonoBehaviour
                 enemySwordAttackDuration  -= Time.deltaTime;
                 return;
             }
-
             enemySwordAttack.SetActive(false);
             
         }
