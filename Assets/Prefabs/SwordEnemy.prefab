@@ -190,7 +190,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!195 &4663137740136284303
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -233,10 +233,9 @@ MonoBehaviour:
   attackMoveSpeed: 0.9
   followRange: 8
   attackRange: 3
-  attackInterval: 5
+  atkDuration: 0.3
   enemySwordAim: {fileID: 2079639340527520669}
   enemySwordAttack: {fileID: 9215736977859889307}
-  enemySwordAttackDuration: 0.5
   _state: 0
   hasLineOfSight: 0
 --- !u!1 &9215736977859889307

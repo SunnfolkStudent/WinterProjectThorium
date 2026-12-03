@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -17,7 +16,7 @@ public class PlayerInputManager : MonoBehaviour
 
     private void Update()
     {
-        if (Keyboard.current == null) return;
+        /*if (Keyboard.current == null) return;
         
         if (!wasdJoined && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
@@ -56,7 +55,7 @@ public class PlayerInputManager : MonoBehaviour
                 joinedGamepads.Add(gamepad);
                 players.Add(player.gameObject);
             }
-        }
+        }*/
 
         
     }

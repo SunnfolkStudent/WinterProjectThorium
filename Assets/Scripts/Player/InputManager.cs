@@ -10,9 +10,6 @@ public class InputManager : MonoBehaviour
 
     private Vector2 InputMoveDirection;
     
-   // public InputUser CurrentPlayer { get; set; }
-   // private InputUser _p1; 
-   // private InputUser _p2;
     public bool activeP1 = false;
     public bool activeP2 = false; 
     
@@ -38,12 +35,6 @@ public class InputManager : MonoBehaviour
 
     #endregion
     
-    private void Awake()
-    {
-       // _inputSystemActions =  new MultiplayerInput();
-       // var listenForUnpairedDeviceActivity = InputUser.listenForUnpairedDeviceActivity;
-    }
-
     private void Start() => LookDirection = Vector2.right;
 
   
@@ -71,41 +62,29 @@ public class InputManager : MonoBehaviour
     {
         #region Horizontal and Vertical Movement
         
-        _DIR8[0] = InputMoveDirection.x < -_stickDeadzone /*||
-                   _inputSystemActions.Gameplay.Left.IsPressed()*/; 
+        _DIR8[0] = InputMoveDirection.x < -_stickDeadzone; 
         
-        _DIR8[1] = InputMoveDirection.x > _stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Right.IsPressed()*/; 
+        _DIR8[1] = InputMoveDirection.x > _stickDeadzone; 
         
-        _DIR8[2] = InputMoveDirection.y > _stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Up.IsPressed()*/; 
+        _DIR8[2] = InputMoveDirection.y > _stickDeadzone; 
         
-        _DIR8[3] = InputMoveDirection.y < -_stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Down.IsPressed()*/; 
+        _DIR8[3] = InputMoveDirection.y < -_stickDeadzone; 
         
         #endregion
 
         #region Diagonal Movement
         
         _DIR8[4] = InputMoveDirection.x < -_stickDeadzone && 
-                   InputMoveDirection.y > _stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Left.IsPressed() &&
-                   _inputSystemActions.Gameplay.Up.IsPressed()*/;
+                   InputMoveDirection.y > _stickDeadzone;
         
         _DIR8[5] = InputMoveDirection.x > _stickDeadzone && 
-                   InputMoveDirection.y > _stickDeadzone /*||
-                    /*_inputSystemActions.Gameplay.Right.IsPressed() &&
-                    _inputSystemActions.Gameplay.Up.IsPressed()*/;
+                   InputMoveDirection.y > _stickDeadzone;
         
         _DIR8[6] =InputMoveDirection.x < -_stickDeadzone && 
-                  InputMoveDirection.y < -_stickDeadzone /*||
-                  /*_inputSystemActions.Gameplay.Left.IsPressed() &&
-                  _inputSystemActions.Gameplay.Down.IsPressed()*/;
+                  InputMoveDirection.y < -_stickDeadzone;
         
         _DIR8[7] = InputMoveDirection.x > _stickDeadzone && 
-                   InputMoveDirection.y < -_stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Right.IsPressed() &&
-                   _inputSystemActions.Gameplay.Down.IsPressed()*/;
+                   InputMoveDirection.y < -_stickDeadzone;
         #endregion
 
         for (int i = 0; i < _DIR8.Length; i++)
@@ -124,60 +103,4 @@ public class InputManager : MonoBehaviour
 
     #endregion
     
-    /*#region controller-binding
-
-    private void FixedUpdate()
-    {
-        // binds controller to a player; 
-        if (Gamepad.current.startButton.wasPressedThisFrame)
-        {
-            InputUser.PerformPairingWithDevice(Gamepad.current);
-            UserJoins();
-        }
-        // binds keyboard to a player; 
-        else if (Keyboard.current.spaceKey.wasPressedThisFrame)
-        {
-            InputUser.PerformPairingWithDevice(Keyboard.current);
-            UserJoins();
-        }
-    }
-
-    #endregion
-
-    #region user-joining logic
-
-    private void UserJoins()
-    {
-        // if neither p1 nor p2 are active, p1 activates; 
-        if (!activeP1 && !activeP2)
-        {
-            CurrentPlayer = _p1;
-            print("player 1 joined");
-        }
-        // if p1 is active, p2 activates; 
-        else if (activeP1)
-        {
-            CurrentPlayer = _p2;
-            print("player 2 joined");
-        }
-        // if p2 is active, p1 activates; 
-        else if (activeP2)
-        {
-            CurrentPlayer = _p1; 
-            print("player 1 joined");   
-        }
-        // if both p1 and p2 are active, nothing will happen; 
-        else if (activeP1 && activeP2)
-        {
-            print("both players are active");
-        }
-    }
-
-    #endregion*/
-
-
-    private void OnDisable()
-    {
-      //  _inputSystemActions.Disable(); 
-    }
 }
