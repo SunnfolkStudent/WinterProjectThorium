@@ -1,21 +1,18 @@
-using System;
 using System.Collections.Generic;
 using System.Linq;
-using Unity.Multiplayer.PlayMode;
-using Unity.Services.Lobbies.Models;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.Users;
+
 
 public class InputManager : MonoBehaviour
 {
     #region Variables
 
-    private MultiplayerInput _inputSystemActions;
+    private Vector2 InputMoveDirection;
     
-    public InputUser CurrentPlayer { get; set; }
-    private InputUser _p1; 
-    private InputUser _p2;
+   // public InputUser CurrentPlayer { get; set; }
+   // private InputUser _p1; 
+   // private InputUser _p2;
     public bool activeP1 = false;
     public bool activeP2 = false; 
     
@@ -24,28 +21,37 @@ public class InputManager : MonoBehaviour
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
 
+    public void OnMove(InputAction.CallbackContext context)
+    {
+        InputMoveDirection = context.ReadValue<Vector2>();
+    }
+
+    public void OnInteract(InputAction.CallbackContext context)
+    {
+        InteractPressed = context.action.triggered;
+    }
+
+    public void OnAttack(InputAction.CallbackContext context)
+    {
+        AttackPressed = context.action.triggered;
+    }
+
     #endregion
     
     private void Awake()
     {
-        _inputSystemActions =  new MultiplayerInput();
-        var listenForUnpairedDeviceActivity = InputUser.listenForUnpairedDeviceActivity;
+       // _inputSystemActions =  new MultiplayerInput();
+       // var listenForUnpairedDeviceActivity = InputUser.listenForUnpairedDeviceActivity;
     }
 
     private void Start() => LookDirection = Vector2.right;
 
-    private void OnEnable()
-    {
-        _inputSystemActions.Enable();
-    }
+  
 
     private void Update()
     {
         MoveDirection = SetMoveDirection();
         if (MoveDirection != Vector2.zero) LookDirection = MoveDirection; 
-        
-        InteractPressed = _inputSystemActions.Gameplay.Interact.WasPressedThisFrame();
-        AttackPressed = _inputSystemActions.Gameplay.Attack.WasPressedThisFrame(); 
     }
 
     #region 8 DIR Movement
@@ -65,40 +71,40 @@ public class InputManager : MonoBehaviour
     {
         #region Horizontal and Vertical Movement
         
-        _DIR8[0] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone /*||
+        _DIR8[0] = InputMoveDirection.x < -_stickDeadzone /*||
                    _inputSystemActions.Gameplay.Left.IsPressed()*/; 
         
-        _DIR8[1] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x > _stickDeadzone /*||
+        _DIR8[1] = InputMoveDirection.x > _stickDeadzone /*||
                    /*_inputSystemActions.Gameplay.Right.IsPressed()*/; 
         
-        _DIR8[2] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone /*||
+        _DIR8[2] = InputMoveDirection.y > _stickDeadzone /*||
                    /*_inputSystemActions.Gameplay.Up.IsPressed()*/; 
         
-        _DIR8[3] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone /*||
+        _DIR8[3] = InputMoveDirection.y < -_stickDeadzone /*||
                    /*_inputSystemActions.Gameplay.Down.IsPressed()*/; 
         
         #endregion
 
         #region Diagonal Movement
         
-        _DIR8[4] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
-                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Left.IsPressed() && 
+        _DIR8[4] = InputMoveDirection.x < -_stickDeadzone && 
+                   InputMoveDirection.y > _stickDeadzone /*||
+                   /*_inputSystemActions.Gameplay.Left.IsPressed() &&
                    _inputSystemActions.Gameplay.Up.IsPressed()*/;
         
-        _DIR8[5] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x > _stickDeadzone && 
-                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y > _stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Right.IsPressed() && 
-                   _inputSystemActions.Gameplay.Up.IsPressed()*/;
+        _DIR8[5] = InputMoveDirection.x > _stickDeadzone && 
+                   InputMoveDirection.y > _stickDeadzone /*||
+                    /*_inputSystemActions.Gameplay.Right.IsPressed() &&
+                    _inputSystemActions.Gameplay.Up.IsPressed()*/;
         
-        _DIR8[6] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x < -_stickDeadzone && 
-                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Left.IsPressed() && 
-                   _inputSystemActions.Gameplay.Down.IsPressed()*/;
+        _DIR8[6] =InputMoveDirection.x < -_stickDeadzone && 
+                  InputMoveDirection.y < -_stickDeadzone /*||
+                  /*_inputSystemActions.Gameplay.Left.IsPressed() &&
+                  _inputSystemActions.Gameplay.Down.IsPressed()*/;
         
-        _DIR8[7] = _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().x > _stickDeadzone && 
-                   _inputSystemActions.Gameplay.Move.ReadValue<Vector2>().y < -_stickDeadzone /*||
-                   /*_inputSystemActions.Gameplay.Right.IsPressed() && 
+        _DIR8[7] = InputMoveDirection.x > _stickDeadzone && 
+                   InputMoveDirection.y < -_stickDeadzone /*||
+                   /*_inputSystemActions.Gameplay.Right.IsPressed() &&
                    _inputSystemActions.Gameplay.Down.IsPressed()*/;
         #endregion
 
@@ -172,6 +178,6 @@ public class InputManager : MonoBehaviour
 
     private void OnDisable()
     {
-        _inputSystemActions.Disable(); 
+      //  _inputSystemActions.Disable(); 
     }
 }
