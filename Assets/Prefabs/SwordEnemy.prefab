@@ -225,7 +225,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ef2dcafbf6b8c040a2bb23b2160c5dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwordEnemyController
-  _target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
+  target1: {fileID: 0}
+  target2: {fileID: 0}
+  targetTrue: {fileID: 0}
   _canMove: 1
   moveSpeed: 1.8
   attackMoveSpeed: 0.9

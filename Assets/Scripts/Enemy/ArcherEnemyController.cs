@@ -7,7 +7,9 @@ public class ArcherEnemyController : MonoBehaviour
     #region VARIABLES
     
     [Header("Targets")]
-    public Transform _target; // MUST have a trigger box that covers its centre
+    public Transform target1; // MUST have a trigger box that covers its centre
+    public Transform target2;
+    [SerializeField] private Transform targetTrue;
     
     [Header("Movement")]
     private Vector2 _velocity = Vector2.zero;
@@ -79,9 +81,18 @@ public class ArcherEnemyController : MonoBehaviour
             default:
                 throw new ArgumentOutOfRangeException();
         }
+
+        if (Vector2.Distance(target1.position, transform.position) > Vector2.Distance(target2.position, transform.position))
+        {
+            targetTrue = target2;
+        }
+        else
+        {
+            targetTrue = target1;
+        }
         
-        _playerDirection = _target.position - transform.position;
-        _distance = Vector2.Distance(transform.position, _target.position);
+        _playerDirection = targetTrue.position - transform.position;
+        _distance = Vector2.Distance(transform.position, targetTrue.position);
         _trueDir = _playerDirection / _distance;
         // ReSharper disable once Unity.PreferNonAllocApi
         
@@ -102,16 +113,16 @@ public class ArcherEnemyController : MonoBehaviour
     #region STATE-FUNCTIONS
     private void FollowState()
     {
-        SetMovement(_target.position);
+        SetMovement(targetTrue.position);
 
         #region SET-STATE
        
-        if (_hit && (Vector2.Distance(_target.position, transform.position) < attackRange && hasLineOfSight))
+        if (_hit && (Vector2.Distance(targetTrue.position, transform.position) < attackRange && hasLineOfSight))
         {
             _agent.enabled = false;
             _state = States.Attack;
         }
-        else if (Vector2.Distance(_target.position, transform.position) < fleeRange)
+        else if (Vector2.Distance(targetTrue.position, transform.position) < fleeRange)
         {
             _agent.enabled = true;
             _state = States.Flee;
@@ -139,12 +150,12 @@ public class ArcherEnemyController : MonoBehaviour
         
         
         #region SET-STATE
-        if (Vector2.Distance(_target.position, transform.position) > followRange || !hasLineOfSight)
+        if (Vector2.Distance(targetTrue.position, transform.position) > followRange || !hasLineOfSight)
         {
             _agent.enabled = true;
             _state = States.Follow;
         }
-        else if (Vector2.Distance(_target.position, transform.position) < fleeRange)
+        else if (Vector2.Distance(targetTrue.position, transform.position) < fleeRange)
         {
             _agent.enabled = true;
             _state = States.Flee;
@@ -156,19 +167,19 @@ public class ArcherEnemyController : MonoBehaviour
 
     private void FleeState()
     {
-        Vector3 direction = transform.position - _target.position;
+        Vector3 direction = transform.position - targetTrue.position;
         Vector3 newPosition = transform.position + direction;
         
         SetMovement(newPosition);
 
         #region SET-STATE
         
-        if (Vector2.Distance(_target.position, transform.position) > attackRange)
+        if (Vector2.Distance(targetTrue.position, transform.position) > attackRange)
         {
             _agent.enabled = false;
             _state = States.Attack;
         }
-        else if (Vector2.Distance(_target.position, transform.position) > followRange)
+        else if (Vector2.Distance(targetTrue.position, transform.position) > followRange)
         {
             _agent.enabled = true;
             _state = States.Follow;
@@ -178,7 +189,7 @@ public class ArcherEnemyController : MonoBehaviour
 
     private void IdleState()
     {
-        if (Vector2.Distance(_target.position, transform.position) < followRange)
+        if (Vector2.Distance(targetTrue.position, transform.position) < followRange)
         {
             _state = States.Follow;
             _agent.enabled = true;
