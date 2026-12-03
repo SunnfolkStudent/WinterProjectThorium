@@ -1,7 +1,4 @@
-using System;
-using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(PlayerMovement), typeof(InputManager), typeof(PlayerAttack))]
 public class PlayerController : MonoBehaviour

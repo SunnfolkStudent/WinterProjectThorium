@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -27,13 +28,14 @@ public class SwordEnemyController : MonoBehaviour
     
 
     [Header("Attack")] 
+    [SerializeField] private float atkDuration;
     [SerializeField] private float attackInterval;
     private float _attackIntervalCounter;
+    private float atkTimer;
     private bool _isDead;
     public Transform enemySwordAim;
     public GameObject enemySwordAttack;
-    public float enemySwordAttackDuration;
-    private float ESDurationReset;
+    private bool isAttacking;
     
     #endregion
 
@@ -49,7 +51,7 @@ public class SwordEnemyController : MonoBehaviour
     {
         _agent = GetComponent<NavMeshAgent>();
         _state = States.Idle;
-        ESDurationReset = enemySwordAttackDuration;
+       
     }
     private void OnEnable()
     {
@@ -125,7 +127,9 @@ public class SwordEnemyController : MonoBehaviour
         {
             _state = States.Attack;
             _agent.speed = attackMoveSpeed;
-        
+            isAttacking = true;
+            
+
         }
 
         #endregion
@@ -137,10 +141,10 @@ public class SwordEnemyController : MonoBehaviour
 
         if (_attackIntervalCounter < Time.time)
         {
-            Attack();
-            enemySwordAttackDuration = ESDurationReset;
             _attackIntervalCounter = Time.time + attackInterval;
+            StartCoroutine(Attack());
         }
+
 
         #region SET-STATE
         
@@ -148,24 +152,38 @@ public class SwordEnemyController : MonoBehaviour
         {
             _state = States.Follow;
             _agent.speed = moveSpeed;
+            StopCoroutine(Attack());
         }
-
-        return;
         
-        void Attack()
-        {
-            if (enemySwordAttackDuration >= 0)
-            {
-                enemySwordAttack.SetActive(true);
-                enemySwordAttackDuration  -= Time.deltaTime;
-                return;
-            }
-            enemySwordAttack.SetActive(false);
-            
-        }
-
         #endregion
     }
+
+    /*private void OnAttack()
+    {
+        if (!isAttacking)
+        {
+            enemySwordAttack.SetActive(true);
+            isAttacking = true;
+            atkCD = true;
+            //Animation
+            
+        }
+    }*/
+
+    /*private void CheckMeleeTimer()
+    {
+        if (isAttacking)
+        {
+            atkTimer += Time.deltaTime;
+            if (atkTimer >= atkDuration)
+            {
+                atkTimer = 0;
+                isAttacking = false;
+                atkCD = false;
+                enemySwordAttack.SetActive(false);
+            }
+        }
+    }*/
     
 
     private void IdleState()
@@ -175,9 +193,18 @@ public class SwordEnemyController : MonoBehaviour
             _state = States.Follow;
             _agent.enabled = true;
         }
+        
     }
     
     #endregion
+
+    private IEnumerator Attack()
+    {
+            enemySwordAttack.SetActive(true);
+            yield return new WaitForSeconds(atkDuration);
+            enemySwordAttack.SetActive(false);
+            
+    }
 
     private void SetMovement(Vector3 target)
     {
