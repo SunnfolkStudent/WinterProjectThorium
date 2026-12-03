@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Tester(Jonas).unity
+    guid: 31b3d5255a45fba478f74c715604d52d
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 8ef766b03b7ab284e9ec8b28ca6f81ce, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3a407f5e8ce38784ea6ec770b1b7bc10, type: 3}
