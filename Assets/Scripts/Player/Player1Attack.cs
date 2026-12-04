@@ -3,47 +3,20 @@ using UnityEngine;
 
 public class Player1Attack : MonoBehaviour
 {
-    public GameObject projectile; 
-    public float projectileSpeed;
-    public float spawnTime;
-    private float _spawnTimeCounter;
-    private Vector2 _spawnPosition; 
+
+    public GameObject player1HeavyAttack;
+    public GameObject player1LightAttack;
     
-    private Transform _transform;
-    private void  Awake() =>  _transform = GetComponent<Transform>();
+    private bool isAttacking = false;
+    public float atkTimer;
+    public float heavyAttackTimer;
+    public float lightAttackTimer;
+    
+    
 
-    public void UpdateAttack(bool attackPressed, Vector2 moveDirection)
+    public void UpdateAttack(bool attackPressed)
     {
-        if (!(Time.time > _spawnTimeCounter)) return;
-        if (!attackPressed) return; 
-        StartCoroutine(FireDelay(moveDirection));
         
-        IEnumerator FireDelay(Vector2 direction)
-        {
-            yield return new WaitForSeconds(0.17f); 
-            var projectileClone = Instantiate(projectile, 
-                UpdateSpawnPosition(), Quaternion.identity);
 
-            projectileClone.TryGetComponent(out Rigidbody2D cloneRB); 
-            cloneRB.linearVelocity = direction * projectileSpeed;
-            
-            var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-            cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle);
-
-            _spawnTimeCounter = Time.time + spawnTime;
-            Destroy(projectileClone, 4f); 
-        }
-
-        Vector2 UpdateSpawnPosition()
-        {
-            _spawnPosition.x = _transform.localPosition.x + (moveDirection.x / 2); 
-            _spawnPosition.y = _transform.localPosition.y + (moveDirection.y / 2);
-
-            if (_spawnPosition == Vector2.zero)
-            {
-                _spawnPosition.x = _transform.localPosition.x + 0.5f; 
-            }
-            return _spawnPosition;
-        }
     }
 }

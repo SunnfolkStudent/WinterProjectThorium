@@ -45,11 +45,11 @@ GameObject:
   - component: {fileID: 2996261599137729340}
   - component: {fileID: 1209544850132980499}
   - component: {fileID: 8354041111623960331}
-  - component: {fileID: 8691592839291532648}
-  - component: {fileID: 2994246194883431017}
   - component: {fileID: 6767017349541207821}
   - component: {fileID: 3249913307399455932}
+  - component: {fileID: 789295161585108386}
   - component: {fileID: 6191058035428083925}
+  - component: {fileID: 6256439347373595007}
   m_Layer: 0
   m_Name: Player2
   m_TagString: Player
@@ -218,6 +218,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 10
+  playerAim: {fileID: 5237609598871839840}
 --- !u!114 &8354041111623960331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -232,35 +233,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
   activeP1: 0
   activeP2: 0
-  player1Aim: {fileID: 5237609598871839840}
   directions: []
---- !u!114 &8691592839291532648
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2154046741641281306}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b9d87c0171680f4bade9c1fcd3af179, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
-  projectile: {fileID: 0}
-  projectileSpeed: 0
-  spawnTime: 0
---- !u!114 &2994246194883431017
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2154046741641281306}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd89ee6d24df36c458898da00ee37343, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
 --- !u!114 &6767017349541207821
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -392,6 +365,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
   attackTime: 0
+--- !u!114 &789295161585108386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2154046741641281306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd89ee6d24df36c458898da00ee37343, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  _p1: 0
+  _p2: 0
 --- !u!95 &6191058035428083925
 Animator:
   serializedVersion: 7
@@ -414,3 +401,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6256439347373595007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2154046741641281306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 717cd49c84faea04888bb1dbe34e3280, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player1Attack
+  player1HeavyAttack: {fileID: 0}
+  player1LightAttack: {fileID: 0}
+  atkTimer: 0
+  heavyAttackTimer: 0
+  lightAttackTimer: 0
