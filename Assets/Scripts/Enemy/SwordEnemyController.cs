@@ -201,6 +201,8 @@ public class SwordEnemyController : MonoBehaviour
     private IEnumerator Attack()
     {
             enemySwordAttack.SetActive(true);
+            //Animation
+            //Attack sound
             yield return new WaitForSeconds(atkDuration);
             enemySwordAttack.SetActive(false);
             

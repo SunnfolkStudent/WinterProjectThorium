@@ -333,6 +333,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1922439744692546406, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
   m_PrefabInstance: {fileID: 1855754933}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &878007707 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2154046741641281306, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+  m_PrefabInstance: {fileID: 1927977942}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &960540412 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1922439744692546406, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
@@ -474,7 +479,7 @@ MonoBehaviour:
   wasdJoined: 0
   players:
   - {fileID: 4495585090895322225}
-  - {fileID: 0}
+  - {fileID: 878007707}
 --- !u!1001 &1490179859
 PrefabInstance:
   m_ObjectHideFlags: 0
