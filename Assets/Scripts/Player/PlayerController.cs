@@ -4,17 +4,29 @@ using UnityEngine;
 public class PlayerController : MonoBehaviour
 {
     private PlayerMovement _movement;
-    private Player1Attack _attack;
+    private Player1Attack _attack1;
+    private Player2Attack _attack2;
     private InputManager _input;
     private Vector2 movementInput;
     private PlayerAnimation _playerAnimation;
+    
+    [Header("PlayerCharacter")]
+    public bool _p1 = false;
+    public bool _p2 = false;
     
     
 
     private void Start()
     {
         _movement = GetComponent<PlayerMovement>();
-        _attack = GetComponent<Player1Attack>(); 
+        if (_p1)
+        {
+            _attack1 = GetComponent<Player1Attack>();
+        }
+        else if (_p2)
+        {
+            _attack2 = GetComponent<Player2Attack>();
+        }
         _input = GetComponent<InputManager>();
         _playerAnimation = GetComponent<PlayerAnimation>();
         
@@ -22,7 +34,15 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        _attack.UpdateAttack(_input.AttackPressed, _input.LookDirection);
+        if (_p1)
+        {
+            _attack1.UpdateAttack(_input.AttackPressed);
+        }
+        else if (_p2)
+        {
+            _attack2.UpdateAttack(_input.AttackPressed, _input.LookDirection);
+        }
+        
         _playerAnimation.UpdateAnimation(_input.MoveDirection, _input.AttackPressed);
     }
 
