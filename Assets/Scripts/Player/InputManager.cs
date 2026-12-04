@@ -18,6 +18,8 @@ public class InputManager : MonoBehaviour
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
 
+    public Transform player1Aim;
+
     public void OnMove(InputAction.CallbackContext context)
     {
         InputMoveDirection = context.ReadValue<Vector2>();
@@ -43,6 +45,9 @@ public class InputManager : MonoBehaviour
     {
         MoveDirection = SetMoveDirection();
         if (MoveDirection != Vector2.zero) LookDirection = MoveDirection; 
+        player1Aim.rotation = Quaternion.LookRotation(LookDirection);
+        
+
     }
 
     #region 8 DIR Movement

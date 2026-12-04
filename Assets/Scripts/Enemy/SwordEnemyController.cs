@@ -1,6 +1,5 @@
 using System;
 using System.Collections;
-using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -35,7 +34,7 @@ public class SwordEnemyController : MonoBehaviour
     private bool _isDead;
     public Transform enemySwordAim;
     public GameObject enemySwordAttack;
-    private bool isAttacking;
+    [SerializeField] bool isAttacking;
     
     #endregion
 
@@ -157,35 +156,7 @@ public class SwordEnemyController : MonoBehaviour
         
         #endregion
     }
-
-    /*private void OnAttack()
-    {
-        if (!isAttacking)
-        {
-            enemySwordAttack.SetActive(true);
-            isAttacking = true;
-            atkCD = true;
-            //Animation
-            
-        }
-    }*/
-
-    /*private void CheckMeleeTimer()
-    {
-        if (isAttacking)
-        {
-            atkTimer += Time.deltaTime;
-            if (atkTimer >= atkDuration)
-            {
-                atkTimer = 0;
-                isAttacking = false;
-                atkCD = false;
-                enemySwordAttack.SetActive(false);
-            }
-        }
-    }*/
     
-
     private void IdleState()
     {
         if (Vector2.Distance(targetTrue.position, transform.position) < followRange)

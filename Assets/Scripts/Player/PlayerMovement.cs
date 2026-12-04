@@ -15,6 +15,7 @@ public class PlayerMovement : MonoBehaviour
     {
         _transform = GetComponent<Transform>();
         _rigidbody2D = GetComponent<Rigidbody2D>();
+        
     }
 
     public void UpdateMovement(Vector2 moveDirection)
