@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
     
     private Transform _transform; 
     private Rigidbody2D _rigidbody2D;
+    public Transform playerAim;
     
     #endregion
     
@@ -22,7 +23,7 @@ public class PlayerMovement : MonoBehaviour
     public void UpdateMovement(Vector2 moveDirection)
     {
         _rigidbody2D.linearVelocity = moveDirection * moveSpeed;
-
+        
         if (moveDirection.x != 0)
         {
             _transform.localScale = new Vector2(Mathf.Sign(moveDirection.x), 

@@ -1,10 +1,10 @@
 using UnityEngine;
 
-[RequireComponent(typeof(PlayerMovement), typeof(InputManager), typeof(PlayerAttack))]
-public class PlayerController : MonoBehaviour
+[RequireComponent(typeof(PlayerMovement), typeof(InputManager), typeof(Player2Attack))]
+public class Player2Controller : MonoBehaviour
 {
     private PlayerMovement _movement;
-    private PlayerAttack _attack;
+    private Player2Attack _attack;
     private InputManager _input;
     private Vector2 movementInput;
     private PlayerAnimation _playerAnimation;
@@ -14,9 +14,10 @@ public class PlayerController : MonoBehaviour
     private void Start()
     {
         _movement = GetComponent<PlayerMovement>();
-        _attack = GetComponent<PlayerAttack>(); 
+        _attack = GetComponent<Player2Attack>(); 
         _input = GetComponent<InputManager>();
         _playerAnimation = GetComponent<PlayerAnimation>();
+        
     }
 
     private void Update()
