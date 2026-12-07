@@ -29,9 +29,12 @@ public class ArcherEnemyController : MonoBehaviour
     private bool _isDead;
     public GameObject archerProjectile;
     public float projectileSpeed = 4f;
-    
-    #endregion
 
+    [Header("Health")] 
+    public int health;
+    public int maxhealth;
+    #endregion
+  
     public enum States
     {
         Follow,
@@ -43,6 +46,7 @@ public class ArcherEnemyController : MonoBehaviour
     
     private void Awake()
     {
+        health = maxhealth;
         _agent = GetComponent<NavMeshAgent>();
         _state = States.Idle;
     }
@@ -199,6 +203,16 @@ public class ArcherEnemyController : MonoBehaviour
     
     
     #endregion
+    
+    public void TakeDamage(int damage)
+    {
+        health -= damage;
+        if (health <= 0)
+        {
+            print("Player is dead");
+        }
+    }
+    
     private void SetMovement(Vector3 target)
     {
         // Set end goal for agent movement

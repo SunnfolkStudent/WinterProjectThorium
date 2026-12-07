@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 
-public class SwordEnemyController : MonoBehaviour
+public class SwordEnemyController : MonoBehaviour, IDamageable
 {
     #region VARIABLES
     
@@ -36,8 +36,13 @@ public class SwordEnemyController : MonoBehaviour
     public GameObject enemySwordAttack;
     [SerializeField] bool isAttacking;
     
+    [Header("Health")]
+    public int health; 
+    public int maxHealth;
+    
     #endregion
-
+    
+    
     public enum States
     {
         Follow,
@@ -48,6 +53,7 @@ public class SwordEnemyController : MonoBehaviour
     
     private void Awake()
     {
+        health = maxHealth;
         _agent = GetComponent<NavMeshAgent>();
         _state = States.Idle;
        
@@ -177,6 +183,14 @@ public class SwordEnemyController : MonoBehaviour
             yield return new WaitForSeconds(atkDuration);
             enemySwordAttack.SetActive(false);
             
+    }
+    public void TakeDamage(int damage)
+    {
+        health -= damage;
+        if (health <= 0)
+        {
+            print("Player is dead");
+        }
     }
 
     private void SetMovement(Vector3 target)
