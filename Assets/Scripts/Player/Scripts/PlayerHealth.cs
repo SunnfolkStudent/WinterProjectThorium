@@ -1,4 +1,5 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour, IDamageable
@@ -20,6 +21,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         if (health <= 0)
         {
             print("Player is dead");
+            this.transform.parent.parent.gameObject.SetActive(false);
         }
     }
 

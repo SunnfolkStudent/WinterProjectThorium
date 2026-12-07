@@ -10,8 +10,7 @@ public class PlayerController : MonoBehaviour
     private Vector2 movementInput;
     private PlayerAnimation _playerAnimation;
     
-    public Collider2D HorCollision;
-    public Collider2D VerCollision;
+   
     
     [Header("PlayerCharacter")]
     public bool _p1 = false;
@@ -31,8 +30,6 @@ public class PlayerController : MonoBehaviour
         _input = GetComponent<InputManager>();
         _playerAnimation = GetComponent<PlayerAnimation>();
         
-        HorCollision.enabled = true;
-        VerCollision.enabled = false;
     }
 
     private void Update()
@@ -47,17 +44,7 @@ public class PlayerController : MonoBehaviour
         }
         
         _playerAnimation.UpdateAnimation(_input.MoveDirection, _input.AttackPressed);
-
-        if (_input.LookDirection == Vector2.left || _input.LookDirection == Vector2.right)
-        {
-            HorCollision.enabled = true;
-            VerCollision.enabled = false;
-        }
-        else
-        {
-            HorCollision.enabled = false;
-            VerCollision.enabled = true;
-        }
+        
     }
 
     private void FixedUpdate()
