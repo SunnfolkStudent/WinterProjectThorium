@@ -364,7 +364,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b9d87c0171680f4bade9c1fcd3af179, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player2Attack
-  projectile: {fileID: 0}
+  projectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}
   projectileSpeed: 0
   spawnTime: 0
 --- !u!4 &960540412 stripped
@@ -895,6 +895,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player2
       objectReference: {fileID: 0}
+    - target: {fileID: 2154046741641281306, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_DefaultControlScheme
+      value: Gamepad
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 878007707}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.62
@@ -996,22 +1020,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 88555727630548958, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 88555727630548958, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 88555727630548958, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 88555727630548958, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.64
@@ -1056,13 +1064,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player1
       objectReference: {fileID: 0}
-    - target: {fileID: 6331895700305463972, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: _p1
-      value: 1
+    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
+      propertyPath: m_DefaultControlScheme
+      value: Gamepad
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 3856913147237557928, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 1090096972516358132, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
@@ -1223,11 +1231,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 902401580349082564, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -7.62
+      value: -22.18
       objectReference: {fileID: 0}
     - target: {fileID: 902401580349082564, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.84
+      value: 4.46
       objectReference: {fileID: 0}
     - target: {fileID: 902401580349082564, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.z

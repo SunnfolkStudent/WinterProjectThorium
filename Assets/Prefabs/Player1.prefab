@@ -85,7 +85,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1653428480938325310
 Transform:
   m_ObjectHideFlags: 0
@@ -331,11 +331,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 717cd49c84faea04888bb1dbe34e3280, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player1Attack
-  player1HeavyAttack: {fileID: 0}
+  player1HeavyAttack: {fileID: 3168492107337484749}
   player1LightAttack: {fileID: 0}
   atkTimer: 0
-  heavyAttackTimer: 0
-  lightAttackTimer: 0
+  heavyAttackTimer: 0.5
+  lightAttackTimer: 0.3
 --- !u!114 &6331895700305463972
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -348,7 +348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd89ee6d24df36c458898da00ee37343, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  _p1: 0
+  _p1: 1
   _p2: 0
 --- !u!114 &4590765734381029346
 MonoBehaviour:
@@ -476,7 +476,7 @@ MonoBehaviour:
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
   m_NeverAutoSwitchControlSchemes: 0
-  m_DefaultControlScheme: Gamepad
+  m_DefaultControlScheme: Keyboard&Mouse
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
