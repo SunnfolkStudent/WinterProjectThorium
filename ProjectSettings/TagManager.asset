@@ -6,6 +6,8 @@ TagManager:
   tags:
   - NextScene
   - HealingItem
+  - Monolith
+  - ActivatedMonolith
   layers:
   - Default
   - TransparentFX
