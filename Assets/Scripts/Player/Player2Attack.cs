@@ -1,7 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
-public class PlayerAttack : MonoBehaviour
+public class Player2Attack : MonoBehaviour
 {
     public GameObject projectile; 
     public float projectileSpeed;
