@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - NextScene
+  - HealingItem
   layers:
   - Default
   - TransparentFX
