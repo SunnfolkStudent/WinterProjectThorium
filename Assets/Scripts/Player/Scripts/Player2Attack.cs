@@ -3,11 +3,14 @@ using UnityEngine;
 
 public class Player2Attack : MonoBehaviour
 {
-    public GameObject projectile; 
+    public GameObject projectile;
+    public GameObject player2LightAttack;
     public float projectileSpeed;
     public float spawnTime;
     private float _spawnTimeCounter;
-    private Vector2 _spawnPosition; 
+    private Vector2 _spawnPosition;
+    [SerializeField] float _chargebar = 0;
+    
     
     private Transform _transform;
     private void  Awake() =>  _transform = GetComponent<Transform>();
@@ -18,6 +21,16 @@ public class Player2Attack : MonoBehaviour
         {
             print("Hello");
             if (!(Time.time > _spawnTimeCounter)) return;
+            _chargebar += Time.deltaTime;
+            if (attackPressed)
+            {
+                _chargebar = 0;
+                player2LightAttack.SetActive(true);
+                /*isAttacking = true;*/
+                //Animation
+                //Sound effect
+            }
+            
             StartCoroutine(FireDelay(moveDirection));
         }
 
