@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 4338961455315717699}
   m_Layer: 2
   m_Name: ArcherEnemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -174,8 +174,8 @@ MonoBehaviour:
   target2: {fileID: 0}
   targetTrue: {fileID: 0}
   _canMove: 1
-  followRange: 8
-  attackRange: 6
+  followRange: 100
+  attackRange: 15
   fleeRange: 2
   attackInterval: 2
   archerProjectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}

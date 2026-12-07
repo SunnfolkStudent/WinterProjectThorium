@@ -48,7 +48,7 @@ GameObject:
   - component: {fileID: 4257932474325592425}
   m_Layer: 2
   m_Name: SwordEnemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
