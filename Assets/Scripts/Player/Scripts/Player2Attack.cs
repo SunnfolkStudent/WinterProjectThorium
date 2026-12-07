@@ -14,12 +14,16 @@ public class Player2Attack : MonoBehaviour
 
     public void UpdateAttack(bool attackPressed, Vector2 moveDirection)
     {
-        if (!(Time.time > _spawnTimeCounter)) return;
-        if (!attackPressed) return; 
-        StartCoroutine(FireDelay(moveDirection));
-        
+        if (attackPressed)
+        {
+            print("Hello");
+            if (!(Time.time > _spawnTimeCounter)) return;
+            StartCoroutine(FireDelay(moveDirection));
+        }
+
         IEnumerator FireDelay(Vector2 direction)
         {
+            _spawnTimeCounter = Time.time + spawnTime;
             yield return new WaitForSeconds(0.17f); 
             var projectileClone = Instantiate(projectile, 
                 UpdateSpawnPosition(), Quaternion.identity);
@@ -29,8 +33,7 @@ public class Player2Attack : MonoBehaviour
             
             var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
             cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle);
-
-            _spawnTimeCounter = Time.time + spawnTime;
+            
             Destroy(projectileClone, 4f); 
         }
 
