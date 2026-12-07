@@ -2,43 +2,66 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-
-public class MonolithScript : InputManager
+namespace Healing
 {
-    public void OnTriggerEnter2D(Collider2D other)
+    public class MonolithScript : PlayerHealth
     {
-        if (InputSystem.actions.FindAction("Interact") != null)
+        public GameObject p1;
+        public GameObject p2;
+        
+        public GameObject monolith;
+        public GameObject activatedMonolith;
+        
+        private bool activeP1 = true;
+        private bool activeP2 = false;
+
+        public void OnTriggerStay2D(Collider2D collision)
         {
-            // if both players are alive, heal; 
-            if ((activeP1) && (activeP2))
+            if (CompareTag("Monolith"))
             {
+                // if only p1 is alive, resurrect p2; 
+                if (activeP1)
+                { Debug.Log("monolith script triggered");
+                    ResurrectionP2(); }
+
+                // if only p2 is alive, resurrect p1;  
+                else if (activeP2)
+                { Debug.Log("monolith script triggered");
+                    ResurrectionP1(); }
+                
+                // fully heal players; 
                 Healing(); 
-            }
-            // if only p1 is alive, resurrect p2; 
-            else if ((activeP1) && (!activeP2))
-            {
-                ResurrectionP2();
-            }
-            // if only p2 is alive, resurrect p1; 
-            else if ((!activeP1) && (activeP2))
-            {
-                ResurrectionP1();
+                
+                monolith.SetActive(false);
+                activatedMonolith.SetActive(true);
             }
         }
-    }
 
-    public void ResurrectionP1()
-    {
-        
-    }
+        public void OnTriggerExit2D(Collider2D other)
+        {
+            if (CompareTag("ActivatedMonolith"))
+            {
+                monolith.SetActive(true);
+                activatedMonolith.SetActive(false);
+            }
+        }
 
-    public void ResurrectionP2()
-    {
+        #region Resurrection
         
-    }
+        public void ResurrectionP1()
+        {
+            // activates p1
+            p1.SetActive(true);
+            activeP1 = true;
+        }
 
-    public void Healing()
-    {
+        public void ResurrectionP2()
+        {
+            // activates p2
+            p2.SetActive(true);
+            activeP2 = true;
+        }
         
+        #endregion
     }
 }
