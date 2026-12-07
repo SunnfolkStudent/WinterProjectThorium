@@ -8371,6 +8371,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player2
       objectReference: {fileID: 0}
+    - target: {fileID: 7134415295616851708, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_Size.x
+      value: 8.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 7134415295616851708, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_Size.y
+      value: 7.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 7134415295616851708, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3366396544716367946, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    - target: {fileID: 7134415295616851708, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.0406473
