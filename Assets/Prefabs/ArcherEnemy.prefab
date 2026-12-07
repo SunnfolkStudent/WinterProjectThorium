@@ -180,6 +180,8 @@ MonoBehaviour:
   attackInterval: 2
   archerProjectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}
   projectileSpeed: 4
+  health: 0
+  maxhealth: 1
   _state: 0
   hasLineOfSight: 0
 --- !u!195 &4338961455315717699
