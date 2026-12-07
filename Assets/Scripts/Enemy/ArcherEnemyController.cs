@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.AI;
 
-public class ArcherEnemyController : MonoBehaviour
+public class ArcherEnemyController : MonoBehaviour, IDamageable
 {
     #region VARIABLES
     
@@ -209,7 +209,7 @@ public class ArcherEnemyController : MonoBehaviour
         health -= damage;
         if (health <= 0)
         {
-            print("Player is dead");
+            Destroy(gameObject);
         }
     }
     

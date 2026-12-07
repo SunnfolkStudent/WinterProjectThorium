@@ -22,6 +22,7 @@ namespace Healing
             health -= damage;
             if (health <= 0)
             {
+                transform.parent.parent.gameObject.SetActive(false);
                 print("Player is dead");
             }
         }

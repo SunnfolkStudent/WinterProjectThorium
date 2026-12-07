@@ -189,7 +189,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
         health -= damage;
         if (health <= 0)
         {
-            print("Player is dead");
+            Destroy(this.gameObject);
         }
     }
 

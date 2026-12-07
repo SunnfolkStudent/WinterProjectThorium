@@ -8,6 +8,7 @@ TagManager:
   - HealingItem
   - Monolith
   - ActivatedMonolith
+  - Enemy
   layers:
   - Default
   - TransparentFX
