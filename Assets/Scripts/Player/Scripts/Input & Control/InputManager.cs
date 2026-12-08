@@ -59,6 +59,10 @@ public class InputManager : MonoBehaviour
                 {
                     AttackPressed2 = context.action.triggered;
                 }
+                else if (context.interaction is TapInteraction)
+                {
+                    AttackPressed  = context.action.triggered;
+                }
                 break;
             
             case InputActionPhase.Canceled:

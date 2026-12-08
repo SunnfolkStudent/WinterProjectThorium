@@ -60,7 +60,7 @@ Transform:
   m_GameObject: {fileID: 1491303716873374217}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.34, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -100,8 +100,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.5, y: 1}
+  m_Offset: {x: -0.15399814, y: -0.042000055}
+  m_Size: {x: 1.7039828, y: 3.5479617}
   m_Direction: 0
 --- !u!114 &8180189321722275369
 MonoBehaviour:
@@ -400,6 +400,26 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8354041111623960331}
+        m_TargetAssemblyTypeName: InputManager, Assembly-CSharp
+        m_MethodName: OnHeavyAttack
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 2f075746-a1e7-45db-b226-1bda886b6222
+    m_ActionName: 'Player/HeavyAttack[/XInputControllerWindows/buttonWest,/Mouse/leftButton,/Keyboard/enter]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8fff6245-0894-4aa0-8d38-6c9c1184030b
+    m_ActionName: 'Player/Pause[/XInputControllerWindows/start,/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Keyboard&Mouse
   m_DefaultActionMap: Player
@@ -484,10 +504,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player2Attack
   projectile: {fileID: 1843140715222226473, guid: 1faa0de91e354514d83fe40f12ea55b1, type: 3}
-  player2LightAttack: {fileID: 9143857153845579500}
+  player2LightAttack: {fileID: 3930639470354264743}
   projectileSpeed: 10
   spawnTime: 0.3
-  _chargebar: 0
+  attack: 0
+  isAttacking: 0
 --- !u!1 &3930639470354264743
 GameObject:
   m_ObjectHideFlags: 0
@@ -505,7 +526,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &9143857153845579500
 Transform:
   m_ObjectHideFlags: 0

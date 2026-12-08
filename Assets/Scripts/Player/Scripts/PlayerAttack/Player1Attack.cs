@@ -23,9 +23,24 @@ public class Player1Attack : MonoBehaviour
     {
         if (attackPressed2)
         {
+            print("Heavy1");
             if (!isAttacking)
             {
                 player1HeavyAttack.SetActive(true);
+                isAttacking = true;
+                //Animation
+                //Sound effect
+                
+                
+            }
+
+        }
+        else if (attackPressed)
+        {
+            print("Light1");
+            if (!isAttacking)
+            {
+                player1LightAttack.SetActive(true);
                 isAttacking = true;
                 //Animation
                 //Sound effect
@@ -47,6 +62,7 @@ public class Player1Attack : MonoBehaviour
                 isAttacking = false;
                 atkTimer = 0;
                 player1HeavyAttack.SetActive(false);
+                player1LightAttack.SetActive(false);
                 
             }
         }

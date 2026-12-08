@@ -42,7 +42,7 @@
                     "id": "2f075746-a1e7-45db-b226-1bda886b6222",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "SlowTap",
+                    "interactions": "SlowTap,Tap",
                     "initialStateCheck": false,
                     "priority": 0
                 },
