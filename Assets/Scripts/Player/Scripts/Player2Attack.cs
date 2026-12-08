@@ -1,5 +1,7 @@
+using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Player2Attack : MonoBehaviour
 {
@@ -10,14 +12,24 @@ public class Player2Attack : MonoBehaviour
     private float _spawnTimeCounter;
     private Vector2 _spawnPosition;
     [SerializeField] float _chargebar = 0;
+    public bool attack;
+    
+    
     
     
     private Transform _transform;
-    private void  Awake() =>  _transform = GetComponent<Transform>();
 
-    public void UpdateAttack(bool attackPressed, Vector2 moveDirection)
+    private void Awake()
     {
-        if (attackPressed)
+        _transform = GetComponent<Transform>();
+    }
+    
+
+    public void UpdateAttack(bool attackPressed, bool attackPressed2, Vector2 moveDirection)
+    {
+       
+        
+        /*if (attackPressed)
         {
             print("Hello");
             if (!(Time.time > _spawnTimeCounter)) return;
@@ -26,7 +38,7 @@ public class Player2Attack : MonoBehaviour
             {
                 _chargebar = 0;
                 player2LightAttack.SetActive(true);
-                /*isAttacking = true;*/
+                /*isAttacking = true;#1#
                 //Animation
                 //Sound effect
             }
@@ -60,6 +72,6 @@ public class Player2Attack : MonoBehaviour
                 _spawnPosition.x = _transform.localPosition.x + 0.5f; 
             }
             return _spawnPosition;
-        }
+        }*/
     }
 }

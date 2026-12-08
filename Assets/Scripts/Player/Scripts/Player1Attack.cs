@@ -19,17 +19,18 @@ public class Player1Attack : MonoBehaviour
     }
 
 
-    public void UpdateAttack(bool attackPressed)
+    public void UpdateAttack(bool attackPressed, bool attackPressed2)
     {
-        if (attackPressed)
+        if (attackPressed2)
         {
             if (!isAttacking)
             {
-                print("HELLP?");
                 player1HeavyAttack.SetActive(true);
                 isAttacking = true;
                 //Animation
                 //Sound effect
+                
+                
             }
 
         }
