@@ -2692,7 +2692,7 @@ Transform:
   m_GameObject: {fileID: 264736260}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.7810135, y: 7.75, z: -10}
+  m_LocalPosition: {x: 6.9108305, y: 4.82288, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4927,7 +4927,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.7810135, y: 7.75, z: -10}
+  m_LocalPosition: {x: 9.441456, y: 4.8228807, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8347,6 +8347,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+--- !u!4 &736840570 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+  m_PrefabInstance: {fileID: 736840569}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &771116768
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20818,7 +20823,7 @@ MonoBehaviour:
   - Object: {fileID: 1238705145}
     Weight: 1
     Radius: 1
-  - Object: {fileID: 0}
+  - Object: {fileID: 736840570}
     Weight: 1
     Radius: 1
   m_LegacyTargets: []
@@ -20831,7 +20836,7 @@ Transform:
   m_GameObject: {fileID: 2057602600}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.7810135, y: 7.75, z: 0}
+  m_LocalPosition: {x: 6.9108305, y: 4.82288, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
