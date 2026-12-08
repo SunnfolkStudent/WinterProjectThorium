@@ -1,0 +1,67 @@
+using System;
+using UnityEngine;
+
+namespace Healing
+{
+
+    public class PlayerHealth : MonoBehaviour, IDamageable
+    {
+        public int health;
+        public int maxHealth;
+
+        [SerializeField] public int healingProperty; // how much HealingItem heals the player; 
+
+
+        private void Start()
+        {
+            health = maxHealth;
+        }
+
+        public void TakeDamage(int damage)
+        {
+            health -= damage;
+            if (health <= 0)
+            {
+                transform.parent.parent.gameObject.SetActive(false);
+                print("Player is dead");
+            }
+        }
+
+
+
+        #region Healing with Item on Ground
+
+        // instantiates Healing; 
+        public void OnTriggerEnter2D(Collider2D other)
+        {
+            if (other.CompareTag("HealingItem"))
+            {
+                Healing();
+                Destroy(other.gameObject);
+            }
+        }
+
+        // heals the player if currentHealth is less than maxHealth; else, it heals; 
+        public void Healing()
+        {
+            if (health >= maxHealth)
+            {
+                health = maxHealth;
+            }
+            else
+            {
+                health += healingProperty;
+            }
+        }
+        
+        public void OnTriggerStay2D(Collider2D collision)
+        {
+            if (collision.CompareTag("Monolith"))
+            { health = maxHealth; }
+        }
+
+        #endregion
+
+    }
+
+}
