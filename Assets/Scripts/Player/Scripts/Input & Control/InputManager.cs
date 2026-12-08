@@ -17,6 +17,13 @@ public class InputManager : MonoBehaviour
     public Vector2 LookDirection { get; private set; }
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
+    public bool PausePressed { get; private set; }
+    
+    public void OnPause(InputAction.CallbackContext context)
+    {
+        print("PausePressed");
+        PausePressed = context.action.triggered;
+    }
     
     public void OnMove(InputAction.CallbackContext context)
     {

@@ -12,11 +12,30 @@ public class MenuScript : MonoBehaviour
     { SceneManager.LoadScene("SampleScene"); print("Start Game"); }
 
     public void Settings()
-    { SceneManager.LoadScene("SettingsScene"); print("Open Settings"); }
+    { SceneManager.LoadScene("NewSettings"); print("Open Settings"); }
     
     public void QuitGame()
     { Application.Quit(); print("Quit Game"); }
     
+    #endregion
+
+    #region PauseScreen
+
+    public void PauseGame()
+    {
+        SceneManager.LoadScene("PauseScreen");
+    }
+
+    public void ResumeGame()
+    {
+        SceneManager.LoadScene("SampleScene");
+    }
+
+    public void ReturnToMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
+    }
+
     #endregion
     
     #region Settings
