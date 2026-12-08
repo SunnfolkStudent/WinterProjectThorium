@@ -3,6 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Interactions;
+using UnityEngine.SceneManagement;
 
 
 public class InputManager : MonoBehaviour
@@ -22,6 +23,23 @@ public class InputManager : MonoBehaviour
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
     public bool AttackPressed2  { get; private set; }
+    public bool PausePressed  { get; private set; }
+
+    public void OnPause(InputAction.CallbackContext context)
+    {
+        print("paused");
+        PausePressed = context.action.triggered;
+
+        if (PausePressed)
+        {
+            
+        }
+    }
+
+    public static void LoadScene(string sceneName, LoadSceneMode mode)
+    {
+        
+    }
     
     public void OnMove(InputAction.CallbackContext context)
     {
