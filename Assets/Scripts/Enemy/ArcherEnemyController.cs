@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.EventSystems;
 
 public class ArcherEnemyController : MonoBehaviour, IDamageable
 {
@@ -17,6 +18,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
     
     [Header("Components")]
     private NavMeshAgent _agent;
+    private EnemyAnimation _enemyAnimation;
 
     [Header("Ranges")] 
     [SerializeField] private float followRange = 8f;
@@ -56,6 +58,11 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         _agent.updatePosition = false;
         _agent.updateUpAxis = false;
         _isDead = false;
+    }
+
+    private void Start()
+    {
+        _enemyAnimation = GetComponent<EnemyAnimation>();
     }
 
     private Vector2 _playerDirection;
@@ -99,8 +106,6 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         _distance = Vector2.Distance(transform.position, targetTrue.position);
         _trueDir = _playerDirection / _distance;
         // ReSharper disable once Unity.PreferNonAllocApi
-        
-        
     }
 
     public bool hasLineOfSight;

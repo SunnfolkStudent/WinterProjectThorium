@@ -16,12 +16,12 @@ public class EnemyAnimation : MonoBehaviour
     private float _lockedTill;
     private int _currentState;
 
-    public void UpdateAnimation(Vector2 moveDirection, bool attackPressed)
+    public void UpdateAnimation(Vector2 lookDirection, bool attackPressed)
     {
-        if (moveDirection != Vector2.zero)
+        if (lookDirection != Vector2.zero)
         {
-            _animator.SetFloat(X, moveDirection.x);
-            _animator.SetFloat(Y, moveDirection.y);
+            _animator.SetFloat(X, lookDirection.x);
+            _animator.SetFloat(Y, lookDirection.y);
         }
 
         var state = GetState();
@@ -36,7 +36,7 @@ public class EnemyAnimation : MonoBehaviour
             if (Time.time < _lockedTill) return _currentState;
 
             if (attackPressed) return LockState(Attack, attackTime);
-            return moveDirection != Vector2.zero ? Move : Idle;
+            return lookDirection != Vector2.zero ? Move : Idle;
 
             int LockState(int s, float t)
             {
