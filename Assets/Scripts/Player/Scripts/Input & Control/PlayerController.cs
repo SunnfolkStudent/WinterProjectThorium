@@ -39,11 +39,11 @@ public class PlayerController : MonoBehaviour
     {
         if (_p1)
         {
-            _attack1.UpdateAttack(_input.AttackPressed);
+            _attack1.UpdateAttack(_input.AttackPressed, _input.AttackPressed2);
         }
         else if (_p2)
         {
-            _attack2.UpdateAttack(_input.AttackPressed, _input.LookDirection);
+            _attack2.UpdateAttack(_input.AttackPressed, _input.AttackPressed2, _input.LookDirection);
         }
         
         _playerAnimation.UpdateAnimation(_input.MoveDirection, _input.AttackPressed);
