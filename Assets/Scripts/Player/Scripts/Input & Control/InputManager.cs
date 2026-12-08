@@ -51,6 +51,7 @@ public class InputManager : MonoBehaviour
 
     public void OnHeavyAttack(InputAction.CallbackContext context)
     {
+        Debug.Log("HHUHUUHUh");
         switch (context.phase)
         {
             case InputActionPhase.Performed:
