@@ -1,0 +1,1 @@
+using System; using UnityEngine; public class TutorialActivator : MonoBehaviour { public GameObject tutorial; public void EnableTutorial() { tutorial.SetActive(true); Time.timeScale = 0; } public void DisableTutorial() { tutorial.SetActive(false); Time.timeScale = 1; } }
