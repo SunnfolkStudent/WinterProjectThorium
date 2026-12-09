@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 298c0bda57aefdb48a865814a8032409
+guid: 3acacc624eb1bd74e9b5cb384f42074f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1989765954036054300
-    second: courtyard_wall_tileable_0
+      213: 5703194411457744137
+    second: courtyard_wall_tile_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: courtyard_wall_tileable_0
+      name: courtyard_wall_tile_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c193c7cc7911d9b10800000000000000
-      internalID: 1989765954036054300
+      spriteID: 90d8ee3b911d52f40800000000000000
+      internalID: 5703194411457744137
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      courtyard_wall_tileable_0: 1989765954036054300
+      courtyard_wall_tile_0: 5703194411457744137
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
