@@ -26,7 +26,7 @@ public class InputManager : MonoBehaviour
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
     public bool AttackPressed2  { get; private set; }
-    public bool PausePressed  //{ get; private set; }
+    public bool PausePressed;  //{ get; private set; }
     
 
 
