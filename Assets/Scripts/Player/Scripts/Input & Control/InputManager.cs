@@ -13,54 +13,77 @@ public class InputManager : MonoBehaviour
     #region Variables
 
     private Vector2 InputMoveDirection;
-    
-    public bool activeP1 = false;
-    public bool activeP2 = false;
 
-
-    public bool pauseMenuLoaded = false; 
+    #region new attempt [w.i.p.]
     
+    public bool isPaused; 
+    public PlayerInput playerInput;
+    [SerializeField] private GameObject pauseMenuPanel;
+
+    public void TogglePause(InputAction.CallbackContext context)
+    {
+        if (!pauseMenuPanel.activeInHierarchy)
+        {
+            Time.timeScale = 0;
+            playerInput.SwitchCurrentActionMap("UI");
+            pauseMenuPanel.SetActive(true);
+            InputSystem.settings.updateMode = 
+                InputSettings.UpdateMode.ProcessEventsInDynamicUpdate;
+            Debug.Log("Game Paused"); 
+            //isPaused = true;
+        }
+        else if (pauseMenuPanel.activeInHierarchy)
+        {
+            Time.timeScale = 1;
+            playerInput.SwitchCurrentActionMap("Player");
+            pauseMenuPanel.SetActive(false);
+            InputSystem.settings.updateMode = 
+                InputSettings.UpdateMode.ProcessEventsInFixedUpdate; 
+            Debug.Log("Game Unpaused");
+        }
+    }
+    
+    #endregion
     
     public Vector2 MoveDirection { get; private set; }
     public Vector2 LookDirection { get; private set; }
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
     public bool AttackPressed2  { get; private set; }
-    public bool PausePressed  //{ get; private set; }
+    public bool PausePressed { get; private set; }
+    public bool UnPausePressed { get; private set; }
     
-
+    #endregion
 
     #region PauseScreenFunction
     
     // calls on the pause function in InputSystem_Player
     public void OnPause(InputAction.CallbackContext context)
     {
-        if (PausePressed)
-        {
-            
-            // if the pauseMenu isn't loaded, load it; 
-            if (!pauseMenuLoaded)
-            { Debug.Log("actively pausing");
-                LoadPauseScreen(); }
-            
-            // if it is, say so; 
-            else if (pauseMenuLoaded)
-            { Debug.Log("already paused");
-                UnloadPauseScreen(); }
-        }
-    }
+        Debug.Log("actively pausing");
+        LoadPauseScreen();
+        
+    }  // loads pauseScreen; 
+
+    public void OnUnPause(InputAction.CallbackContext context)
+    { 
+        Debug.Log("already paused");
+        UnloadPauseScreen(); 
+        
+        
+        
+    } // unloads pauseScreen;
+    
     
     // if the pauseButton is pressed, the pauseMenu loads as an addition to the current scene
     private void LoadPauseScreen()
     { SceneManager.LoadScene("PauseScreen", LoadSceneMode.Additive); 
-        Debug.Log("Loading pause screen"); 
-        pauseMenuLoaded = true; }
+        Debug.Log("Loading pause screen"); }
     
     // if the pauseButton is pressed whilst the pauseMenu is loaded, the pauseMenu is unloaded
     private void UnloadPauseScreen()
     { SceneManager.UnloadSceneAsync("PauseScreen");
-        Debug.Log("Unloading pause screen"); 
-        pauseMenuLoaded = false; }
+        Debug.Log("Unloading pause screen"); }
     
     #endregion
     
@@ -119,8 +142,6 @@ public class InputManager : MonoBehaviour
 
         }
     }
-
-    #endregion
     
     private void Start() => LookDirection = Vector2.right;
     
