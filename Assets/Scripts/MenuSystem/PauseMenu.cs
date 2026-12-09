@@ -18,7 +18,7 @@ namespace MenuSystem
 
         public void Update() // calls upon a potential input at every frame
         {
-           /* if (inGame) */
+            if (inGame) 
             { if ((Keyboard.current.escapeKey.wasPressedThisFrame) && (!isPaused))
                 { OnPause(); } // reads for a pauseKey; 
                 else if ((Keyboard.current.escapeKey.wasPressedThisFrame) && (isPaused))

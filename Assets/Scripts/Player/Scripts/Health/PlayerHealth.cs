@@ -1,5 +1,7 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem;
+using Random = System.Random;
 
 namespace Healing
 {
@@ -13,19 +15,13 @@ namespace Healing
 
 
         private void Start()
-        {
-            health = maxHealth;
-        }
+        { health = maxHealth; }
 
         public void TakeDamage(int damage)
-        {
-            health -= damage;
+        { health -= damage;
             if (health <= 0)
-            {
-                transform.parent.parent.gameObject.SetActive(false);
-                print("Player is dead");
-            }
-        }
+            { transform.parent.parent.gameObject.SetActive(false);
+                print("Player is dead"); } }
 
 
 
@@ -35,30 +31,22 @@ namespace Healing
         public void OnTriggerEnter2D(Collider2D other)
         {
             if (other.CompareTag("HealingItem"))
-            {
-                Healing();
-                Destroy(other.gameObject);
-            }
+            { Healing();
+                Destroy(other.gameObject); }
         }
 
-        // heals the player if currentHealth is less than maxHealth; else, it heals; 
+        // heals the player if currentHealth is less than maxHealth; else, currentHealth = maxHealth; 
         public void Healing()
-        {
-            if (health >= maxHealth)
-            {
-                health = maxHealth;
-            }
-            else
-            {
-                health += healingProperty;
-            }
-        }
-        
-        public void OnTriggerStay2D(Collider2D collision)
-        {
-            if (collision.CompareTag("Monolith"))
+        { if ((health + healingProperty) >= maxHealth)
             { health = maxHealth; }
-        }
+            else
+            { health += healingProperty; } }
+        
+        // if you press rightMouseButton within MonolithVicinity, you regain all health; 
+        public void OnTriggerStay2D(Collider2D collision)
+        { if ((collision.CompareTag("Monolith"))
+              && Mouse.current.rightButton.wasPressedThisFrame)
+            { health = maxHealth; } }
 
         #endregion
 
