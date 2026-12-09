@@ -15,12 +15,15 @@ public class InputManager : MonoBehaviour
     private Vector2 InputMoveDirection;
 
     #region new attempt [w.i.p.]
-    
+
+    public int pauseScreensOpen = 0; 
     public bool isPaused; 
     public PlayerInput playerInput;
     [SerializeField] private GameObject pauseMenuPanel;
 
-    public void TogglePause(InputAction.CallbackContext context)
+    
+    // [/**/] is for reference only
+ /*   public void TogglePause(InputAction.CallbackContext context)
     {
         if (!pauseMenuPanel.activeInHierarchy)
         {
@@ -41,7 +44,7 @@ public class InputManager : MonoBehaviour
                 InputSettings.UpdateMode.ProcessEventsInFixedUpdate; 
             Debug.Log("Game Unpaused");
         }
-    }
+    }*/
     
     #endregion
     
@@ -57,33 +60,54 @@ public class InputManager : MonoBehaviour
 
     #region PauseScreenFunction
     
-    // calls on the pause function in InputSystem_Player
+ /*   // calls on the pause function in InputSystem_Player
     public void OnPause(InputAction.CallbackContext context)
-    {
-        Debug.Log("actively pausing");
-        LoadPauseScreen();
-        
-    }  // loads pauseScreen; 
+    { Debug.Log("pausing");
+        LoadPauseScreen(); }  // loads pauseScreen; 
 
     public void OnUnPause(InputAction.CallbackContext context)
-    { 
-        Debug.Log("already paused");
-        UnloadPauseScreen(); 
+    { Debug.Log("unpausing");
+        UnloadPauseScreen(); } // unloads pauseScreen; */
+
+
+    private void FixedUpdate()
+    {
+        if (pauseScreensOpen > 1)
+        {
+            SceneManager.UnloadSceneAsync("PauseScreen"); 
+            pauseScreensOpen++;
+            Time.timeScale = 0f;
+        }
         
-        
-        
-    } // unloads pauseScreen;
-    
-    
+        if ((Keyboard.current.escapeKey.isPressed) && (!isPaused))
+        { LoadPauseScreen(); }
+        else if ((Keyboard.current.escapeKey.isPressed) && (isPaused))
+        {
+            UnloadPauseScreen();
+            pauseScreensOpen--; 
+            Time.timeScale = 1f;
+        }
+    }
+
     // if the pauseButton is pressed, the pauseMenu loads as an addition to the current scene
     private void LoadPauseScreen()
-    { SceneManager.LoadScene("PauseScreen", LoadSceneMode.Additive); 
-        Debug.Log("Loading pause screen"); }
+    { if ((!isPaused) && pauseScreensOpen >= 0)
+        { SceneManager.LoadScene("PauseScreen", LoadSceneMode.Additive); }
+        pauseScreensOpen++;
+        Debug.Log("Loading pause screen");
+        playerInput.SwitchCurrentActionMap("UI");
+        Time.timeScale = 0f;
+        isPaused = true; }
     
     // if the pauseButton is pressed whilst the pauseMenu is loaded, the pauseMenu is unloaded
     private void UnloadPauseScreen()
-    { SceneManager.UnloadSceneAsync("PauseScreen");
-        Debug.Log("Unloading pause screen"); }
+    { if ((isPaused) && pauseScreensOpen <= 1)
+        { SceneManager.UnloadSceneAsync("PauseScreen"); }
+        pauseScreensOpen--; 
+        Debug.Log("Unloading pause screen"); 
+        playerInput.SwitchCurrentActionMap("Player");
+        Time.timeScale = 1f; 
+        isPaused = false; }
     
     #endregion
     
