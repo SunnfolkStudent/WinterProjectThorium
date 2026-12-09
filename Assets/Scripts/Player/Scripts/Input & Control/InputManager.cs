@@ -1,5 +1,7 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Timers;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Interactions;
@@ -13,9 +15,10 @@ public class InputManager : MonoBehaviour
     private Vector2 InputMoveDirection;
     
     public bool activeP1 = false;
-    public bool activeP2 = false; 
-    
-    
+    public bool activeP2 = false;
+
+
+    public bool pauseMenuLoaded = false; 
     
     
     public Vector2 MoveDirection { get; private set; }
@@ -23,23 +26,45 @@ public class InputManager : MonoBehaviour
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
     public bool AttackPressed2  { get; private set; }
-    public bool PausePressed  { get; private set; }
+    public bool PausePressed  //{ get; private set; }
+    
 
+
+    #region PauseScreenFunction
+    
+    // calls on the pause function in InputSystem_Player
     public void OnPause(InputAction.CallbackContext context)
     {
-        print("paused");
-        PausePressed = context.action.triggered;
-
         if (PausePressed)
         {
             
+            // if the pauseMenu isn't loaded, load it; 
+            if (!pauseMenuLoaded)
+            { Debug.Log("actively pausing");
+                LoadPauseScreen(); }
+            
+            // if it is, say so; 
+            else if (pauseMenuLoaded)
+            { Debug.Log("already paused");
+                UnloadPauseScreen(); }
         }
     }
-
-    public static void LoadScene(string sceneName, LoadSceneMode mode)
-    {
-        
-    }
+    
+    // if the pauseButton is pressed, the pauseMenu loads as an addition to the current scene
+    private void LoadPauseScreen()
+    { SceneManager.LoadScene("PauseScreen", LoadSceneMode.Additive); 
+        Debug.Log("Loading pause screen"); 
+        pauseMenuLoaded = true; }
+    
+    // if the pauseButton is pressed whilst the pauseMenu is loaded, the pauseMenu is unloaded
+    private void UnloadPauseScreen()
+    { SceneManager.UnloadSceneAsync("PauseScreen");
+        Debug.Log("Unloading pause screen"); 
+        pauseMenuLoaded = false; }
+    
+    #endregion
+    
+    
     
     public void OnMove(InputAction.CallbackContext context)
     {
