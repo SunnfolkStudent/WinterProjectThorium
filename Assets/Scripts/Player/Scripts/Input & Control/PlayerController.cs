@@ -1,4 +1,7 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+using UnityEngine.UIElements.InputSystem;
 
 [RequireComponent(typeof(PlayerMovement), typeof(InputManager), typeof(Player1Attack))]
 public class PlayerController : MonoBehaviour
@@ -9,13 +12,13 @@ public class PlayerController : MonoBehaviour
     private InputManager _input;
     private Vector2 movementInput;
     private PlayerAnimation _playerAnimation;
-    
    
     
+     
     [Header("PlayerCharacter")]
     public bool _p1 = false;
     public bool _p2 = false;
-
+    
     private void Start()
     {
         _movement = GetComponent<PlayerMovement>();
@@ -36,11 +39,11 @@ public class PlayerController : MonoBehaviour
     {
         if (_p1)
         {
-            _attack1.UpdateAttack(_input.AttackPressed);
+            _attack1.UpdateAttack(_input.AttackPressed, _input.AttackPressed2);
         }
         else if (_p2)
         {
-            _attack2.UpdateAttack(_input.AttackPressed, _input.LookDirection);
+            _attack2.UpdateAttack(_input.AttackPressed, _input.AttackPressed2, _input.LookDirection);
         }
         
         _playerAnimation.UpdateAnimation(_input.MoveDirection, _input.AttackPressed);
@@ -52,5 +55,8 @@ public class PlayerController : MonoBehaviour
         _movement.UpdateMovement(_input.MoveDirection);
     }
 
-   
+    public void PauseGame()
+    {
+        SceneManager.LoadScene($"PauseMenu");
+    }
 }

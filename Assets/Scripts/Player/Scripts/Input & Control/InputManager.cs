@@ -2,6 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.Interactions;
+using UnityEngine.SceneManagement;
 
 
 public class InputManager : MonoBehaviour
@@ -13,10 +15,31 @@ public class InputManager : MonoBehaviour
     public bool activeP1 = false;
     public bool activeP2 = false; 
     
+    
+    
+    
     public Vector2 MoveDirection { get; private set; }
     public Vector2 LookDirection { get; private set; }
     public bool InteractPressed { get; private set; }
     public bool AttackPressed  { get; private set; }
+    public bool AttackPressed2  { get; private set; }
+    public bool PausePressed  { get; private set; }
+
+    public void OnPause(InputAction.CallbackContext context)
+    {
+        print("paused");
+        PausePressed = context.action.triggered;
+
+        if (PausePressed)
+        {
+            
+        }
+    }
+
+    public static void LoadScene(string sceneName, LoadSceneMode mode)
+    {
+        
+    }
     
     public void OnMove(InputAction.CallbackContext context)
     {
@@ -27,17 +50,55 @@ public class InputManager : MonoBehaviour
     {
         InteractPressed = context.action.triggered;
     }
+    
 
-    public void OnAttack(InputAction.CallbackContext context)
+    /*public void OnAttack(InputAction.CallbackContext context)
     {
-        AttackPressed = context.action.triggered;
+        switch (context.phase)
+        {
+            case InputActionPhase.Performed:
+                
+                if (context.interaction is TapInteraction)
+                {
+                    AttackPressed = context.action.triggered;
+                }
+                break;
+            
+        }
+    }*/
+
+    public void OnHeavyAttack(InputAction.CallbackContext context)
+    {
+        Debug.Log("HHUHUUHUh");
+        switch (context.phase)
+        {
+            case InputActionPhase.Performed:
+
+                if (context.interaction is SlowTapInteraction)
+                {
+                    AttackPressed2 = context.action.triggered;
+                }
+                else if (context.interaction is TapInteraction)
+                {
+                    AttackPressed  = context.action.triggered;
+                }
+                break;
+            
+            case InputActionPhase.Canceled:
+                if (context.interaction is SlowTapInteraction)
+                {
+                    AttackPressed = context.action.triggered;
+                }
+
+                break;
+
+        }
     }
 
     #endregion
     
     private void Start() => LookDirection = Vector2.right;
-
-  
+    
 
     private void Update()
     {

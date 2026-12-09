@@ -15,23 +15,26 @@ public class Player1Attack : MonoBehaviour
     private void Update()
     {
         CheckMeleeTimer();
-        
     }
 
-
-    public void UpdateAttack(bool attackPressed)
+    public void UpdateAttack(bool attackPressed, bool attackPressed2)
     {
-        if (attackPressed)
+        if (attackPressed2 && !isAttacking)
         {
-            if (!isAttacking)
-            {
-                print("HELLP?");
-                player1HeavyAttack.SetActive(true);
-                isAttacking = true;
-                //Animation
-                //Sound effect
-            }
-
+            print("Heavy1");
+            player1HeavyAttack.SetActive(true);
+            isAttacking = true;
+            //Animation
+            //Sound effect
+            
+        }
+        else if (attackPressed && !isAttacking)
+        {
+            print("Light1");
+            player1LightAttack.SetActive(true);
+            isAttacking = true;
+            //Animation
+            //Sound effect
         }
 
     }
@@ -46,6 +49,7 @@ public class Player1Attack : MonoBehaviour
                 isAttacking = false;
                 atkTimer = 0;
                 player1HeavyAttack.SetActive(false);
+                player1LightAttack.SetActive(false);
                 
             }
         }
