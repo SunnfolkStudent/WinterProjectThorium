@@ -96,7 +96,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639323258651637316
+  lastModified: 639323353581244914
   FileSizes: []
   Exists: 1
 --- !u!114 &-1066315897543576391
@@ -114,10 +114,10 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639323258651652390
+  lastModified: 639323353581255052
   FileSizes:
   - Name: 
-    Value: 950
+    Value: 1008
   Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -139,13 +139,14 @@ MonoBehaviour:
   - {fileID: -5734822900315653218}
   - {fileID: -8195278126234949269}
   - {fileID: -6908084261620623960}
+  - {fileID: 1234897830664293835}
   EditorParameters: []
   MasterBanks:
   - {fileID: -4975386496363853085}
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639323258651652390
+  cacheTime: 639323353581255052
   SerializableEventsDict:
   - key: event:/Dragons/Buck/Tail_Swipe
     index: 0
@@ -155,6 +156,33 @@ MonoBehaviour:
     index: 2
   - key: event:/Dragons/Blaze/Spark_Attack
     index: 3
+--- !u!114 &1234897830664293835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Levels/Level_1
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Levels/Level_1
+  Guid:
+    Data1: -1671669221
+    Data2: 1175997096
+    Data3: 44826559
+    Data4: 967160100
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 60108
 --- !u!114 &4340764220166584593
 MonoBehaviour:
   m_ObjectHideFlags: 0
