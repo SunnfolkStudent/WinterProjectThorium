@@ -1,10 +1,11 @@
 using System;
+using MenuSystem;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-public class MenuScript : MonoBehaviour
+public class MenuScript : PauseMenu
 {
     #region MainMenu
     
@@ -20,21 +21,18 @@ public class MenuScript : MonoBehaviour
     #endregion
 
     #region PauseScreen
+    
+    // redundant; new pauseFunction in effect; => see "PauseMenu" script; 
+  /*  public void PauseGame()
+    { SceneManager.LoadScene("PauseScreen"); } */
 
-    public void PauseGame()
-    {
-        SceneManager.LoadScene("PauseScreen");
-    }
-
-    public void ResumeGame()
-    {
-        SceneManager.LoadScene("SampleScene");
-    }
+  public void ResumeGame()
+  { // redundant; new pauseFunction in effect; => see "PauseMenu" script; 
+     /* SceneManager.LoadScene("SampleScene"); */
+      pauseScreen.SetActive(false); }
 
     public void ReturnToMenu()
-    {
-        SceneManager.LoadScene("MainMenu");
-    }
+    { SceneManager.LoadScene("MainMenu"); }
 
     #endregion
     
