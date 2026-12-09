@@ -9,6 +9,7 @@ public class PlayerMovement : MonoBehaviour
     private Transform _transform; 
     private Rigidbody2D _rigidbody2D;
     public Transform playerAim;
+    public FMODUnity.EventReference f_walk;
     
     #endregion
     
