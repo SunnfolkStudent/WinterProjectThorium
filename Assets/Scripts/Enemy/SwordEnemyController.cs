@@ -77,6 +77,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
     
     private void Update()
     {
+        
         if (!_canMove) return;
         switch (_state)
         {
@@ -108,7 +109,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
         enemySwordAim.rotation = Quaternion.LookRotation(Vector3.forward, _playerDirection * -1);
         // ReSharper disable once Unity.PreferNonAllocApi
         
-        if (transform.position.x < target1.position.x ||  transform.position.x < target2.position.x)
+        if (transform.position.x < targetTrue.position.x)
         {
             transform.localScale = new Vector2(1, 1);
         }
@@ -219,7 +220,6 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
 
     private void UpdateAnimations()
     {
-        
         _animator.SetBool("Moving", _velocity.magnitude > 0);
         var directionNormalized = _trueDir.normalized;
         _animator.SetFloat("X", directionNormalized.x);

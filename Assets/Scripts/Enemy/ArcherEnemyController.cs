@@ -64,6 +64,8 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
     
     private RaycastHit2D _hit;
     
+    private Animator _animator;
+    
     
     private void Update()
     {
@@ -100,7 +102,16 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         _trueDir = _playerDirection / _distance;
         // ReSharper disable once Unity.PreferNonAllocApi
         
+        if (transform.position.x < targetTrue.position.x)
+        {
+            transform.localScale = new Vector2(1, 1);
+        }
+        else
+        {
+            transform.localScale = new Vector2(-1, 1);
+        }
         
+        UpdateAnimations();
     }
 
     public bool hasLineOfSight;
@@ -227,6 +238,14 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         _canMove = setValue;
     }
 
+    private void UpdateAnimations()
+    {
+        _animator.SetBool("Moving", _velocity.magnitude > 0);
+        var directionNormalized = _trueDir.normalized;
+        _animator.SetFloat("X", directionNormalized.x);
+        _animator.SetFloat("Y", directionNormalized.y);
+    }
+    
     private void OnDrawGizmos()
     {
         Debug.DrawRay(transform.position, _trueDir, hasLineOfSight ? Color.green : Color.red);
