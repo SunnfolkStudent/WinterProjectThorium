@@ -12,6 +12,7 @@ public class PlayerController : MonoBehaviour
     private InputManager _input;
     private Vector2 movementInput;
     private PlayerAnimation _playerAnimation;
+    private PlayerInput _playerInput;
    
     
      
@@ -32,18 +33,22 @@ public class PlayerController : MonoBehaviour
         }
         _input = GetComponent<InputManager>();
         _playerAnimation = GetComponent<PlayerAnimation>();
-        
+        _playerInput = GetComponent<PlayerInput>();
     }
+
+    private bool _lightAttack;
 
     private void Update()
     {
         if (_p1)
         {
-            _attack1.UpdateAttack(_input.AttackPressed, _input.AttackPressed2);
+            _attack1.UpdateAttack(_input.AttackPressed);
+            _attack1.UpdateAttack2(_input.AttackPressed2);
         }
         else if (_p2)
         {
-            _attack2.UpdateAttack(_input.AttackPressed, _input.AttackPressed2, _input.LookDirection);
+            _attack2.UpdateAttack(_input.AttackPressed);
+            _attack2.UpdateAttack2(_input.AttackPressed2, _input.LookDirection);
         }
         
         _playerAnimation.UpdateAnimation(_input.MoveDirection, _input.AttackPressed);

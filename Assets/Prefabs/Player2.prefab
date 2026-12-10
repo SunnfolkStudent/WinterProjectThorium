@@ -272,8 +272,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c302856e3c55cf41b071d7d0b9fe96d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
-  activeP1: 0
-  activeP2: 1
   directions: []
 --- !u!114 &6767017349541207821
 MonoBehaviour:
@@ -420,6 +418,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 8fff6245-0894-4aa0-8d38-6c9c1184030b
     m_ActionName: 'Player/Pause[/XInputControllerWindows/start,/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: aac5284e-bf33-46ef-982d-821ba8d63d3c
+    m_ActionName: 'Player/UnPause[/XInputControllerWindows/start,/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Keyboard&Mouse
   m_DefaultActionMap: Player
@@ -437,7 +439,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 930176d228381914da0183da10ae5759, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
-  attackTime: 0
+  attackTime: 0.3
 --- !u!114 &789295161585108386
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -507,8 +509,9 @@ MonoBehaviour:
   player2LightAttack: {fileID: 3930639470354264743}
   projectileSpeed: 10
   spawnTime: 0.3
-  attack: 0
   isAttacking: 0
+  atkTimer: 0
+  lightAttackTimer: 0.3
 --- !u!1 &3930639470354264743
 GameObject:
   m_ObjectHideFlags: 0
@@ -537,8 +540,8 @@ Transform:
   m_GameObject: {fileID: 3930639470354264743}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -5.57, z: 0}
-  m_LocalScale: {x: 2.4501283, y: 8.994303, z: 1.7212}
+  m_LocalPosition: {x: 0, y: -4.71, z: 0}
+  m_LocalScale: {x: 10.860767, y: 5.7300014, z: 1.6673125}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 5237609598871839840}

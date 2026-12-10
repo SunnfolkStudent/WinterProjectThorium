@@ -13,40 +13,6 @@ public class InputManager : MonoBehaviour
     #region Variables
 
     private Vector2 InputMoveDirection;
-
-    #region new attempt [w.i.p.]
-
-    public int pauseScreensOpen = 0; 
-    public bool isPaused; 
-    public PlayerInput playerInput;
-    [SerializeField] private GameObject pauseMenuPanel;
-
-    
-    // [/**/] is for reference only
- /*   public void TogglePause(InputAction.CallbackContext context)
-    {
-        if (!pauseMenuPanel.activeInHierarchy)
-        {
-            Time.timeScale = 0;
-            playerInput.SwitchCurrentActionMap("UI");
-            pauseMenuPanel.SetActive(true);
-            InputSystem.settings.updateMode = 
-                InputSettings.UpdateMode.ProcessEventsInDynamicUpdate;
-            Debug.Log("Game Paused"); 
-            //isPaused = true;
-        }
-        else if (pauseMenuPanel.activeInHierarchy)
-        {
-            Time.timeScale = 1;
-            playerInput.SwitchCurrentActionMap("Player");
-            pauseMenuPanel.SetActive(false);
-            InputSystem.settings.updateMode = 
-                InputSettings.UpdateMode.ProcessEventsInFixedUpdate; 
-            Debug.Log("Game Unpaused");
-        }
-    }*/
-    
-    #endregion
     
     public Vector2 MoveDirection { get; private set; }
     public Vector2 LookDirection { get; private set; }
@@ -57,89 +23,45 @@ public class InputManager : MonoBehaviour
     public bool UnPausePressed { get; private set; }
     
     #endregion
-
-    #region PauseScreenFunction
-    
- /*   // calls on the pause function in InputSystem_Player
-    public void OnPause(InputAction.CallbackContext context)
-    { Debug.Log("pausing");
-        LoadPauseScreen(); }  // loads pauseScreen; 
-
-    public void OnUnPause(InputAction.CallbackContext context)
-    { Debug.Log("unpausing");
-        UnloadPauseScreen(); } // unloads pauseScreen; */
-
-
-    private void FixedUpdate()
-    {
-        if (pauseScreensOpen > 1)
-        {
-            SceneManager.UnloadSceneAsync("PauseScreen"); 
-            pauseScreensOpen++;
-            Time.timeScale = 0f;
-        }
-        
-        if ((Keyboard.current.escapeKey.isPressed) && (!isPaused))
-        { LoadPauseScreen(); }
-        else if ((Keyboard.current.escapeKey.isPressed) && (isPaused))
-        {
-            UnloadPauseScreen();
-            pauseScreensOpen--; 
-            Time.timeScale = 1f;
-        }
-    }
-
-    // if the pauseButton is pressed, the pauseMenu loads as an addition to the current scene
-    private void LoadPauseScreen()
-    { if ((!isPaused) && pauseScreensOpen >= 0)
-        { SceneManager.LoadScene("PauseScreen", LoadSceneMode.Additive); }
-        pauseScreensOpen++;
-        Debug.Log("Loading pause screen");
-        playerInput.SwitchCurrentActionMap("UI");
-        Time.timeScale = 0f;
-        isPaused = true; }
-    
-    // if the pauseButton is pressed whilst the pauseMenu is loaded, the pauseMenu is unloaded
-    private void UnloadPauseScreen()
-    { if ((isPaused) && pauseScreensOpen <= 1)
-        { SceneManager.UnloadSceneAsync("PauseScreen"); }
-        pauseScreensOpen--; 
-        Debug.Log("Unloading pause screen"); 
-        playerInput.SwitchCurrentActionMap("Player");
-        Time.timeScale = 1f; 
-        isPaused = false; }
-    
-    #endregion
-    
-    
     
     public void OnMove(InputAction.CallbackContext context)
-    {
-        InputMoveDirection = context.ReadValue<Vector2>();
-    }
+    { InputMoveDirection = context.ReadValue<Vector2>(); }
 
     public void OnInteract(InputAction.CallbackContext context)
-    {
-        InteractPressed = context.action.triggered;
-    }
-    
+    { InteractPressed = context.action.triggered; }
 
-    /*public void OnAttack(InputAction.CallbackContext context)
+    public async void OnAttack(InputAction.CallbackContext context)
     {
+        if (context.action.name != "Attack")
+        {
+            Debug.Log("Non-attack trigger");
+            return;
+        }
+        Debug.Log("regular attack");
         switch (context.phase)
         {
             case InputActionPhase.Performed:
-                
+                Debug.Log(context.action.name + $"performed");
                 if (context.interaction is TapInteraction)
                 {
+                    
+                    AttackPressed = context.action.triggered;
+                    await Awaitable.NextFrameAsync();
+                    AttackPressed = false;
+                }
+                break;
+            case InputActionPhase.Canceled:
+                Debug.Log(context.action.name + $"canceled");
+                if (context.interaction is SlowTapInteraction)
+                {
+                    
                     AttackPressed = context.action.triggered;
                 }
                 break;
-            
         }
-    }*/
+    }
 
-    public void OnHeavyAttack(InputAction.CallbackContext context)
+    public async void OnHeavyAttack(InputAction.CallbackContext context)
     {
         Debug.Log("HHUHUUHUh");
         switch (context.phase)
@@ -149,21 +71,11 @@ public class InputManager : MonoBehaviour
                 if (context.interaction is SlowTapInteraction)
                 {
                     AttackPressed2 = context.action.triggered;
-                }
-                else if (context.interaction is TapInteraction)
-                {
-                    AttackPressed  = context.action.triggered;
-                }
-                break;
-            
-            case InputActionPhase.Canceled:
-                if (context.interaction is SlowTapInteraction)
-                {
-                    AttackPressed = context.action.triggered;
+                    await Awaitable.NextFrameAsync();
+                    AttackPressed2 = false;
                 }
 
                 break;
-
         }
     }
     
@@ -174,7 +86,9 @@ public class InputManager : MonoBehaviour
     {
         MoveDirection = SetMoveDirection();
         if (MoveDirection != Vector2.zero) LookDirection = MoveDirection; 
+        
     }
+    
 
     #region 8 DIR Movement
     

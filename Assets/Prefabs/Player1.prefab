@@ -28,8 +28,8 @@ Transform:
   m_GameObject: {fileID: 351305919672821489}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -4.96, z: 0}
-  m_LocalScale: {x: 4.196936, y: 4.196936, z: 4.196936}
+  m_LocalPosition: {x: 0, y: -5.8, z: 0}
+  m_LocalScale: {x: 5.146703, y: 5.146703, z: 5.146703}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 88555727630548958}
@@ -255,7 +255,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1653428480938325310
 Transform:
   m_ObjectHideFlags: 0
@@ -265,8 +265,8 @@ Transform:
   m_GameObject: {fileID: 3168492107337484749}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: -7.11, z: 0}
-  m_LocalScale: {x: 8.798514, y: 2.3862915, z: 1}
+  m_LocalPosition: {x: 0, y: -8.23, z: 0}
+  m_LocalScale: {x: 12.098054, y: 3.3143203, z: 1.3889}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 88555727630548958}
@@ -543,8 +543,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c302856e3c55cf41b071d7d0b9fe96d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
-  activeP1: 0
-  activeP2: 0
   directions: []
 --- !u!114 &3856913147237557928
 MonoBehaviour:
@@ -722,6 +720,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 8fff6245-0894-4aa0-8d38-6c9c1184030b
     m_ActionName: 'Player/Pause[/XInputControllerWindows/start,/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: aac5284e-bf33-46ef-982d-821ba8d63d3c
+    m_ActionName: 'Player/UnPause[/XInputControllerWindows/start,/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Gamepad
   m_DefaultActionMap: Player
