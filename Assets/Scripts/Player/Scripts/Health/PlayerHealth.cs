@@ -10,8 +10,6 @@ namespace Healing
     {
         public int health;
         public int maxHealth;
-
-        public GameObject deathScreen; 
         
         [SerializeField] public int healingProperty; // how much HealingItem heals the player; 
 
@@ -22,29 +20,15 @@ namespace Healing
         public void TakeDamage(int damage)
         { health -= damage;
             if (health <= 0)
-            { transform.parent.parent.gameObject.SetActive(false); 
+            { 
+                transform.parent.parent.gameObject.SetActive(false); 
                 print("Player is dead"); 
-                deathScreen.SetActive(true); } // enables deathScreen; 
-            Time.timeScale = 0; } // freezes time upon death; 
-
-        public void Update()
-        {
-            if (Keyboard.current.oKey.wasPressedThisFrame)
-            {
-                Debug.Log("L is Real"); 
-                deathScreen.SetActive(true); // enables deathScreen; 
-                Time.timeScale = 0; // freezes time upon death; 
-            }
-            
-            if (health <= 0)
-            {
-                deathScreen.SetActive(true); // enables deathScreen; 
-                Time.timeScale = 0; // freezes time upon death;
-            } 
-        }
+            }  
+            Time.timeScale = 0; // freezes time upon death; 
+        } 
         
         
-
+        
         #region Healing with Item on Ground
 
         // instantiates Healing; 
