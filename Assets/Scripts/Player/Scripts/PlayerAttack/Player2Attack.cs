@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,8 +12,9 @@ public class Player2Attack : MonoBehaviour
     public float spawnTime;
     private float _spawnTimeCounter;
     private Vector2 _spawnPosition;
-    public bool attack;
     public bool isAttacking;
+    public float atkTimer;
+    public float lightAttackTimer;
     
     
     
@@ -23,42 +25,35 @@ public class Player2Attack : MonoBehaviour
     {
         _transform = GetComponent<Transform>();
     }
-    
 
-    public void UpdateAttack(bool attackPressed, bool attackPressed2, Vector2 moveDirection)
+    private void Update()
     {
-       
-        if (attackPressed)
+        CheckMeleeTimer();
+    }
+
+    public void UpdateAttack(bool attackPressed)
+    {
+        if (!attackPressed) return;
+        print("Hallo1");
+        if (!isAttacking)
         {
-            print("Hallo1");
-            if (!isAttacking)
-            {
-                player2LightAttack.SetActive(true);
-                isAttacking = true;
-                //Animation
-                //Sound effect
+            player2LightAttack.SetActive(true);
+            isAttacking = true;
+            //Sound effect
                 
-                
-            }
         }
+    }
+
+    public void UpdateAttack2( bool attackPressed2, Vector2 moveDirection)
+    {
+        if (!attackPressed2) return;
         
-        if (attackPressed2)
-        {
             print("Hello2");
             if (!(Time.time > _spawnTimeCounter)) return;
-            
-            if (attackPressed)
-            {
-                player2LightAttack.SetActive(true);
-                isAttacking = true;
-                //Animation
-                //Sound effect
-            }
-            
             StartCoroutine(FireDelay(moveDirection));
-        }
-        
-        
+            //Sound effect
+            
+
         IEnumerator FireDelay(Vector2 direction)
         {
             _spawnTimeCounter = Time.time + spawnTime;
@@ -86,5 +81,21 @@ public class Player2Attack : MonoBehaviour
             }
             return _spawnPosition;
         }
+    }
+    private void CheckMeleeTimer()
+    {
+        if (isAttacking)
+        {
+            atkTimer += Time.deltaTime;
+            if (atkTimer > lightAttackTimer)
+            {
+                isAttacking = false;
+                atkTimer = 0;
+                //player1HeavyAttack.SetActive(false);
+                player2LightAttack.SetActive(false);
+                
+            }
+        }
+
     }
 }

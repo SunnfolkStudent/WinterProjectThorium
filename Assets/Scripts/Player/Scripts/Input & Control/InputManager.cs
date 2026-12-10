@@ -31,22 +31,38 @@ public class InputManager : MonoBehaviour
     { InteractPressed = context.action.triggered; }
     
 
-    /*public void OnAttack(InputAction.CallbackContext context)
+    public async void OnAttack(InputAction.CallbackContext context)
     {
+        if (context.action.name != "Attack")
+        {
+            Debug.Log("Non-attack trigger");
+            return;
+        }
+        Debug.Log("regular attack");
         switch (context.phase)
         {
             case InputActionPhase.Performed:
-                
+                Debug.Log(context.action.name + $"performed");
                 if (context.interaction is TapInteraction)
                 {
+                    
+                    AttackPressed = context.action.triggered;
+                    await Awaitable.NextFrameAsync();
+                    AttackPressed = false;
+                }
+                break;
+            case InputActionPhase.Canceled:
+                Debug.Log(context.action.name + $"canceled");
+                if (context.interaction is SlowTapInteraction)
+                {
+                    
                     AttackPressed = context.action.triggered;
                 }
                 break;
-            
         }
-    }*/
+    }
 
-    public void OnHeavyAttack(InputAction.CallbackContext context)
+    public async void OnHeavyAttack(InputAction.CallbackContext context)
     {
         Debug.Log("HHUHUUHUh");
         switch (context.phase)
@@ -56,21 +72,11 @@ public class InputManager : MonoBehaviour
                 if (context.interaction is SlowTapInteraction)
                 {
                     AttackPressed2 = context.action.triggered;
-                }
-                else if (context.interaction is TapInteraction)
-                {
-                    AttackPressed  = context.action.triggered;
-                }
-                break;
-            
-            case InputActionPhase.Canceled:
-                if (context.interaction is SlowTapInteraction)
-                {
-                    AttackPressed = context.action.triggered;
+                    await Awaitable.NextFrameAsync();
+                    AttackPressed2 = false;
                 }
 
                 break;
-
         }
     }
     
@@ -81,7 +87,9 @@ public class InputManager : MonoBehaviour
     {
         MoveDirection = SetMoveDirection();
         if (MoveDirection != Vector2.zero) LookDirection = MoveDirection; 
+        
     }
+    
 
     #region 8 DIR Movement
     
