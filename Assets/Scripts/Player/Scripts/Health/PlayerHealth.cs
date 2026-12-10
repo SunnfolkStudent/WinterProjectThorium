@@ -24,7 +24,7 @@ namespace Healing
                 transform.parent.parent.gameObject.SetActive(false); 
                 print("Player is dead"); 
             }  
-            Time.timeScale = 0; // freezes time upon death; 
+            
         } 
         
         

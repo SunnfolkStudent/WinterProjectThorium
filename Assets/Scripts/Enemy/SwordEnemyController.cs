@@ -56,7 +56,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
         health = maxHealth;
         _agent = GetComponent<NavMeshAgent>();
         _state = States.Idle;
-       
+       _animator = GetComponent<Animator>();
     }
     private void OnEnable()
     {
@@ -71,6 +71,8 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
     private Vector2 _trueDir;
     
     private RaycastHit2D _hit;
+    
+    private Animator _animator;
     
     
     private void Update()
@@ -106,8 +108,16 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
         enemySwordAim.rotation = Quaternion.LookRotation(Vector3.forward, _playerDirection * -1);
         // ReSharper disable once Unity.PreferNonAllocApi
         
+        if (transform.position.x < target1.position.x ||  transform.position.x < target2.position.x)
+        {
+            transform.localScale = new Vector2(1, 1);
+        }
+        else
+        {
+            transform.localScale = new Vector2(-1, 1);
+        }
         
-        
+        UpdateAnimations();
     }
 
     public bool hasLineOfSight;
@@ -205,6 +215,15 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
     {
         _agent.enabled = setValue;
         _canMove = setValue;
+    }
+
+    private void UpdateAnimations()
+    {
+        
+        _animator.SetBool("Moving", _velocity.magnitude > 0);
+        var directionNormalized = _trueDir.normalized;
+        _animator.SetFloat("X", directionNormalized.x);
+        _animator.SetFloat("Y", directionNormalized.y);
     }
 
     private void OnDrawGizmos()
