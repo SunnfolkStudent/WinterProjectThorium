@@ -127,6 +127,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1209544850132980499, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: f_walk.Path
+      value: event:/Dragons/Blaze/Walk/Walk
+      objectReference: {fileID: 0}
+    - target: {fileID: 1209544850132980499, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: f_walk.Guid.Data1
+      value: -1169404543
+      objectReference: {fileID: 0}
+    - target: {fileID: 1209544850132980499, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: f_walk.Guid.Data2
+      value: 1237316186
+      objectReference: {fileID: 0}
+    - target: {fileID: 1209544850132980499, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: f_walk.Guid.Data3
+      value: 1067577021
+      objectReference: {fileID: 0}
+    - target: {fileID: 1209544850132980499, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: f_walk.Guid.Data4
+      value: -2087952886
+      objectReference: {fileID: 0}
     - target: {fileID: 2154046741641281306, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_Name
       value: Player2
@@ -376,68 +396,10 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!1001 &2120254975
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -4.250838
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.6896897
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4495585090055563451, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_Name
-      value: Player1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1474807670}
   - {fileID: 1039856509}
-  - {fileID: 2120254975}
   - {fileID: 301796831}

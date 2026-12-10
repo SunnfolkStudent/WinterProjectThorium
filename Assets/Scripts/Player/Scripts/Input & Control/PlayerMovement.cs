@@ -27,7 +27,7 @@ public class PlayerMovement : MonoBehaviour
         
         Vector3 vector3 = (Vector3.left * moveDirection.normalized.x +  Vector3.down * moveDirection.normalized.y) ;
         playerAim.rotation = Quaternion.LookRotation(Vector3.forward, vector3);
-        
+        FMODUnity.RuntimeManager.PlayOneShotAttached(f_walk, gameObject);
       
         
         if (moveDirection.x != 0)

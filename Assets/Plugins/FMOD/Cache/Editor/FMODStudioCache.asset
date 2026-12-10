@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-8195278126234949269
+--- !u!114 &-8449790111709300798
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -10,50 +10,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Dragons/Blaze/Special_Attack
+  m_Name: event:/Menu/Main_Menu
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/Dragons/Blaze/Special_Attack
+  Path: event:/Menu/Main_Menu
   Guid:
-    Data1: -1671409575
-    Data2: 1320368247
-    Data3: -490357109
-    Data4: -1354712941
+    Data1: 473415461
+    Data2: 1115826337
+    Data3: 272116412
+    Data4: -1195200674
   Banks:
   - {fileID: -4975386496363853085}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2000
---- !u!114 &-6908084261620623960
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Dragons/Blaze/Spark_Attack
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/Dragons/Blaze/Spark_Attack
-  Guid:
-    Data1: -659130488
-    Data2: 1277077235
-    Data3: -1899583848
-    Data4: 1717123457
-  Banks:
-  - {fileID: -4975386496363853085}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1375
+  Length: 54260
 --- !u!114 &-5734822900315653218
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96,7 +69,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639324237353673994
+  lastModified: 639325212559678509
   FileSizes: []
   Exists: 1
 --- !u!114 &-1066315897543576391
@@ -114,10 +87,10 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639324237353693981
+  lastModified: 639325212559688562
   FileSizes:
   - Name: 
-    Value: 1008
+    Value: 1160
   Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -137,27 +110,32 @@ MonoBehaviour:
   EditorEvents:
   - {fileID: 4340764220166584593}
   - {fileID: -5734822900315653218}
-  - {fileID: -8195278126234949269}
-  - {fileID: -6908084261620623960}
   - {fileID: 1234897830664293835}
+  - {fileID: 6080980651336489148}
+  - {fileID: 7802496819390125023}
+  - {fileID: 9034523421275630042}
+  - {fileID: -8449790111709300798}
+  - {fileID: 4662662292774658248}
   EditorParameters: []
   MasterBanks:
   - {fileID: -4975386496363853085}
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639324237353693981
+  cacheTime: 639325212559688562
   SerializableEventsDict:
   - key: event:/Dragons/Buck/Tail_Swipe
     index: 0
   - key: event:/Dragons/Buck/Headbutt
     index: 1
-  - key: event:/Dragons/Blaze/Special_Attack
-    index: 2
-  - key: event:/Dragons/Blaze/Spark_Attack
-    index: 3
   - key: event:/Levels/Level_1
+    index: 2
+  - key: event:/Dragons/Blaze/Attack/Special_Attack
+    index: 3
+  - key: event:/Dragons/Blaze/Walk/Walk
     index: 4
+  - key: event:/Dragons/Blaze/Attack/Spark_Attack
+    index: 5
 --- !u!114 &1234897830664293835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -212,3 +190,111 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 868
+--- !u!114 &4662662292774658248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Menu/Losing
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Menu/Losing
+  Guid:
+    Data1: 459504760
+    Data2: 1289456390
+    Data3: -460385123
+    Data4: 875435388
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 40305
+--- !u!114 &6080980651336489148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Attack/Special_Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Attack/Special_Attack
+  Guid:
+    Data1: -1671409575
+    Data2: 1320368247
+    Data3: -490357109
+    Data4: -1354712941
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &7802496819390125023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Walk/Walk
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Walk/Walk
+  Guid:
+    Data1: -1169404543
+    Data2: 1237316186
+    Data3: 1067577021
+    Data4: -2087952886
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 589
+--- !u!114 &9034523421275630042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Attack/Spark_Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Attack/Spark_Attack
+  Guid:
+    Data1: -659130488
+    Data2: 1277077235
+    Data3: -1899583848
+    Data4: 1717123457
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1375
