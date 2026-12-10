@@ -49,6 +49,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         health = maxhealth;
         _agent = GetComponent<NavMeshAgent>();
         _state = States.Idle;
+        _animator = GetComponent<Animator>();
     }
     private void OnEnable()
     {
