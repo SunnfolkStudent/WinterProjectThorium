@@ -37,14 +37,14 @@ namespace Healing
             }
         }
 
-        public void OnTriggerExit2D(Collider2D other)
+   /*     public void OnTriggerExit2D(Collider2D other)
         {
             if (CompareTag("ActivatedMonolith"))
             {
                 monolith.SetActive(true);
                 activatedMonolith.SetActive(false);
             }
-        }
+        } */
 
         #region Resurrection
         
