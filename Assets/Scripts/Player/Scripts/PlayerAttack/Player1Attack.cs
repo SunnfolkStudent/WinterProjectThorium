@@ -17,25 +17,27 @@ public class Player1Attack : MonoBehaviour
         CheckMeleeTimer();
     }
 
-    public void UpdateAttack(bool attackPressed, bool attackPressed2)
+    public void UpdateAttack2(bool attackPressed2)
     {
-        if (attackPressed2 && !isAttacking)
-        {
+        if (!attackPressed2) return;
             print("Heavy1");
             player1HeavyAttack.SetActive(true);
             isAttacking = true;
             //Animation
             //Sound effect
             
-        }
-        else if (attackPressed && !isAttacking)
-        {
+        
+    }
+    public void UpdateAttack(bool attackPressed)
+    {
+
+        if (!attackPressed) return;
             print("Light1");
             player1LightAttack.SetActive(true);
             isAttacking = true;
             //Animation
             //Sound effect
-        }
+        
 
     }
 

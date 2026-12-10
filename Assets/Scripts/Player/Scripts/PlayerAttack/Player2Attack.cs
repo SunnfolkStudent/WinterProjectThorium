@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,8 +12,9 @@ public class Player2Attack : MonoBehaviour
     public float spawnTime;
     private float _spawnTimeCounter;
     private Vector2 _spawnPosition;
-    public bool attack;
     public bool isAttacking;
+    public float atkTimer;
+    public float lightAttackTimer;
     
     
     
@@ -23,11 +25,15 @@ public class Player2Attack : MonoBehaviour
     {
         _transform = GetComponent<Transform>();
     }
-    
+
+    private void Update()
+    {
+        CheckMeleeTimer();
+    }
+
 
     public void UpdateAttack(bool attackPressed, bool attackPressed2, Vector2 moveDirection)
     {
-       
         if (attackPressed)
         {
             print("Hallo1");
@@ -35,9 +41,7 @@ public class Player2Attack : MonoBehaviour
             {
                 player2LightAttack.SetActive(true);
                 isAttacking = true;
-                //Animation
                 //Sound effect
-                
                 
             }
         }
@@ -46,19 +50,13 @@ public class Player2Attack : MonoBehaviour
         {
             print("Hello2");
             if (!(Time.time > _spawnTimeCounter)) return;
-            
-            if (attackPressed)
-            {
-                player2LightAttack.SetActive(true);
-                isAttacking = true;
-                //Animation
-                //Sound effect
-            }
-            
             StartCoroutine(FireDelay(moveDirection));
+            //Sound effect
         }
-        
-        
+
+        return;
+
+
         IEnumerator FireDelay(Vector2 direction)
         {
             _spawnTimeCounter = Time.time + spawnTime;
@@ -86,5 +84,21 @@ public class Player2Attack : MonoBehaviour
             }
             return _spawnPosition;
         }
+    }
+    private void CheckMeleeTimer()
+    {
+        if (isAttacking)
+        {
+            atkTimer += Time.deltaTime;
+            if (atkTimer > lightAttackTimer)
+            {
+                isAttacking = false;
+                atkTimer = 0;
+                //player1HeavyAttack.SetActive(false);
+                player2LightAttack.SetActive(false);
+                
+            }
+        }
+
     }
 }

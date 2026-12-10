@@ -34,12 +34,17 @@ public class PlayerController : MonoBehaviour
         _playerAnimation = GetComponent<PlayerAnimation>();
         
     }
+    
+    
 
     private void Update()
     {
         if (_p1)
         {
-            _attack1.UpdateAttack(_input.AttackPressed, _input.AttackPressed2);
+            var lightAttack = _input.AttackPressed;
+            Debug.Log($"light attack; {lightAttack}");
+            _attack1.UpdateAttack(lightAttack);
+            _attack1.UpdateAttack2(_input.AttackPressed2);
         }
         else if (_p2)
         {

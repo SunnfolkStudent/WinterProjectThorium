@@ -119,70 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &170080015 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 351305919672821489, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-  m_PrefabInstance: {fileID: 3306450937301180414}
-  m_PrefabAsset: {fileID: 0}
---- !u!61 &170080018
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 170080015}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
-  m_EdgeRadius: 0
---- !u!114 &170080021
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 170080015}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e89b1a1ba866bff499f2ca84ddf9bd8a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageScript
-  damage: 4
 --- !u!1 &296388041
 GameObject:
   m_ObjectHideFlags: 0
@@ -371,6 +307,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2154046741641281306, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
   m_PrefabInstance: {fileID: 1927977942}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &878007714 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8354041111623960331, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+  m_PrefabInstance: {fileID: 1927977942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878007707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c302856e3c55cf41b071d7d0b9fe96d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InputManager
 --- !u!4 &960540412 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1922439744692546406, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
@@ -381,24 +328,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4928466831544093563, guid: 5ea6db6dea6b002499fd912ef4aef561, type: 3}
   m_PrefabInstance: {fileID: 4728279921201676837}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1266871389 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3930639470354264743, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
-  m_PrefabInstance: {fileID: 1927977942}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1266871393
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1266871389}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e89b1a1ba866bff499f2ca84ddf9bd8a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageScript
-  damage: 3
 --- !u!1 &1311668698
 GameObject:
   m_ObjectHideFlags: 0
@@ -846,6 +775,50 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player2
       objectReference: {fileID: 0}
+    - target: {fileID: 3249913307399455932, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: attackTime
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3788100576708704691, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: atkTimer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3788100576708704691, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: lightAttackTimer
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6256439347373595007, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: atkTimer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 878007714}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnHeavyAttack
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: InputManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6767017349541207821, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.62
@@ -889,10 +862,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3930639470354264743, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1266871393}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
 --- !u!4 &1935676748 stripped
 Transform:
@@ -983,93 +953,24 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3856913147237557928, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: player1LightAttack
-      value: 
-      objectReference: {fileID: 170080015}
     - target: {fileID: 4495585090055563451, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
       propertyPath: m_Name
       value: Player1
       objectReference: {fileID: 0}
     - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_DefaultControlScheme
-      value: Gamepad
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.size
-      value: 21
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_ActionId
-      value: 2f075746-a1e7-45db-b226-1bda886b6222
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[20].m_ActionId
-      value: 8fff6245-0894-4aa0-8d38-6c9c1184030b
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_ActionName
-      value: 'Player/HeavyAttack[/XInputControllerWindows/buttonWest,/Mouse/leftButton,/Keyboard/enter]'
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[20].m_ActionName
-      value: 'Player/Pause[/XInputControllerWindows/start,/Keyboard/escape]'
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.size
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 4495585090895322232}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: OnHeavyAttack
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: InputManager, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4590765734381029346, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 351305919672821489, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 170080018}
-    - targetCorrespondingSourceObject: {fileID: 351305919672821489, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 170080021}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
 --- !u!1 &4495585090895322225 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4495585090055563451, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
   m_PrefabInstance: {fileID: 3306450937301180414}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &4495585090895322232 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: -7718233616091575007, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
-  m_PrefabInstance: {fileID: 3306450937301180414}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4495585090895322225}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0c302856e3c55cf41b071d7d0b9fe96d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InputManager
 --- !u!1001 &4520850431368123926
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1210,11 +1111,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 902401580349082564, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -22.18
+      value: -10.08
       objectReference: {fileID: 0}
     - target: {fileID: 902401580349082564, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.46
+      value: 4.06
       objectReference: {fileID: 0}
     - target: {fileID: 902401580349082564, guid: dc6c8730d8966a940913f814b0652511, type: 3}
       propertyPath: m_LocalPosition.z

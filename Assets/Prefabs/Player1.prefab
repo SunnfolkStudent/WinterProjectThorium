@@ -236,6 +236,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   health: 0
   maxHealth: 100
+  deathScreen: {fileID: 0}
   healingProperty: 0
 --- !u!1 &3168492107337484749
 GameObject:
@@ -543,8 +544,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c302856e3c55cf41b071d7d0b9fe96d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
-  activeP1: 0
-  activeP2: 0
   directions: []
 --- !u!114 &3856913147237557928
 MonoBehaviour:
@@ -722,6 +721,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 8fff6245-0894-4aa0-8d38-6c9c1184030b
     m_ActionName: 'Player/Pause[/XInputControllerWindows/start,/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: aac5284e-bf33-46ef-982d-821ba8d63d3c
+    m_ActionName: 'Player/UnPause[/XInputControllerWindows/start,/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Gamepad
   m_DefaultActionMap: Player

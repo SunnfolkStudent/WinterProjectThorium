@@ -31,20 +31,37 @@ public class InputManager : MonoBehaviour
     { InteractPressed = context.action.triggered; }
     
 
-    /*public void OnAttack(InputAction.CallbackContext context)
+    public void OnAttack(InputAction.CallbackContext context)
     {
+        Debug.Log("regular attack");
         switch (context.phase)
         {
             case InputActionPhase.Performed:
                 
                 if (context.interaction is TapInteraction)
                 {
+                    Debug.Log(context.action.name + $"performed");
                     AttackPressed = context.action.triggered;
                 }
                 break;
-            
+            case InputActionPhase.Disabled:
+                
+                if (context.interaction is TapInteraction)
+                {
+                    Debug.Log(context.action.name + $"disabled");
+                    AttackPressed = context.action.triggered;
+                }
+                break;
+            case InputActionPhase.Canceled:
+                if (context.interaction is SlowTapInteraction)
+                {
+                    Debug.Log(context.action.name + $"canceled");
+                    AttackPressed = context.action.triggered;
+                }
+
+                break;
         }
-    }*/
+    }
 
     public void OnHeavyAttack(InputAction.CallbackContext context)
     {
@@ -57,20 +74,8 @@ public class InputManager : MonoBehaviour
                 {
                     AttackPressed2 = context.action.triggered;
                 }
-                else if (context.interaction is TapInteraction)
-                {
-                    AttackPressed  = context.action.triggered;
-                }
-                break;
-            
-            case InputActionPhase.Canceled:
-                if (context.interaction is SlowTapInteraction)
-                {
-                    AttackPressed = context.action.triggered;
-                }
 
                 break;
-
         }
     }
     
@@ -81,7 +86,9 @@ public class InputManager : MonoBehaviour
     {
         MoveDirection = SetMoveDirection();
         if (MoveDirection != Vector2.zero) LookDirection = MoveDirection; 
+        
     }
+    
 
     #region 8 DIR Movement
     
