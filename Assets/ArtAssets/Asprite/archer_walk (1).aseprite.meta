@@ -717,8 +717,8 @@ ScriptedImporter:
     uvTransform: {x: 1200, y: 2464}
   - name: Frame_28
     originalName: 
-    pivot: {x: 0.36802974, y: -0.17206983}
-    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
     rect:

@@ -1,8 +1,8 @@
-using System;
+using Healing;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Healing
+namespace Player
 {
     public class MonolithScript : PlayerHealth
     {
@@ -10,57 +10,24 @@ namespace Healing
         public GameObject p2;
         
         public GameObject monolith;
-        public GameObject activatedMonolith;
-        
-        private bool activeP1 = true;
-        private bool activeP2 = false;
 
-        public void OnTriggerStay2D(Collider2D collision)
+        public new void OnTriggerStay2D(Collider2D collision)
         {
-            if (CompareTag("Monolith"))
-            {
-                // if only p1 is alive, resurrect p2; 
-                if (activeP1)
-                { Debug.Log("monolith script triggered");
-                    ResurrectionP2(); }
-
-                // if only p2 is alive, resurrect p1;  
-                else if (activeP2)
-                { Debug.Log("monolith script triggered");
-                    ResurrectionP1(); }
+            if ((CompareTag("Monolith")) && Keyboard.current.leftShiftKey.isPressed)
+            { 
+                Debug.Log("monolith script triggered"); 
                 
-                // fully heal players; 
-                Healing(); 
+                Resurrection(); // resurrects other player; 
                 
-                monolith.SetActive(false);
-                activatedMonolith.SetActive(true);
-            }
-        }
-
-        public void OnTriggerExit2D(Collider2D other)
-        {
-            if (CompareTag("ActivatedMonolith"))
-            {
-                monolith.SetActive(true);
-                activatedMonolith.SetActive(false);
+                health = maxHealth; // fully heal players; 
             }
         }
 
         #region Resurrection
         
-        public void ResurrectionP1()
-        {
-            // activates p1
-            p1.SetActive(true);
-            activeP1 = true;
-        }
-
-        public void ResurrectionP2()
-        {
-            // activates p2
-            p2.SetActive(true);
-            activeP2 = true;
-        }
+        private void Resurrection() // activates both players; 
+        { p1.SetActive(true);
+            p2.SetActive(true); }
         
         #endregion
     }
