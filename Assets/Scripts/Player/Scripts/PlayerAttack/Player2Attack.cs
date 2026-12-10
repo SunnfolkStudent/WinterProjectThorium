@@ -31,31 +31,28 @@ public class Player2Attack : MonoBehaviour
         CheckMeleeTimer();
     }
 
-
-    public void UpdateAttack(bool attackPressed, bool attackPressed2, Vector2 moveDirection)
+    public void UpdateAttack(bool attackPressed)
     {
-        if (attackPressed)
+        if (!attackPressed) return;
+        print("Hallo1");
+        if (!isAttacking)
         {
-            print("Hallo1");
-            if (!isAttacking)
-            {
-                player2LightAttack.SetActive(true);
-                isAttacking = true;
-                //Sound effect
+            player2LightAttack.SetActive(true);
+            isAttacking = true;
+            //Sound effect
                 
-            }
         }
+    }
+
+    public void UpdateAttack2( bool attackPressed2, Vector2 moveDirection)
+    {
+        if (!attackPressed2) return;
         
-        if (attackPressed2)
-        {
             print("Hello2");
             if (!(Time.time > _spawnTimeCounter)) return;
             StartCoroutine(FireDelay(moveDirection));
             //Sound effect
-        }
-
-        return;
-
+            
 
         IEnumerator FireDelay(Vector2 direction)
         {
