@@ -3194,18 +3194,6 @@ PrefabInstance:
       value: HealingItem
       objectReference: {fileID: 0}
     - target: {fileID: 5754925206914630565, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 3.64
-      objectReference: {fileID: 0}
-    - target: {fileID: 5754925206914630565, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 3.64
-      objectReference: {fileID: 0}
-    - target: {fileID: 5754925206914630565, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 3.64
-      objectReference: {fileID: 0}
-    - target: {fileID: 5754925206914630565, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
       propertyPath: m_LocalPosition.x
       value: 250.1
       objectReference: {fileID: 0}
@@ -3245,14 +3233,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5754925206914630565, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8730574366409633483, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 44f09934adfafcf429467d98971fe285, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15568,7 +15548,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Healing.PlayerHealth
   health: 0
   maxHealth: 4
-  deathScreen: {fileID: 0}
   healingProperty: 2
 --- !u!1 &1856566869
 GameObject:

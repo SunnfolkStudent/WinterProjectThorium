@@ -29,7 +29,6 @@ public class InputManager : MonoBehaviour
 
     public void OnInteract(InputAction.CallbackContext context)
     { InteractPressed = context.action.triggered; }
-    
 
     public async void OnAttack(InputAction.CallbackContext context)
     {
