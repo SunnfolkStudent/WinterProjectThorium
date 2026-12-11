@@ -198,8 +198,8 @@ MonoBehaviour:
   attackMoveSpeed: 1.2
   followRange: 50
   attackRange: 10
-  atkDuration: 0.3
-  attackInterval: 1
+  atkDuration: 0.35
+  attackInterval: 0.75
   enemySwordAim: {fileID: 2079639340527520669}
   enemySwordAttack: {fileID: 9215736977859889307}
   isAttacking: 0
@@ -294,8 +294,8 @@ Transform:
   m_GameObject: {fileID: 9215736977859889307}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.6075, z: 0}
-  m_LocalScale: {x: 1.8415, y: 2.119014, z: 1.8415}
+  m_LocalPosition: {x: 0.8782196, y: -3.7491627, z: 0}
+  m_LocalScale: {x: 5.34162, y: 7.8691216, z: 1.8415}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2079639340527520669}

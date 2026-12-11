@@ -149,6 +149,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
 
     private void AttackState()
     {
+        _animator.SetBool("Attacking", true);
         if (_attackIntervalCounter < Time.time)
         {
             _attackIntervalCounter = Time.time + attackInterval;
@@ -162,6 +163,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
             PRB.transform.rotation = Quaternion.Euler(0, 0, angle);
             
             Destroy(projectileClone, 4f);
+            _animator.SetBool("Attacking", false);
         }
         
         
@@ -170,11 +172,13 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         {
             _agent.enabled = true;
             _state = States.Follow;
+            _animator.SetBool("Attacking", false);
         }
         else if (Vector2.Distance(targetTrue.position, transform.position) < fleeRange)
         {
             _agent.enabled = true;
             _state = States.Flee;
+            _animator.SetBool("Attacking", false);
         }
        
         #endregion
