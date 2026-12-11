@@ -15,6 +15,9 @@ public class Player2Attack : MonoBehaviour
     public bool isAttacking;
     public float atkTimer;
     public float lightAttackTimer;
+
+    public FMODUnity.EventReference f_ligthAttack;
+    public FMODUnity.EventReference f_heavyAttack;
     
     
     
@@ -39,7 +42,7 @@ public class Player2Attack : MonoBehaviour
         {
             player2LightAttack.SetActive(true);
             isAttacking = true;
-            //Sound effect
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_ligthAttack, gameObject);
                 
         }
     }
@@ -51,7 +54,7 @@ public class Player2Attack : MonoBehaviour
             print("Hello2");
             if (!(Time.time > _spawnTimeCounter)) return;
             StartCoroutine(FireDelay(moveDirection));
-            //Sound effect
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_heavyAttack, gameObject);
             
 
         IEnumerator FireDelay(Vector2 direction)

@@ -236,6 +236,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   health: 0
   maxHealth: 100
+  f_damage:
+    Guid:
+      Data1: 612993890
+      Data2: 1286559408
+      Data3: -51231559
+      Data4: -1837949724
+    Path: event:/Dragons/Buck/Damage
   healingProperty: 0
 --- !u!1 &3168492107337484749
 GameObject:
@@ -568,6 +575,20 @@ MonoBehaviour:
   atkTimer: 0
   heavyAttackTimer: 0.5
   lightAttackTimer: 0.3
+  f_heavyAttack:
+    Guid:
+      Data1: -155912365
+      Data2: 1258932407
+      Data3: -1151562063
+      Data4: -874410923
+    Path: event:/Dragons/Buck/Attack/Tail_Swipe
+  f_ligthAttack:
+    Guid:
+      Data1: 59150295
+      Data2: 1323321808
+      Data3: 1118870926
+      Data4: -1145202981
+    Path: event:/Dragons/Buck/Attack/Headbutt
 --- !u!114 &6331895700305463972
 MonoBehaviour:
   m_ObjectHideFlags: 0

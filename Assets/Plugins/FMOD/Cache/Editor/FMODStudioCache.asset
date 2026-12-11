@@ -69,9 +69,63 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325866397942603
+  lastModified: 639325965779678342
   FileSizes: []
   Exists: 1
+--- !u!114 &-2796686321863189096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Damage
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Damage
+  Guid:
+    Data1: 612993890
+    Data2: 1286559408
+    Data3: -51231559
+    Data4: -1837949724
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
+--- !u!114 &-2785658943501469814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Attack/Headbutt_Impact
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Attack/Headbutt_Impact
+  Guid:
+    Data1: 1836416807
+    Data2: 1169911079
+    Data3: -962753662
+    Data4: 202460943
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 687
 --- !u!114 &-1319958202824022616
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98,7 +152,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 687
+  Length: 750
 --- !u!114 &-1066315897543576391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -114,10 +168,10 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325866397954417
+  lastModified: 639325965779693494
   FileSizes:
   - Name: 
-    Value: 1220
+    Value: 1342
   Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -144,13 +198,16 @@ MonoBehaviour:
   - {fileID: 7849261347853950378}
   - {fileID: -6286856458587734539}
   - {fileID: -1319958202824022616}
+  - {fileID: -2785658943501469814}
+  - {fileID: 2496390728871920516}
+  - {fileID: -2796686321863189096}
   EditorParameters: []
   MasterBanks:
   - {fileID: -4975386496363853085}
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639325866397954417
+  cacheTime: 639325965779693494
   SerializableEventsDict:
   - key: event:/Levels/Level_1
     index: 0
@@ -170,6 +227,10 @@ MonoBehaviour:
     index: 7
   - key: event:/Dragons/Buck/Attack/Headbutt
     index: 8
+  - key: event:/Dragons/Buck/Attack/Headbutt_Impact
+    index: 9
+  - key: event:/Dragons/Blaze/Damage
+    index: 10
 --- !u!114 &1234897830664293835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -197,6 +258,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 60108
+--- !u!114 &2496390728871920516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Damage
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Damage
+  Guid:
+    Data1: -870963017
+    Data2: 1226566388
+    Data3: -744440649
+    Data4: -403606166
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 750
 --- !u!114 &4662662292774658248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -250,7 +338,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2000
+  Length: 906
 --- !u!114 &7802496819390125023
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -304,7 +392,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 868
+  Length: 250
 --- !u!114 &9034523421275630042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -331,4 +419,4 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 1375
+  Length: 625
