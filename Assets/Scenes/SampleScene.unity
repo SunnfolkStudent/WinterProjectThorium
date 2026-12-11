@@ -1587,24 +1587,24 @@ CompositeCollider2D:
         Y: 465000000
   - m_Collider: {fileID: 146719619}
     m_ColliderPaths:
-    - - X: 1535000064
+    - - X: 1533123200
         Y: 915000000
-      - X: 1248575104
+      - X: 1248574720
         Y: 915000000
-      - X: 1248575104
+      - X: 1248574720
         Y: 525000000
-      - X: 1535000064
+      - X: 1533123200
         Y: 525000000
   - m_Collider: {fileID: 146719620}
     m_ColliderPaths:
     - - X: 1905767552
         Y: 1275000064
-      - X: 1528188160
+      - X: 1471885312
         Y: 1275000064
-      - X: 1528188160
-        Y: 20896492
+      - X: 1471885312
+        Y: 20896454
       - X: 1905767552
-        Y: 20896492
+        Y: 20896454
   - m_Collider: {fileID: 146719621}
     m_ColliderPaths:
     - - X: 2244999936
@@ -1632,9 +1632,9 @@ CompositeCollider2D:
       - X: 2884999936
         Y: 85000000
       - X: 2884999936
-        Y: -165000496
+        Y: -172109584
       - X: 3524869376
-        Y: -165000496
+        Y: -172109584
   - m_Collider: {fileID: 146719626}
     m_ColliderPaths:
     - - X: 3367590400
@@ -1648,9 +1648,9 @@ CompositeCollider2D:
   - m_Collider: {fileID: 146719627}
     m_ColliderPaths:
     - - X: 3524999936
-        Y: -164999968
+        Y: -153151520
       - X: 3115000064
-        Y: -164999968
+        Y: -153151520
       - X: 3115000064
         Y: -395000480
       - X: 3524999936
@@ -1700,8 +1700,8 @@ CompositeCollider2D:
     - - {x: 336.75903, y: -48.77182}
       - {x: 336.75906, y: -39.50005}
       - {x: 352.5, y: -39.50002}
-      - {x: 352.49997, y: -16.499996}
-      - {x: 352.48694, y: -16.499968}
+      - {x: 352.49997, y: -15.315152}
+      - {x: 352.48694, y: -15.315124}
       - {x: 352.48697, y: 8.5}
       - {x: 352.5, y: 8.49997}
       - {x: 352.50003, y: -0.8144989}
@@ -1725,8 +1725,8 @@ CompositeCollider2D:
       - {x: 224.49997, y: 27.52163}
       - {x: 190.57675, y: 27.521658}
       - {x: 190.57674, y: 127.50001}
-      - {x: 152.81882, y: 127.499985}
-      - {x: 152.81879, y: 91.5}
+      - {x: 147.18854, y: 127.499985}
+      - {x: 147.1885, y: 91.5}
       - {x: -0.2749252, y: 91.49997}
       - {x: -0.2748959, y: 46.5}
       - {x: 81.5, y: 46.499973}
@@ -1741,13 +1741,15 @@ CompositeCollider2D:
       - {x: 124.9967, y: 15.5}
       - {x: 125.017395, y: 15.500029}
       - {x: 125.017426, y: 52.5}
-      - {x: 152.81882, y: 52.499973}
-      - {x: 152.81885, y: 2.0896492}
-      - {x: 190.57675, y: 2.0896785}
+      - {x: 147.18854, y: 52.499973}
+      - {x: 147.18855, y: 2.0896454}
+      - {x: 190.57675, y: 2.0896747}
       - {x: 190.57678, y: 2.1411114}
       - {x: 224.5, y: 2.141082}
       - {x: 224.50002, y: -16.5}
-      - {x: 311.5, y: -16.500078}
+      - {x: 288.5, y: -16.500029}
+      - {x: 288.50003, y: -17.210958}
+      - {x: 311.5, y: -17.210987}
       - {x: 311.50003, y: -48.77182}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
@@ -1860,7 +1862,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 139.17876, y: 72}
+  m_Offset: {x: 139.0849, y: 72}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1870,7 +1872,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 28.642487, y: 39}
+  m_Size: {x: 28.45485, y: 39}
   m_EdgeRadius: 0
 --- !u!61 &146719620
 BoxCollider2D:
@@ -1906,7 +1908,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 171.69778, y: 64.79482}
+  m_Offset: {x: 168.88264, y: 64.79482}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1916,7 +1918,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 37.757935, y: 125.41035}
+  m_Size: {x: 43.388214, y: 125.410355}
   m_EdgeRadius: 0
 --- !u!61 &146719621
 BoxCollider2D:
@@ -2228,7 +2230,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 332, y: -28.000023}
+  m_Offset: {x: 332, y: -27.4076}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2238,7 +2240,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 41, y: 23.000053}
+  m_Size: {x: 41, y: 24.184898}
   m_EdgeRadius: 0
 --- !u!61 &146719628
 BoxCollider2D:
@@ -2320,7 +2322,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 320.49347, y: -4.000025}
+  m_Offset: {x: 320.49347, y: -4.3554792}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2330,7 +2332,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 63.98694, y: 25.00005}
+  m_Size: {x: 63.98694, y: 25.710958}
   m_EdgeRadius: 0
 --- !u!4 &150655638 stripped
 Transform:
@@ -3423,7 +3425,7 @@ Transform:
   m_GameObject: {fileID: 264736260}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.81360483, y: 6.105, z: -10}
+  m_LocalPosition: {x: 7.4635925, y: 7.355, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3500,7 +3502,7 @@ MonoBehaviour:
   LateralAdjustment: 0
   FovRange: {x: 1, y: 100}
   DollyRange: {x: -100, y: 100}
-  OrthoSizeRange: {x: 12, y: 13}
+  OrthoSizeRange: {x: 8, y: 13}
 --- !u!4 &283069404 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5754925206914630565, guid: 9fe63bbeefef45b478c6b8416db18556, type: 3}
@@ -5660,7 +5662,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 12
+  orthographic size: 8
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -5685,7 +5687,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.997011, y: 8.713114, z: -10}
+  m_LocalPosition: {x: 11.95862, y: 7.355, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19823,11 +19825,11 @@ PrefabInstance:
       objectReference: {fileID: 2323662211601327272, guid: 9b152a88b5256dc4f8f89ad3bb6996fe, type: 3}
     - target: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.87720966
+      value: 7.5271854
       objectReference: {fileID: 0}
     - target: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.96
+      value: 11.21
       objectReference: {fileID: 0}
     - target: {fileID: 7654057392928106995, guid: cba08b2a975339544b62f4d28a581d93, type: 3}
       propertyPath: m_LocalPosition.z
@@ -21255,11 +21257,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.75
+      value: 7.4
       objectReference: {fileID: 0}
     - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.25
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 678202835368224341, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -22728,7 +22730,7 @@ Transform:
   m_GameObject: {fileID: 2057602600}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.81360483, y: 6.105, z: 0}
+  m_LocalPosition: {x: 7.4635925, y: 7.355, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
