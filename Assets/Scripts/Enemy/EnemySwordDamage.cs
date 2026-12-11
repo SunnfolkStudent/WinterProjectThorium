@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class EnemySwordDamage : MonoBehaviour
 {
-    private int _damage = 2;
+    [SerializeField] private int _damage = 2;
 
 
     private void OnTriggerEnter2D(Collider2D other)
