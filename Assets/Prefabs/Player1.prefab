@@ -531,6 +531,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 10
   playerAim: {fileID: 88555727630548958}
+  f_walk:
+    Guid:
+      Data1: -1711236918
+      Data2: 1119139364
+      Data3: 2041273263
+      Data4: -434128601
+    Path: event:/Dragons/Buck/Walk/Walk
 --- !u!114 &-7718233616091575007
 MonoBehaviour:
   m_ObjectHideFlags: 0

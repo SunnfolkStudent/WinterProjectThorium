@@ -27,7 +27,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 54260
---- !u!114 &-5734822900315653218
+--- !u!114 &-6286856458587734539
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -37,14 +37,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Dragons/Buck/Headbutt
+  m_Name: event:/Dragons/Buck/Walk/Walk
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/Dragons/Buck/Headbutt
+  Path: event:/Dragons/Buck/Walk/Walk
   Guid:
-    Data1: 59150295
-    Data2: 1323321808
-    Data3: 1118870926
-    Data4: -1145202981
+    Data1: -1711236918
+    Data2: 1119139364
+    Data3: 2041273263
+    Data4: -434128601
   Banks:
   - {fileID: -4975386496363853085}
   IsStream: 0
@@ -53,7 +53,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 868
+  Length: 718
 --- !u!114 &-4975386496363853085
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69,9 +69,36 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325212559678509
+  lastModified: 639325866397942603
   FileSizes: []
   Exists: 1
+--- !u!114 &-1319958202824022616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Attack/Headbutt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Attack/Headbutt
+  Guid:
+    Data1: 59150295
+    Data2: 1323321808
+    Data3: 1118870926
+    Data4: -1145202981
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 687
 --- !u!114 &-1066315897543576391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87,10 +114,10 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325212559688562
+  lastModified: 639325866397954417
   FileSizes:
   - Name: 
-    Value: 1160
+    Value: 1220
   Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -108,34 +135,41 @@ MonoBehaviour:
   - {fileID: -1066315897543576391}
   - {fileID: -4975386496363853085}
   EditorEvents:
-  - {fileID: 4340764220166584593}
-  - {fileID: -5734822900315653218}
   - {fileID: 1234897830664293835}
   - {fileID: 6080980651336489148}
   - {fileID: 7802496819390125023}
   - {fileID: 9034523421275630042}
   - {fileID: -8449790111709300798}
   - {fileID: 4662662292774658248}
+  - {fileID: 7849261347853950378}
+  - {fileID: -6286856458587734539}
+  - {fileID: -1319958202824022616}
   EditorParameters: []
   MasterBanks:
   - {fileID: -4975386496363853085}
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639325212559688562
+  cacheTime: 639325866397954417
   SerializableEventsDict:
-  - key: event:/Dragons/Buck/Tail_Swipe
-    index: 0
-  - key: event:/Dragons/Buck/Headbutt
-    index: 1
   - key: event:/Levels/Level_1
-    index: 2
+    index: 0
   - key: event:/Dragons/Blaze/Attack/Special_Attack
-    index: 3
+    index: 1
   - key: event:/Dragons/Blaze/Walk/Walk
-    index: 4
+    index: 2
   - key: event:/Dragons/Blaze/Attack/Spark_Attack
+    index: 3
+  - key: event:/Menu/Main_Menu
+    index: 4
+  - key: event:/Menu/Losing
     index: 5
+  - key: event:/Dragons/Buck/Attack/Tail_Swipe
+    index: 6
+  - key: event:/Dragons/Buck/Walk/Walk
+    index: 7
+  - key: event:/Dragons/Buck/Attack/Headbutt
+    index: 8
 --- !u!114 &1234897830664293835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -163,33 +197,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 60108
---- !u!114 &4340764220166584593
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Dragons/Buck/Tail_Swipe
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/Dragons/Buck/Tail_Swipe
-  Guid:
-    Data1: -155912365
-    Data2: 1258932407
-    Data3: -1151562063
-    Data4: -874410923
-  Banks:
-  - {fileID: -4975386496363853085}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 868
 --- !u!114 &4662662292774658248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -271,6 +278,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 589
+--- !u!114 &7849261347853950378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Attack/Tail_Swipe
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Attack/Tail_Swipe
+  Guid:
+    Data1: -155912365
+    Data2: 1258932407
+    Data3: -1151562063
+    Data4: -874410923
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 868
 --- !u!114 &9034523421275630042
 MonoBehaviour:
   m_ObjectHideFlags: 0

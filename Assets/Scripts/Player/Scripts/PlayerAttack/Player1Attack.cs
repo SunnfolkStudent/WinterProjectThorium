@@ -11,6 +11,8 @@ public class Player1Attack : MonoBehaviour
     public float heavyAttackTimer;
     public float lightAttackTimer;
 
+    public FMODUnity.EventReference f_heavyAttack;
+    public FMODUnity.EventReference f_ligthAttack;
 
     private void Update()
     {
@@ -24,7 +26,7 @@ public class Player1Attack : MonoBehaviour
             player1HeavyAttack.SetActive(true);
             isAttacking = true;
             //Animation
-            //Sound effect
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_heavyAttack, gameObject);
             
         
     }
@@ -36,7 +38,7 @@ public class Player1Attack : MonoBehaviour
             player1LightAttack.SetActive(true);
             isAttacking = true;
             //Animation
-            //Sound effect
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_ligthAttack, gameObject);
         
 
     }
