@@ -117,6 +117,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Healing.PlayerHealth
   health: 0
   maxHealth: 100
+  f_damage:
+    Guid:
+      Data1: -870963017
+      Data2: 1226566388
+      Data3: -744440649
+      Data4: -403606166
+    Path: event:/Dragons/Blaze/Damage
   healingProperty: 0
 --- !u!1 &2154046741641281306
 GameObject:
@@ -262,6 +269,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 10
   playerAim: {fileID: 5237609598871839840}
+  f_walk:
+    Guid:
+      Data1: -1169404543
+      Data2: 1237316186
+      Data3: 1067577021
+      Data4: -2087952886
+    Path: event:/Dragons/Blaze/Walk/Walk
 --- !u!114 &8354041111623960331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -507,6 +521,20 @@ MonoBehaviour:
   atkTimer: 0
   heavyAttackTimer: 0
   lightAttackTimer: 0
+  f_heavyAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  f_ligthAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!114 &3788100576708704691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -526,6 +554,20 @@ MonoBehaviour:
   isAttacking: 0
   atkTimer: 0
   lightAttackTimer: 0.3
+  f_ligthAttack:
+    Guid:
+      Data1: -659130488
+      Data2: 1277077235
+      Data3: -1899583848
+      Data4: 1717123457
+    Path: event:/Dragons/Blaze/Attack/Spark_Attack
+  f_heavyAttack:
+    Guid:
+      Data1: -1671409575
+      Data2: 1320368247
+      Data3: -490357109
+      Data4: -1354712941
+    Path: event:/Dragons/Blaze/Attack/Special_Attack
 --- !u!114 &2591998564381521377
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -704,3 +746,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageScript
   damage: 3
+  f_fireball:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 

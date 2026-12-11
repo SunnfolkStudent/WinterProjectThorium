@@ -69,7 +69,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325965779678342
+  lastModified: 639326014529969847
   FileSizes: []
   Exists: 1
 --- !u!114 &-2796686321863189096
@@ -168,7 +168,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325965779693494
+  lastModified: 639326014529985032
   FileSizes:
   - Name: 
     Value: 1342
@@ -207,7 +207,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639325965779693494
+  cacheTime: 639326014529985032
   SerializableEventsDict:
   - key: event:/Levels/Level_1
     index: 0
@@ -231,6 +231,8 @@ MonoBehaviour:
     index: 9
   - key: event:/Dragons/Blaze/Damage
     index: 10
+  - key: event:/Dragons/Buck/Damage
+    index: 11
 --- !u!114 &1234897830664293835
 MonoBehaviour:
   m_ObjectHideFlags: 0

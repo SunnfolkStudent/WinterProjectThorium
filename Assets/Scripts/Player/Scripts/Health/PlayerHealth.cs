@@ -10,6 +10,8 @@ namespace Healing
     {
         public int health;
         public int maxHealth;
+
+        public FMODUnity.EventReference f_damage;
         
         [SerializeField] public int healingProperty; // how much HealingItem heals the player; 
 
@@ -20,6 +22,7 @@ namespace Healing
         public void TakeDamage(int damage)
         { 
             health -= damage;
+            FMODUnity.RuntimeManager.PlayOneShot(f_damage, gameObject.transform.position);
             if (health <= 0)
             {
                 StartCoroutine(DeathAnimation());
