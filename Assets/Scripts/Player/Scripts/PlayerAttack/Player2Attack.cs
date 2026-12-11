@@ -59,15 +59,15 @@ public class Player2Attack : MonoBehaviour
             cloneRB.linearVelocity = direction * projectileSpeed;
             
             var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-            cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle);
+            cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle - 90f);
             
             Destroy(projectileClone, 3f); 
         }
 
         Vector2 UpdateSpawnPosition()
         {
-            _spawnPosition.x = _transform.localPosition.x + (moveDirection.x / 2); 
-            _spawnPosition.y = _transform.localPosition.y + (moveDirection.y / 2);
+            _spawnPosition.x = _transform.localPosition.x  + (moveDirection.x / 2); 
+            _spawnPosition.y = _transform.localPosition.y  + (moveDirection.y / 2);
 
             if (_spawnPosition == Vector2.zero)
             {
