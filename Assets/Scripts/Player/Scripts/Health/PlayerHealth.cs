@@ -18,7 +18,8 @@ namespace Healing
         { health = maxHealth; }
 
         public void TakeDamage(int damage)
-        { health -= damage;
+        { 
+            health -= damage;
             if (health <= 0)
             {
                 StartCoroutine(DeathAnimation());
