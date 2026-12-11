@@ -21,11 +21,11 @@ public class PlayerMovement : MonoBehaviour
         
     }
 
-    public void UpdateMovement(Vector2 moveDirection)
+    public void UpdateMovement(Vector2 moveDirection,  Vector2 lookDirection)
     {
         _rigidbody2D.linearVelocity = moveDirection * moveSpeed;
         
-        Vector3 vector3 = (Vector3.left * moveDirection.normalized.x +  Vector3.down * moveDirection.normalized.y) ;
+        Vector3 vector3 = (Vector3.left * lookDirection.x +  Vector3.down * lookDirection.y) ;
         playerAim.rotation = Quaternion.LookRotation(Vector3.forward, vector3);
       
         

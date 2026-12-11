@@ -1,8 +1,5 @@
-using System;
 using System.Collections;
-using System.Threading;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class Player2Attack : MonoBehaviour
 {
@@ -18,9 +15,6 @@ public class Player2Attack : MonoBehaviour
 
     public FMODUnity.EventReference f_ligthAttack;
     public FMODUnity.EventReference f_heavyAttack;
-    
-    
-    
     
     private Transform _transform;
 
@@ -68,15 +62,15 @@ public class Player2Attack : MonoBehaviour
             cloneRB.linearVelocity = direction * projectileSpeed;
             
             var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-            cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle);
+            cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle - 90f);
             
-            Destroy(projectileClone, 4f); 
+            Destroy(projectileClone, 3f); 
         }
 
         Vector2 UpdateSpawnPosition()
         {
-            _spawnPosition.x = _transform.localPosition.x + (moveDirection.x / 2); 
-            _spawnPosition.y = _transform.localPosition.y + (moveDirection.y / 2);
+            _spawnPosition.x = _transform.localPosition.x  + (moveDirection.x / 2); 
+            _spawnPosition.y = _transform.localPosition.y  + (moveDirection.y / 2);
 
             if (_spawnPosition == Vector2.zero)
             {
@@ -94,7 +88,6 @@ public class Player2Attack : MonoBehaviour
             {
                 isAttacking = false;
                 atkTimer = 0;
-                //player1HeavyAttack.SetActive(false);
                 player2LightAttack.SetActive(false);
                 
             }

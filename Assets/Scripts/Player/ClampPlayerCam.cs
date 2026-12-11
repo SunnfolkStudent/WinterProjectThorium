@@ -17,8 +17,8 @@ public class ClampPlayerCam : MonoBehaviour
         Vector3 min = _camera.ViewportToWorldPoint(new Vector3(0f, 0f));
         
         Vector3 pos = transform.position;
-        pos.x = Mathf.Clamp(pos.x, min.x, max.x - padding);
-        pos.y = Mathf.Clamp(pos.y, min.y, max.y - padding);
+        pos.x = Mathf.Clamp(pos.x, min.x + padding, max.x - padding);
+        pos.y = Mathf.Clamp(pos.y, min.y + padding, max.y - padding);
         transform.position = pos;
     }
 }
