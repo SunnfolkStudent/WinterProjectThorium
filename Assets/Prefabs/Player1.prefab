@@ -255,7 +255,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1653428480938325310
 Transform:
   m_ObjectHideFlags: 0
@@ -408,6 +408,7 @@ GameObject:
   - component: {fileID: 839188676250519060}
   - component: {fileID: 4624262465286551164}
   - component: {fileID: 1710072035609399409}
+  - component: {fileID: 3736624708468664019}
   m_Layer: 0
   m_Name: Player1
   m_TagString: Player
@@ -715,15 +716,27 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
     m_ActionId: 2f075746-a1e7-45db-b226-1bda886b6222
-    m_ActionName: 'Player/HeavyAttack[/XInputControllerWindows/buttonWest,/Mouse/leftButton,/Keyboard/enter]'
+    m_ActionName: 'Player/HeavyAttack[/Mouse/leftButton,/Keyboard/enter]'
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: -7718233616091575007}
+        m_TargetAssemblyTypeName: InputManager, Assembly-CSharp
+        m_MethodName: OnPause
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 8fff6245-0894-4aa0-8d38-6c9c1184030b
-    m_ActionName: 'Player/Pause[/XInputControllerWindows/start,/Keyboard/escape]'
+    m_ActionName: 'Player/Pause[/Keyboard/escape]'
   - m_PersistentCalls:
       m_Calls: []
     m_ActionId: aac5284e-bf33-46ef-982d-821ba8d63d3c
-    m_ActionName: 'Player/UnPause[/XInputControllerWindows/start,/Keyboard/escape]'
+    m_ActionName: 'Player/UnPause[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Gamepad
   m_DefaultActionMap: Player
@@ -776,6 +789,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
   attackTime: 0.4333
+--- !u!114 &3736624708468664019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4495585090055563451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b84de1d1eb1efda449f0cb759b2ff1b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  padding: 3
 --- !u!1 &5426281674842118386
 GameObject:
   m_ObjectHideFlags: 0

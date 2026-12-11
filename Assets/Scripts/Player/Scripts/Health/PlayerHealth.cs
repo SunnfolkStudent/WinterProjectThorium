@@ -1,7 +1,7 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using Random = System.Random;
 
 namespace Healing
 {
@@ -18,17 +18,25 @@ namespace Healing
         { health = maxHealth; }
 
         public void TakeDamage(int damage)
-        { health -= damage;
+        { 
+            health -= damage;
             if (health <= 0)
-            { 
-                transform.parent.parent.gameObject.SetActive(false); 
-                print("Player is dead"); 
+            {
+                StartCoroutine(DeathAnimation());
             }  
             
-        } 
-        
-        
-        
+        }
+
+        IEnumerator DeathAnimation()
+        {
+            //Play Death Animation
+            yield return new WaitForSeconds(1); //length of animation
+            print("Player is dead");
+            transform.parent.parent.gameObject.SetActive(false); 
+            
+        }
+
+
         #region Healing with Item on Ground
 
         // instantiates Healing; 
