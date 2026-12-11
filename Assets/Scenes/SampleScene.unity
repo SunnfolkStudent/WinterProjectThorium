@@ -4055,7 +4055,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 12.443035
+  orthographic size: 12.448256
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -4080,7 +4080,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 88.704185, y: 9.15616, z: -10}
+  m_LocalPosition: {x: 88.70418, y: 9.16139, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6317,8 +6317,12 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3064876112723491957, guid: 2e49e690b1df7a24db832395181d9b8b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.2036035
+      objectReference: {fileID: 0}
+    - target: {fileID: 3064876112723491957, guid: 2e49e690b1df7a24db832395181d9b8b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 377.78
+      value: 377.155
       objectReference: {fileID: 0}
     - target: {fileID: 3064876112723491957, guid: 2e49e690b1df7a24db832395181d9b8b, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6358,11 +6362,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3993654780332857425, guid: 2e49e690b1df7a24db832395181d9b8b, type: 3}
       propertyPath: m_Size.x
-      value: 7.3067627
+      value: 6.0708556
       objectReference: {fileID: 0}
     - target: {fileID: 3993654780332857425, guid: 2e49e690b1df7a24db832395181d9b8b, type: 3}
       propertyPath: m_Offset.x
-      value: -0.8166199
+      value: -0.19867301
       objectReference: {fileID: 0}
     - target: {fileID: 4794721108647719172, guid: 2e49e690b1df7a24db832395181d9b8b, type: 3}
       propertyPath: m_Name
@@ -16107,7 +16111,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1093444367822574602, guid: b3fcf481500217544a79db3e18ed43ea, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 145.25
+      value: 102.5
       objectReference: {fileID: 0}
     - target: {fileID: 1093444367822574602, guid: b3fcf481500217544a79db3e18ed43ea, type: 3}
       propertyPath: m_LocalPosition.y
