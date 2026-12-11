@@ -318,7 +318,7 @@ BlendTree:
   m_Name: Idle
   m_Childs:
   - serializedVersion: 2
-    m_Motion: {fileID: -4358927731069091839, guid: 09b7819b28fb3794db6246a6f2fba75a, type: 3}
+    m_Motion: {fileID: 6937921772212350291, guid: ac5e7424b992c9f439522996ed06fc36, type: 3}
     m_Threshold: 0
     m_Position: {x: 1, y: 0}
     m_TimeScale: 1
@@ -342,7 +342,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -5116407738340798132, guid: 09b7819b28fb3794db6246a6f2fba75a, type: 3}
+    m_Motion: {fileID: -5116407738340798132, guid: ac5e7424b992c9f439522996ed06fc36, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: 1}
     m_TimeScale: 1
@@ -350,7 +350,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 8914620679993872528, guid: 09b7819b28fb3794db6246a6f2fba75a, type: 3}
+    m_Motion: {fileID: 5826557733320977955, guid: ac5e7424b992c9f439522996ed06fc36, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: -1}
     m_TimeScale: 1
@@ -358,7 +358,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -4358927731069091839, guid: 09b7819b28fb3794db6246a6f2fba75a, type: 3}
+    m_Motion: {fileID: 6937921772212350291, guid: ac5e7424b992c9f439522996ed06fc36, type: 3}
     m_Threshold: 0
     m_Position: {x: -1, y: 0}
     m_TimeScale: 1
@@ -397,7 +397,7 @@ BlendTree:
   m_Name: Idle
   m_Childs:
   - serializedVersion: 2
-    m_Motion: {fileID: 6937921772212350291, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 6937921772212350291, guid: 6b0cea82a46ecfb47beb1086119bbd59, type: 3}
     m_Threshold: 0
     m_Position: {x: 1, y: 0}
     m_TimeScale: 1
@@ -405,7 +405,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 2610914432931715921, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 0
     m_Position: {x: 1, y: -1}
     m_TimeScale: 1
@@ -413,7 +413,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -8473556342085891114, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 0
     m_Position: {x: 1, y: 1}
     m_TimeScale: 1
@@ -421,7 +421,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -5116407738340798132, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: -5116407738340798132, guid: 6b0cea82a46ecfb47beb1086119bbd59, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: 1}
     m_TimeScale: 1
@@ -429,7 +429,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 5826557733320977955, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 5826557733320977955, guid: 6b0cea82a46ecfb47beb1086119bbd59, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: -1}
     m_TimeScale: 1
@@ -437,7 +437,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 6937921772212350291, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 6937921772212350291, guid: 6b0cea82a46ecfb47beb1086119bbd59, type: 3}
     m_Threshold: 0
     m_Position: {x: -1, y: 0}
     m_TimeScale: 1
@@ -445,7 +445,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 2610914432931715921, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 1
     m_Position: {x: -1, y: -1}
     m_TimeScale: 1
@@ -453,7 +453,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -8473556342085891114, guid: fffb261dfa349bb49855eadae0dd445e, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 1
     m_Position: {x: -1, y: 1}
     m_TimeScale: 1
