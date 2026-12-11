@@ -15,7 +15,6 @@ GameObject:
   - component: {fileID: 4338961455315717699}
   - component: {fileID: 3915386119951228001}
   - component: {fileID: 7713935153234867898}
-  - component: {fileID: 6003442906872241819}
   m_Layer: 2
   m_Name: ArcherEnemy
   m_TagString: Enemy
@@ -140,9 +139,9 @@ MonoBehaviour:
   target2: {fileID: 0}
   targetTrue: {fileID: 0}
   _canMove: 1
-  followRange: 75
-  attackRange: 40
-  fleeRange: 15
+  followRange: 50
+  attackRange: 10
+  fleeRange: 5
   attackInterval: 2
   archerProjectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}
   projectileSpeed: 0.75
@@ -231,16 +230,3 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &6003442906872241819
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8884412691028575848}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 02d274e80a1f0514aad3d95fb56589b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  attackTime: 0

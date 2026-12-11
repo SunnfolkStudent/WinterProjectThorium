@@ -9,7 +9,7 @@ public class PlayerAnimation : MonoBehaviour
     
     private static readonly int Idle = Animator.StringToHash("Idle");
     private static readonly int Move = Animator.StringToHash("Walk");
-    private static readonly int Attack = Animator.StringToHash("Attack");
+    private static readonly int Attack = Animator.StringToHash("Light Attack");
     private static readonly int X = Animator.StringToHash("X");
     private static readonly int Y = Animator.StringToHash("Y");
     
