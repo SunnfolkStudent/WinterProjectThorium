@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 namespace MenuSystem
 {
-    public class PauseMenu : InputManager
+    public class PauseMenu : MonoBehaviour
     {
         public bool isPaused; 
         public bool inGame;
@@ -22,7 +22,10 @@ namespace MenuSystem
             { if ((Keyboard.current.escapeKey.wasPressedThisFrame) && (!isPaused))
                 { OnPause(); } // reads for a pauseKey; 
                 else if ((Keyboard.current.escapeKey.wasPressedThisFrame) && (isPaused))
-                { OnUnPause(); } } // reads for an unPauseKey; 
+                { OnUnPause(); } // reads for an unPauseKey; 
+                
+                if ((Keyboard.current.enterKey.wasPressedThisFrame) && (isPaused))
+                { SceneManager.LoadScene("MainMenu", LoadSceneMode.Single); } } 
 
             if (SceneManager.GetActiveScene().name == "SampleScene")
             { inGame = true; } } // makes sure the script only works whilst inGame; 
