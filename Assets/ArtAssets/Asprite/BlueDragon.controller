@@ -9,7 +9,7 @@ BlendTree:
   m_Name: Light Attack
   m_Childs:
   - serializedVersion: 2
-    m_Motion: {fileID: -1593704484185060584, guid: b055099e4da7afd45b56bdc16dfbe268, type: 3}
+    m_Motion: {fileID: 6795447992726308017, guid: 9a38204c94a9740489d488cf64be14b0, type: 3}
     m_Threshold: 0
     m_Position: {x: 1, y: 0}
     m_TimeScale: 1
@@ -33,7 +33,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 8342269718831470211, guid: b055099e4da7afd45b56bdc16dfbe268, type: 3}
+    m_Motion: {fileID: 8342269718831470211, guid: 9a38204c94a9740489d488cf64be14b0, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: 1}
     m_TimeScale: 1
@@ -41,7 +41,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 7213252409633068542, guid: b055099e4da7afd45b56bdc16dfbe268, type: 3}
+    m_Motion: {fileID: 7213252409633068542, guid: 9a38204c94a9740489d488cf64be14b0, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: -1}
     m_TimeScale: 1
@@ -49,7 +49,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -1593704484185060584, guid: b055099e4da7afd45b56bdc16dfbe268, type: 3}
+    m_Motion: {fileID: 6795447992726308017, guid: 9a38204c94a9740489d488cf64be14b0, type: 3}
     m_Threshold: 0
     m_Position: {x: -1, y: 0}
     m_TimeScale: 1
@@ -197,7 +197,7 @@ BlendTree:
   m_Name: Heavy Attack
   m_Childs:
   - serializedVersion: 2
-    m_Motion: {fileID: 6937921772212350291, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 8429967232808312575, guid: 39a12acd87acab44999a84f55d1e09c2, type: 3}
     m_Threshold: 0
     m_Position: {x: 1, y: 0}
     m_TimeScale: 1
@@ -205,7 +205,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 5721862538279617668, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 0
     m_Position: {x: 1, y: -1}
     m_TimeScale: 1
@@ -213,7 +213,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 6340676541085345185, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 0
     m_Position: {x: 1, y: 1}
     m_TimeScale: 1
@@ -221,7 +221,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -5116407738340798132, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 6988013895852719867, guid: 39a12acd87acab44999a84f55d1e09c2, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: 1}
     m_TimeScale: 1
@@ -229,7 +229,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 5826557733320977955, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: -5012367686711783897, guid: 39a12acd87acab44999a84f55d1e09c2, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: -1}
     m_TimeScale: 1
@@ -237,7 +237,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 6937921772212350291, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 8429967232808312575, guid: 39a12acd87acab44999a84f55d1e09c2, type: 3}
     m_Threshold: 0
     m_Position: {x: -1, y: 0}
     m_TimeScale: 1
@@ -245,7 +245,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 5721862538279617668, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 1
     m_Position: {x: -1, y: -1}
     m_TimeScale: 1
@@ -253,7 +253,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: 6340676541085345185, guid: 44969e40f3ad6474caf70572fbdcd0bb, type: 3}
+    m_Motion: {fileID: 0}
     m_Threshold: 1
     m_Position: {x: -1, y: 1}
     m_TimeScale: 1
