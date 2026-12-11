@@ -103,9 +103,9 @@ TextureImporter:
       name: courtyard_wall_no-windows_0
       rect:
         serializedVersion: 2
-        x: 447
+        x: 0
         y: 0
-        width: 614
+        width: 1694
         height: 970
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
