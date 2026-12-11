@@ -1,8 +1,5 @@
-using System;
 using System.Collections;
-using System.Threading;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class Player2Attack : MonoBehaviour
 {
@@ -15,9 +12,6 @@ public class Player2Attack : MonoBehaviour
     public bool isAttacking;
     public float atkTimer;
     public float lightAttackTimer;
-    
-    
-    
     
     private Transform _transform;
 
@@ -91,7 +85,6 @@ public class Player2Attack : MonoBehaviour
             {
                 isAttacking = false;
                 atkTimer = 0;
-                //player1HeavyAttack.SetActive(false);
                 player2LightAttack.SetActive(false);
                 
             }
