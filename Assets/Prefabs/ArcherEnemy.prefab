@@ -147,6 +147,20 @@ MonoBehaviour:
   projectileSpeed: 0.75
   health: 0
   maxhealth: 1
+  f_attack:
+    Guid:
+      Data1: -305130129
+      Data2: 1165528617
+      Data3: 743726004
+      Data4: -1402926832
+    Path: event:/Enemys/Executioners/Arrow/Fire
+  f_damage:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   _state: 0
   hasLineOfSight: 1
 --- !u!195 &4338961455315717699

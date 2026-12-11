@@ -205,6 +205,13 @@ MonoBehaviour:
   isAttacking: 0
   health: 0
   maxHealth: 1
+  f_attack:
+    Guid:
+      Data1: 1715610784
+      Data2: 1182110371
+      Data3: 35384465
+      Data4: 1667427473
+    Path: event:/Enemys/Executioners/Melee/Attack'
   _state: 0
   hasLineOfSight: 0
 --- !u!70 &2212455168150046013
@@ -371,6 +378,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 133df5d8dc367674892ae6cf591708e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySwordDamage
+  _damage: 2
 --- !u!60 &3802495180204137714
 PolygonCollider2D:
   m_ObjectHideFlags: 0

@@ -33,6 +33,10 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
     [Header("Health")] 
     public int health;
     public int maxhealth;
+
+    [Header("Audio")]
+    public FMODUnity.EventReference f_attack;
+    public FMODUnity.EventReference f_damage;
     #endregion
   
     public enum States
@@ -152,6 +156,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         _animator.SetBool("Attacking", true);
         if (_attackIntervalCounter < Time.time)
         {
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_attack, gameObject);
             _attackIntervalCounter = Time.time + attackInterval;
             
             var projectileClone = Instantiate(archerProjectile, transform.position, Quaternion.identity);

@@ -9,6 +9,7 @@ TagManager:
   - Monolith
   - ActivatedMonolith
   - Enemy
+  - BossRoom
   layers:
   - Default
   - TransparentFX

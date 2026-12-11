@@ -1,5 +1,59 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8941770731180612937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Melee/Spot
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Melee/Spot
+  Guid:
+    Data1: -2098508593
+    Data2: 1280504885
+    Data3: -1541861504
+    Data4: -1000667729
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-8638971885556773027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Bosses/Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Bosses/Attack
+  Guid:
+    Data1: 923602752
+    Data2: 1175458108
+    Data3: -295029366
+    Data4: -1274355986
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
 --- !u!114 &-8449790111709300798
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27,6 +81,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 54260
+--- !u!114 &-8131322388938504779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Arrow/Fire
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Arrow/Fire
+  Guid:
+    Data1: -305130129
+    Data2: 1165528617
+    Data3: 743726004
+    Data4: -1402926832
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 687
 --- !u!114 &-6286856458587734539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54,6 +135,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 718
+--- !u!114 &-5048248400232300739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Bosses/Damage
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Bosses/Damage
+  Guid:
+    Data1: 198575136
+    Data2: 1320613253
+    Data3: 2080446911
+    Data4: 211591560
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 937
 --- !u!114 &-4975386496363853085
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69,7 +177,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639326057352047527
+  lastModified: 639326095950547514
   FileSizes: []
   Exists: 1
 --- !u!114 &-2796686321863189096
@@ -126,6 +234,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 687
+--- !u!114 &-2409521918323117913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Melee/Attack'
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Melee/Attack'
+  Guid:
+    Data1: 1715610784
+    Data2: 1182110371
+    Data3: 35384465
+    Data4: 1667427473
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 281
 --- !u!114 &-1319958202824022616
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -168,11 +303,38 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639326057352080627
+  lastModified: 639326095950562930
   FileSizes:
   - Name: 
-    Value: 1342
+    Value: 1718
   Exists: 1
+--- !u!114 &-26345040509878285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enviorment/Monolyt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enviorment/Monolyt
+  Guid:
+    Data1: 1478831155
+    Data2: 1167162196
+    Data3: -354372207
+    Data4: 60320935
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -201,13 +363,20 @@ MonoBehaviour:
   - {fileID: -2785658943501469814}
   - {fileID: 2496390728871920516}
   - {fileID: -2796686321863189096}
+  - {fileID: 4816170851453235236}
+  - {fileID: -26345040509878285}
+  - {fileID: -8131322388938504779}
+  - {fileID: -2409521918323117913}
+  - {fileID: -8941770731180612937}
+  - {fileID: -8638971885556773027}
+  - {fileID: -5048248400232300739}
   EditorParameters: []
   MasterBanks:
   - {fileID: -4975386496363853085}
   StringsBanks:
   - {fileID: -1066315897543576391}
   cacheVersion: 131861
-  cacheTime: 639326057352080627
+  cacheTime: 639326095950562930
   SerializableEventsDict:
   - key: event:/Levels/Level_1
     index: 0
@@ -233,6 +402,20 @@ MonoBehaviour:
     index: 10
   - key: event:/Dragons/Buck/Damage
     index: 11
+  - key: event:/Enemys/Executioners/Arrow/Spot
+    index: 12
+  - key: event:/Enviorment/Monolyt
+    index: 13
+  - key: event:/Enemys/Executioners/Arrow/Fire
+    index: 14
+  - key: event:/Enemys/Executioners/Melee/Attack'
+    index: 15
+  - key: event:/Enemys/Executioners/Melee/Spot
+    index: 16
+  - key: event:/Enemys/Bosses/Attack
+    index: 17
+  - key: event:/Enemys/Bosses/Damage
+    index: 18
 --- !u!114 &1234897830664293835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -314,6 +497,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 40305
+--- !u!114 &4816170851453235236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Arrow/Spot
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Arrow/Spot
+  Guid:
+    Data1: 921721601
+    Data2: 1322697276
+    Data3: -353616763
+    Data4: 584211437
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
 --- !u!114 &6080980651336489148
 MonoBehaviour:
   m_ObjectHideFlags: 0

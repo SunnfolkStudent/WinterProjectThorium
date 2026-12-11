@@ -40,6 +40,9 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
     public int health; 
     public int maxHealth;
     
+    [Header("Sounds")]
+    public FMODUnity.EventReference f_attack;
+    public FMODUnity.EventReference f_damage;
     #endregion
     
     
@@ -189,16 +192,17 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
 
     private IEnumerator Attack()
     {
-            enemySwordAttack.SetActive(true);
-            _animator.SetBool("Attacking",  true);
-            //Attack sound
-            yield return new WaitForSeconds(atkDuration);
-            enemySwordAttack.SetActive(false);
+        enemySwordAttack.SetActive(true);
+        _animator.SetBool("Attacking",  true); 
+        FMODUnity.RuntimeManager.PlayOneShotAttached(f_attack, gameObject);
+        yield return new WaitForSeconds(atkDuration);
+        enemySwordAttack.SetActive(false);
             
     }
     public void TakeDamage(int damage)
     {
         health -= damage;
+        FMODUnity.RuntimeManager.PlayOneShotAttached(f_damage, gameObject);
         if (health <= 0)
         {
             Destroy(this.gameObject);
