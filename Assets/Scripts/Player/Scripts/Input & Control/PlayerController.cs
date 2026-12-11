@@ -58,7 +58,7 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        _movement.UpdateMovement(_input.MoveDirection);
+        _movement.UpdateMovement(_input.MoveDirection, _input.LookDirection);
     }
 
     public void PauseGame()

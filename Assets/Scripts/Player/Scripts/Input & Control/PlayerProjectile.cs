@@ -2,15 +2,16 @@ using UnityEngine;
 
 public class PlayerProjectile : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public int damage;
 
-    // Update is called once per frame
-    void Update()
+
+    private void OnTriggerEnter2D(Collider2D other)
     {
+        if (other.TryGetComponent<IDamageable>(out var target)&& other.gameObject.CompareTag("Enemy") )
+        {
+            target.TakeDamage(damage);
+            Destroy(gameObject);
+        }
         
     }
 }

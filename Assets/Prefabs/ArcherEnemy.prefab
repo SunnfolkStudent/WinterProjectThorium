@@ -142,9 +142,9 @@ MonoBehaviour:
   followRange: 50
   attackRange: 10
   fleeRange: 5
-  attackInterval: 2
+  attackInterval: 1
   archerProjectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}
-  projectileSpeed: 0.75
+  projectileSpeed: 1
   health: 0
   maxhealth: 1
   _state: 0

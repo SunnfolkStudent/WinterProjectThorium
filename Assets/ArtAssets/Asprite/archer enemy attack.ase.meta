@@ -139,7 +139,7 @@ ScriptedImporter:
       y: 4
       width: 599
       height: 825
-    spriteID: 0034254dd7a691f4b974ffa8710490b7
+    spriteID: e60e3973eda12f648b919f6327375328
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -160,7 +160,7 @@ ScriptedImporter:
       y: 4
       width: 588
       height: 825
-    spriteID: c1ff7d00e77c89641bca31043cbc8c13
+    spriteID: 3a4d73b98ff8f504b9499a2971130dab
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -181,7 +181,7 @@ ScriptedImporter:
       y: 927
       width: 317
       height: 936
-    spriteID: 6c98ffa1187f87042a231ad1f5682965
+    spriteID: 20340d4c7e996264a8954103660cbe2e
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -202,7 +202,7 @@ ScriptedImporter:
       y: 927
       width: 317
       height: 936
-    spriteID: ba59fdd16828301499b30ee89c6675b7
+    spriteID: d5a1ff226c4c2ef4cbcb999efefb0650
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -223,7 +223,7 @@ ScriptedImporter:
       y: 4
       width: 588
       height: 825
-    spriteID: 4f06f946561319b439cb6de04d51c194
+    spriteID: 80d8ad175878d914fb5345265c16aa8e
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -244,7 +244,7 @@ ScriptedImporter:
       y: 4
       width: 588
       height: 825
-    spriteID: 7899b08853e3d614dbbd9597f39eb400
+    spriteID: d9e2a20a31d0a8640aadb528d5b1a12c
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -265,7 +265,7 @@ ScriptedImporter:
       y: 927
       width: 350
       height: 779
-    spriteID: fa3c7b89225aba949bbe407a074fed11
+    spriteID: 3499eedd65193554997aafe1d7b18aef
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -286,7 +286,7 @@ ScriptedImporter:
       y: 4
       width: 587
       height: 779
-    spriteID: c7624a5657fffb647b5f6149424a3fa7
+    spriteID: 6184313864c3ad145b819feb734bbbdc
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -307,7 +307,7 @@ ScriptedImporter:
       y: 927
       width: 501
       height: 995
-    spriteID: 0cad043c34894a440b1c38d8f4a85a4b
+    spriteID: 15af6328c9aeb5d4e9b6b9b5cdc2ac16
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -328,7 +328,7 @@ ScriptedImporter:
       y: 927
       width: 461
       height: 995
-    spriteID: 32bb56da490ae264084c06327053f461
+    spriteID: 06dcb3f7a4e748045b6e5f476584aed4
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -349,7 +349,7 @@ ScriptedImporter:
       y: 927
       width: 369
       height: 779
-    spriteID: 3563df34c5da48e4eb70002b388e7518
+    spriteID: bb2b0b2c66ee31845beee09d7d4b6037
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -370,7 +370,7 @@ ScriptedImporter:
       y: 4
       width: 441
       height: 841
-    spriteID: d1a9ae80d3ee7b04082a8a1ffec82373
+    spriteID: 46f3733b4ce05704b893ee2abd37af77
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -391,7 +391,7 @@ ScriptedImporter:
       y: 927
       width: 522
       height: 841
-    spriteID: 75939eb33cef8384eb4f11eb0e5088e8
+    spriteID: acdb58187dd952c48bff8cd2dc2dc84c
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -412,7 +412,7 @@ ScriptedImporter:
       y: 4
       width: 647
       height: 915
-    spriteID: 595b90bb0bf724649911a7dd6a8fb182
+    spriteID: e8d0c0c1bef9c5846b91eb72ceffdf82
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -433,7 +433,7 @@ ScriptedImporter:
       y: 927
       width: 278
       height: 915
-    spriteID: dc600670fd1a5d945a8124020cc254b8
+    spriteID: 28e19ee1a92435d46b615d6f1926a9a6
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -454,7 +454,7 @@ ScriptedImporter:
       y: 927
       width: 522
       height: 841
-    spriteID: f5dde6eb99d09904294276fa7404c081
+    spriteID: 8a224824bfef8dd4591a89f7e77420b0
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -486,7 +486,7 @@ ScriptedImporter:
         y: 21
         width: 599
         height: 825
-      spriteId: 0034254dd7a691f4b974ffa8710490b7
+      spriteId: e60e3973eda12f648b919f6327375328
     - name: Frame_1
       frameIndex: 1
       additiveSortOrder: 0
@@ -495,7 +495,7 @@ ScriptedImporter:
         y: 21
         width: 588
         height: 825
-      spriteId: c1ff7d00e77c89641bca31043cbc8c13
+      spriteId: 3a4d73b98ff8f504b9499a2971130dab
     - name: Frame_2
       frameIndex: 2
       additiveSortOrder: 0
@@ -504,7 +504,7 @@ ScriptedImporter:
         y: 21
         width: 317
         height: 936
-      spriteId: 6c98ffa1187f87042a231ad1f5682965
+      spriteId: 20340d4c7e996264a8954103660cbe2e
     - name: Frame_3
       frameIndex: 3
       additiveSortOrder: 0
@@ -513,7 +513,7 @@ ScriptedImporter:
         y: 21
         width: 317
         height: 936
-      spriteId: ba59fdd16828301499b30ee89c6675b7
+      spriteId: d5a1ff226c4c2ef4cbcb999efefb0650
     - name: Frame_4
       frameIndex: 4
       additiveSortOrder: 0
@@ -522,7 +522,7 @@ ScriptedImporter:
         y: 21
         width: 588
         height: 825
-      spriteId: 4f06f946561319b439cb6de04d51c194
+      spriteId: 80d8ad175878d914fb5345265c16aa8e
     - name: Frame_5
       frameIndex: 5
       additiveSortOrder: 0
@@ -531,7 +531,7 @@ ScriptedImporter:
         y: 21
         width: 588
         height: 825
-      spriteId: 7899b08853e3d614dbbd9597f39eb400
+      spriteId: d9e2a20a31d0a8640aadb528d5b1a12c
     - name: Frame_6
       frameIndex: 6
       additiveSortOrder: 0
@@ -540,7 +540,7 @@ ScriptedImporter:
         y: 51
         width: 350
         height: 779
-      spriteId: fa3c7b89225aba949bbe407a074fed11
+      spriteId: 3499eedd65193554997aafe1d7b18aef
     - name: Frame_7
       frameIndex: 7
       additiveSortOrder: 0
@@ -549,7 +549,7 @@ ScriptedImporter:
         y: 51
         width: 587
         height: 779
-      spriteId: c7624a5657fffb647b5f6149424a3fa7
+      spriteId: 6184313864c3ad145b819feb734bbbdc
     - name: Frame_8
       frameIndex: 8
       additiveSortOrder: 0
@@ -558,7 +558,7 @@ ScriptedImporter:
         y: 29
         width: 501
         height: 995
-      spriteId: 0cad043c34894a440b1c38d8f4a85a4b
+      spriteId: 15af6328c9aeb5d4e9b6b9b5cdc2ac16
     - name: Frame_9
       frameIndex: 9
       additiveSortOrder: 0
@@ -567,7 +567,7 @@ ScriptedImporter:
         y: 29
         width: 461
         height: 995
-      spriteId: 32bb56da490ae264084c06327053f461
+      spriteId: 06dcb3f7a4e748045b6e5f476584aed4
     - name: Frame_10
       frameIndex: 10
       additiveSortOrder: 0
@@ -576,7 +576,7 @@ ScriptedImporter:
         y: 51
         width: 369
         height: 779
-      spriteId: 3563df34c5da48e4eb70002b388e7518
+      spriteId: bb2b0b2c66ee31845beee09d7d4b6037
     - name: Frame_11
       frameIndex: 11
       additiveSortOrder: 0
@@ -585,7 +585,7 @@ ScriptedImporter:
         y: 0
         width: 441
         height: 841
-      spriteId: d1a9ae80d3ee7b04082a8a1ffec82373
+      spriteId: 46f3733b4ce05704b893ee2abd37af77
     - name: Frame_12
       frameIndex: 12
       additiveSortOrder: 0
@@ -594,7 +594,7 @@ ScriptedImporter:
         y: 0
         width: 522
         height: 841
-      spriteId: 75939eb33cef8384eb4f11eb0e5088e8
+      spriteId: acdb58187dd952c48bff8cd2dc2dc84c
     - name: Frame_13
       frameIndex: 13
       additiveSortOrder: 0
@@ -603,7 +603,7 @@ ScriptedImporter:
         y: 0
         width: 647
         height: 915
-      spriteId: 595b90bb0bf724649911a7dd6a8fb182
+      spriteId: e8d0c0c1bef9c5846b91eb72ceffdf82
     - name: Frame_14
       frameIndex: 14
       additiveSortOrder: 0
@@ -612,7 +612,7 @@ ScriptedImporter:
         y: 0
         width: 278
         height: 915
-      spriteId: dc600670fd1a5d945a8124020cc254b8
+      spriteId: 28e19ee1a92435d46b615d6f1926a9a6
     - name: Frame_15
       frameIndex: 15
       additiveSortOrder: 0
@@ -621,7 +621,7 @@ ScriptedImporter:
         y: 0
         width: 522
         height: 841
-      spriteId: f5dde6eb99d09904294276fa7404c081
+      spriteId: 8a224824bfef8dd4591a89f7e77420b0
     linkedCells: []
     tileCells: []
     tileSetIndex: 0

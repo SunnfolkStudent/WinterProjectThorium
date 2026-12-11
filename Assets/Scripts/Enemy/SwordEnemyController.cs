@@ -169,6 +169,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
             _state = States.Follow;
             _agent.speed = moveSpeed;
             StopCoroutine(Attack());
+            _animator.SetBool("Attacking",  false);
         }
         
         #endregion
@@ -189,7 +190,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
     private IEnumerator Attack()
     {
             enemySwordAttack.SetActive(true);
-            //Animation
+            _animator.SetBool("Attacking",  true);
             //Attack sound
             yield return new WaitForSeconds(atkDuration);
             enemySwordAttack.SetActive(false);

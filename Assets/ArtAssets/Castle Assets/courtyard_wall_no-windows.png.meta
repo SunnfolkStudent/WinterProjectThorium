@@ -103,12 +103,12 @@ TextureImporter:
       name: courtyard_wall_no-windows_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 447
         y: 0
-        width: 1694
+        width: 614
         height: 970
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1aacb0d70b19f1844b6b66cd3112409b
     internalID: 0
     vertices: []
     indices: 
