@@ -61,7 +61,7 @@ public class Player2Attack : MonoBehaviour
             var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
             cloneRB.transform.rotation = Quaternion.Euler(0f, 0f, angle);
             
-            Destroy(projectileClone, 4f); 
+            Destroy(projectileClone, 3f); 
         }
 
         Vector2 UpdateSpawnPosition()
