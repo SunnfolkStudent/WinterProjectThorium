@@ -15,7 +15,7 @@ namespace MenuSystem
 
         public void Awake()
         { pauseScreen.SetActive(false); } // deactivates the Pause Screen upon GameStart; 
-
+        
         public void Update() // calls upon a potential input at every frame
         {
             if (inGame) 

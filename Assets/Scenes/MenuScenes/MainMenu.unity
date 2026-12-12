@@ -2497,7 +2497,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 625118126}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 45, y: 25.3125, z: 0}
   m_ConstrainProportionsScale: 1
@@ -3773,6 +3773,22 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 13.373718
+--- !u!114 &928218992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928218968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b939aa0acc0b61b4ebf5b4548df2122b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuSystem.MenuButtonWorkaroundForControllerScript
+  isPaused: 0
+  inGame: 0
+  pauseScreen: {fileID: 0}
+  tutorial: {fileID: 625118126}
 --- !u!1 &935578153
 GameObject:
   m_ObjectHideFlags: 0
@@ -4258,7 +4274,6 @@ MonoBehaviour:
   isPaused: 0
   inGame: 0
   pauseScreen: {fileID: 0}
-  tutorial: {fileID: 0}
 --- !u!4 &1022778575
 Transform:
   m_ObjectHideFlags: 0
@@ -5501,11 +5516,11 @@ RectTransform:
   - {fileID: 347343660}
   - {fileID: 560799550}
   - {fileID: 770305040}
-  - {fileID: 625118129}
   - {fileID: 1378950212}
   - {fileID: 1968780306}
   - {fileID: 691754204}
   - {fileID: 1936758235}
+  - {fileID: 625118129}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -5831,6 +5846,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4495585090055563451, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 928218980}
+    - targetCorrespondingSourceObject: {fileID: 4495585090055563451, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 928218992}
   m_SourcePrefab: {fileID: 100100000, guid: 0936c6cc1b584354da27b48f56f83a1b, type: 3}
 --- !u!1 &1663480360
 GameObject:
