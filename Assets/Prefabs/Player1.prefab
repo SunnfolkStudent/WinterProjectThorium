@@ -152,6 +152,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageScript
   damage: 4
+  f_fireball:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1 &1090096972516358132
 GameObject:
   m_ObjectHideFlags: 0
@@ -243,7 +250,7 @@ MonoBehaviour:
       Data3: -51231559
       Data4: -1837949724
     Path: event:/Dragons/Buck/Damage
-  healingProperty: 0
+  healingProperty: 25
 --- !u!1 &3168492107337484749
 GameObject:
   m_ObjectHideFlags: 0
@@ -350,6 +357,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageScript
   damage: 10
+  f_fireball:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!61 &7441254358015927343
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -418,6 +432,9 @@ GameObject:
   - component: {fileID: 3736624708468664019}
   - component: {fileID: 827489373548383003}
   - component: {fileID: 1811239166689857476}
+  - component: {fileID: 7736674062847826021}
+  - component: {fileID: 617011170634074048}
+  - component: {fileID: 1897107719868957876}
   m_Layer: 0
   m_Name: Player1
   m_TagString: Player
@@ -846,6 +863,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Healing.PlayerHealth
   health: 0
   maxHealth: 4
+  f_damage:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   healingProperty: 2
 --- !u!114 &1811239166689857476
 MonoBehaviour:
@@ -860,6 +884,56 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   padding: 1
+--- !u!114 &7736674062847826021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4495585090055563451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61345c53eed047c4f93223fd8b858e12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Healing.PlayerHealth
+  health: 0
+  maxHealth: 4
+  f_damage:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  healingProperty: 2
+--- !u!114 &617011170634074048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4495585090055563451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b84de1d1eb1efda449f0cb759b2ff1b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  padding: 1
+--- !u!114 &1897107719868957876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4495585090055563451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b00695cdb57e9e140bf2f20a8bea53d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuSystem.PauseMenu
+  isPaused: 0
+  inGame: 0
+  pauseScreen: {fileID: 0}
 --- !u!1 &5426281674842118386
 GameObject:
   m_ObjectHideFlags: 0

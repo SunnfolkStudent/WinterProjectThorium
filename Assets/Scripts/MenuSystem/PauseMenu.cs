@@ -7,8 +7,8 @@ namespace MenuSystem
 {
     public class PauseMenu : MonoBehaviour
     {
-        public bool isPaused; 
-        public bool inGame;
+        public bool isPaused = false; 
+        public bool inGame = true;
         
         // lets you set the parent GameObject that holds the Pause Screen; 
         [SerializeField] public GameObject pauseScreen;
@@ -19,12 +19,12 @@ namespace MenuSystem
         public void Update() // calls upon a potential input at every frame
         {
             if (inGame) 
-            { if ((Keyboard.current.escapeKey.wasPressedThisFrame) && (!isPaused))
+            { if ((Gamepad.current.startButton.wasPressedThisFrame) && (!isPaused))
                 { OnPause(); } // reads for a pauseKey; 
                 else if ((Keyboard.current.escapeKey.wasPressedThisFrame) && (isPaused))
                 { OnUnPause(); } // reads for an unPauseKey; 
                 
-                if ((Keyboard.current.enterKey.wasPressedThisFrame) && (isPaused))
+                if ((Gamepad.current.startButton.wasPressedThisFrame) && (isPaused))
                 { SceneManager.LoadScene("MainMenu", LoadSceneMode.Single); } } 
 
             if (SceneManager.GetActiveScene().name == "SampleScene")
