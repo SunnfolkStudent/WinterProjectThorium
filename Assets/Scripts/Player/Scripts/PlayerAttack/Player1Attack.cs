@@ -6,11 +6,14 @@ public class Player1Attack : MonoBehaviour
     public GameObject player1HeavyAttack;
     public GameObject player1LightAttack;
     
-    private bool isAttacking = false;
+    private bool isAttackingLight = false;
+    private bool isAttackingHeavy = false;
     public float atkTimer;
     public float heavyAttackTimer;
     public float lightAttackTimer;
 
+    public FMODUnity.EventReference f_heavyAttack;
+    public FMODUnity.EventReference f_ligthAttack;
 
     private void Update()
     {
@@ -22,9 +25,9 @@ public class Player1Attack : MonoBehaviour
         if (!attackPressed2) return;
             print("Heavy1");
             player1HeavyAttack.SetActive(true);
-            isAttacking = true;
+            isAttackingHeavy = true;
             //Animation
-            //Sound effect
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_heavyAttack, gameObject);
             
         
     }
@@ -34,25 +37,36 @@ public class Player1Attack : MonoBehaviour
         if (!attackPressed) return;
             print("Light1");
             player1LightAttack.SetActive(true);
-            isAttacking = true;
+            isAttackingLight = true;
             //Animation
-            //Sound effect
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_ligthAttack, gameObject);
         
 
     }
 
     private void CheckMeleeTimer()
     {
-        if (isAttacking)
+        if (isAttackingHeavy)
         {
             atkTimer += Time.deltaTime;
             if (atkTimer >= heavyAttackTimer)
             {
-                isAttacking = false;
+                isAttackingHeavy = false;
                 atkTimer = 0;
                 player1HeavyAttack.SetActive(false);
                 player1LightAttack.SetActive(false);
                 
+            }
+        }
+        else if (isAttackingLight)
+        {
+            atkTimer += Time.deltaTime;
+            if (atkTimer >= lightAttackTimer)
+            {
+                isAttackingLight = false;
+                atkTimer = 0;
+                player1HeavyAttack.SetActive(false);
+                player1LightAttack.SetActive(false);
             }
         }
 

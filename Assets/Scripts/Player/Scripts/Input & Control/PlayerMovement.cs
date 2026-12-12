@@ -9,6 +9,7 @@ public class PlayerMovement : MonoBehaviour
     private Transform _transform; 
     private Rigidbody2D _rigidbody2D;
     public Transform playerAim;
+    public FMODUnity.EventReference f_walk;
     
     #endregion
     
@@ -20,13 +21,12 @@ public class PlayerMovement : MonoBehaviour
         
     }
 
-    public void UpdateMovement(Vector2 moveDirection)
+    public void UpdateMovement(Vector2 moveDirection,  Vector2 lookDirection)
     {
         _rigidbody2D.linearVelocity = moveDirection * moveSpeed;
         
-        Vector3 vector3 = (Vector3.left * moveDirection.normalized.x +  Vector3.down * moveDirection.normalized.y) ;
+        Vector3 vector3 = (Vector3.left * lookDirection.x +  Vector3.down * lookDirection.y) ;
         playerAim.rotation = Quaternion.LookRotation(Vector3.forward, vector3);
-        
       
         
         if (moveDirection.x != 0)
@@ -35,6 +35,7 @@ public class PlayerMovement : MonoBehaviour
                     _transform.localScale.y);
             playerAim.localScale = new Vector2(Mathf.Sign(moveDirection.x), 
                 playerAim.localScale.y);
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_walk, gameObject);
         }
     }
 

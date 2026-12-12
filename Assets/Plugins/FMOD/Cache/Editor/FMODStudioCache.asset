@@ -1,0 +1,634 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8941770731180612937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Melee/Spot
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Melee/Spot
+  Guid:
+    Data1: -2098508593
+    Data2: 1280504885
+    Data3: -1541861504
+    Data4: -1000667729
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-8638971885556773027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Bosses/Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Bosses/Attack
+  Guid:
+    Data1: 923602752
+    Data2: 1175458108
+    Data3: -295029366
+    Data4: -1274355986
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
+--- !u!114 &-8449790111709300798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Menu/Main_Menu
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Menu/Main_Menu
+  Guid:
+    Data1: 473415461
+    Data2: 1115826337
+    Data3: 272116412
+    Data4: -1195200674
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 54260
+--- !u!114 &-8131322388938504779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Arrow/Fire
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Arrow/Fire
+  Guid:
+    Data1: -305130129
+    Data2: 1165528617
+    Data3: 743726004
+    Data4: -1402926832
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 687
+--- !u!114 &-6286856458587734539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Walk/Walk
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Walk/Walk
+  Guid:
+    Data1: -1711236918
+    Data2: 1119139364
+    Data3: 2041273263
+    Data4: -434128601
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 718
+--- !u!114 &-5048248400232300739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Bosses/Damage
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Bosses/Damage
+  Guid:
+    Data1: 198575136
+    Data2: 1320613253
+    Data3: 2080446911
+    Data4: 211591560
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 937
+--- !u!114 &-4975386496363853085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: Assets/MusicAndSFX/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639326095950547514
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-2796686321863189096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Damage
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Damage
+  Guid:
+    Data1: 612993890
+    Data2: 1286559408
+    Data3: -51231559
+    Data4: -1837949724
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
+--- !u!114 &-2785658943501469814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Attack/Headbutt_Impact
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Attack/Headbutt_Impact
+  Guid:
+    Data1: 1836416807
+    Data2: 1169911079
+    Data3: -962753662
+    Data4: 202460943
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 687
+--- !u!114 &-2409521918323117913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Melee/Attack'
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Melee/Attack'
+  Guid:
+    Data1: 1715610784
+    Data2: 1182110371
+    Data3: 35384465
+    Data4: 1667427473
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 281
+--- !u!114 &-1319958202824022616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Attack/Headbutt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Attack/Headbutt
+  Guid:
+    Data1: 59150295
+    Data2: 1323321808
+    Data3: 1118870926
+    Data4: -1145202981
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 750
+--- !u!114 &-1066315897543576391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639326095950562930
+  FileSizes:
+  - Name: 
+    Value: 1718
+  Exists: 1
+--- !u!114 &-26345040509878285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enviorment/Monolyt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enviorment/Monolyt
+  Guid:
+    Data1: 1478831155
+    Data2: 1167162196
+    Data3: -354372207
+    Data4: 60320935
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EventCache
+  EditorBanks:
+  - {fileID: -1066315897543576391}
+  - {fileID: -4975386496363853085}
+  EditorEvents:
+  - {fileID: 1234897830664293835}
+  - {fileID: 6080980651336489148}
+  - {fileID: 7802496819390125023}
+  - {fileID: 9034523421275630042}
+  - {fileID: -8449790111709300798}
+  - {fileID: 4662662292774658248}
+  - {fileID: 7849261347853950378}
+  - {fileID: -6286856458587734539}
+  - {fileID: -1319958202824022616}
+  - {fileID: -2785658943501469814}
+  - {fileID: 2496390728871920516}
+  - {fileID: -2796686321863189096}
+  - {fileID: 4816170851453235236}
+  - {fileID: -26345040509878285}
+  - {fileID: -8131322388938504779}
+  - {fileID: -2409521918323117913}
+  - {fileID: -8941770731180612937}
+  - {fileID: -8638971885556773027}
+  - {fileID: -5048248400232300739}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -4975386496363853085}
+  StringsBanks:
+  - {fileID: -1066315897543576391}
+  cacheVersion: 131861
+  cacheTime: 639326095950562930
+  SerializableEventsDict:
+  - key: event:/Levels/Level_1
+    index: 0
+  - key: event:/Dragons/Blaze/Attack/Special_Attack
+    index: 1
+  - key: event:/Dragons/Blaze/Walk/Walk
+    index: 2
+  - key: event:/Dragons/Blaze/Attack/Spark_Attack
+    index: 3
+  - key: event:/Menu/Main_Menu
+    index: 4
+  - key: event:/Menu/Losing
+    index: 5
+  - key: event:/Dragons/Buck/Attack/Tail_Swipe
+    index: 6
+  - key: event:/Dragons/Buck/Walk/Walk
+    index: 7
+  - key: event:/Dragons/Buck/Attack/Headbutt
+    index: 8
+  - key: event:/Dragons/Buck/Attack/Headbutt_Impact
+    index: 9
+  - key: event:/Dragons/Blaze/Damage
+    index: 10
+  - key: event:/Dragons/Buck/Damage
+    index: 11
+  - key: event:/Enemys/Executioners/Arrow/Spot
+    index: 12
+  - key: event:/Enviorment/Monolyt
+    index: 13
+  - key: event:/Enemys/Executioners/Arrow/Fire
+    index: 14
+  - key: event:/Enemys/Executioners/Melee/Attack'
+    index: 15
+  - key: event:/Enemys/Executioners/Melee/Spot
+    index: 16
+  - key: event:/Enemys/Bosses/Attack
+    index: 17
+  - key: event:/Enemys/Bosses/Damage
+    index: 18
+--- !u!114 &1234897830664293835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Levels/Level_1
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Levels/Level_1
+  Guid:
+    Data1: -1671669221
+    Data2: 1175997096
+    Data3: 44826559
+    Data4: 967160100
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 60108
+--- !u!114 &2496390728871920516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Damage
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Damage
+  Guid:
+    Data1: -870963017
+    Data2: 1226566388
+    Data3: -744440649
+    Data4: -403606166
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 750
+--- !u!114 &4662662292774658248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Menu/Losing
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Menu/Losing
+  Guid:
+    Data1: 459504760
+    Data2: 1289456390
+    Data3: -460385123
+    Data4: 875435388
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 40305
+--- !u!114 &4816170851453235236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Enemys/Executioners/Arrow/Spot
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Enemys/Executioners/Arrow/Spot
+  Guid:
+    Data1: 921721601
+    Data2: 1322697276
+    Data3: -353616763
+    Data4: 584211437
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &6080980651336489148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Attack/Special_Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Attack/Special_Attack
+  Guid:
+    Data1: -1671409575
+    Data2: 1320368247
+    Data3: -490357109
+    Data4: -1354712941
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 906
+--- !u!114 &7802496819390125023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Walk/Walk
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Walk/Walk
+  Guid:
+    Data1: -1169404543
+    Data2: 1237316186
+    Data3: 1067577021
+    Data4: -2087952886
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 589
+--- !u!114 &7849261347853950378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Buck/Attack/Tail_Swipe
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Buck/Attack/Tail_Swipe
+  Guid:
+    Data1: -155912365
+    Data2: 1258932407
+    Data3: -1151562063
+    Data4: -874410923
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 250
+--- !u!114 &9034523421275630042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Dragons/Blaze/Attack/Spark_Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Dragons/Blaze/Attack/Spark_Attack
+  Guid:
+    Data1: -659130488
+    Data2: 1277077235
+    Data3: -1899583848
+    Data4: 1717123457
+  Banks:
+  - {fileID: -4975386496363853085}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 625

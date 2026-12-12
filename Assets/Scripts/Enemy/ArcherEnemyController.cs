@@ -33,6 +33,10 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
     [Header("Health")] 
     public int health;
     public int maxhealth;
+
+    [Header("Audio")]
+    public FMODUnity.EventReference f_attack;
+    public FMODUnity.EventReference f_damage;
     #endregion
   
     public enum States
@@ -149,8 +153,10 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
 
     private void AttackState()
     {
+        _animator.SetBool("Attacking", true);
         if (_attackIntervalCounter < Time.time)
         {
+            FMODUnity.RuntimeManager.PlayOneShotAttached(f_attack, gameObject);
             _attackIntervalCounter = Time.time + attackInterval;
             
             var projectileClone = Instantiate(archerProjectile, transform.position, Quaternion.identity);
@@ -162,6 +168,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
             PRB.transform.rotation = Quaternion.Euler(0, 0, angle);
             
             Destroy(projectileClone, 4f);
+            _animator.SetBool("Attacking", false);
         }
         
         
@@ -170,11 +177,13 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         {
             _agent.enabled = true;
             _state = States.Follow;
+            _animator.SetBool("Attacking", false);
         }
         else if (Vector2.Distance(targetTrue.position, transform.position) < fleeRange)
         {
             _agent.enabled = true;
             _state = States.Flee;
+            _animator.SetBool("Attacking", false);
         }
        
         #endregion
