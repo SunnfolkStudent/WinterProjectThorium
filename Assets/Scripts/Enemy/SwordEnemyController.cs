@@ -205,7 +205,7 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
         FMODUnity.RuntimeManager.PlayOneShotAttached(f_damage, gameObject);
         if (health <= 0)
         {
-            Destroy(this.gameObject);
+            StartCoroutine(Death());
         }
     }
 
@@ -229,6 +229,14 @@ public class SwordEnemyController : MonoBehaviour, IDamageable
         var directionNormalized = _trueDir.normalized;
         _animator.SetFloat("X", directionNormalized.x);
         _animator.SetFloat("Y", directionNormalized.y);
+    }
+    
+    private IEnumerator Death()
+    {
+        _animator.Play("Death");
+        yield return new WaitForSeconds(0.2f);
+        Destroy(gameObject);
+        
     }
 
     private void OnDrawGizmos()

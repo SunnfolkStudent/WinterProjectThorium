@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -230,7 +231,7 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         health -= damage;
         if (health <= 0)
         {
-            Destroy(gameObject);
+            StartCoroutine(Death());
         }
     }
     
@@ -254,6 +255,14 @@ public class ArcherEnemyController : MonoBehaviour, IDamageable
         var directionNormalized = _trueDir.normalized;
         _animator.SetFloat("X", directionNormalized.x);
         _animator.SetFloat("Y", directionNormalized.y);
+    }
+
+    private IEnumerator Death()
+    {
+        _animator.Play("Death");
+        yield return new WaitForSeconds(0.2f);
+        Destroy(gameObject);
+        
     }
     
     private void OnDrawGizmos()
