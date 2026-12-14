@@ -6301,6 +6301,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1409960547}
     m_Modifications:
+    - target: {fileID: 217160858802510733, guid: f2fa1200bbbcf0f49ba2a228ad152f64, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6517180327559846800, guid: f2fa1200bbbcf0f49ba2a228ad152f64, type: 3}
       propertyPath: m_Name
       value: Monolith (1)
@@ -16012,6 +16016,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1409960547}
     m_Modifications:
+    - target: {fileID: 217160858802510733, guid: f2fa1200bbbcf0f49ba2a228ad152f64, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6517180327559846800, guid: f2fa1200bbbcf0f49ba2a228ad152f64, type: 3}
       propertyPath: m_Name
       value: Monolith (2)
@@ -21657,6 +21665,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1409960547}
     m_Modifications:
+    - target: {fileID: 217160858802510733, guid: f2fa1200bbbcf0f49ba2a228ad152f64, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6517180327559846800, guid: f2fa1200bbbcf0f49ba2a228ad152f64, type: 3}
       propertyPath: m_Name
       value: Monolith
