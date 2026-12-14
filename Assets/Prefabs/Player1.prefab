@@ -430,8 +430,6 @@ GameObject:
   - component: {fileID: 4624262465286551164}
   - component: {fileID: 1710072035609399409}
   - component: {fileID: 3736624708468664019}
-  - component: {fileID: 827489373548383003}
-  - component: {fileID: 7736674062847826021}
   - component: {fileID: 1897107719868957876}
   m_Layer: 0
   m_Name: Player1
@@ -847,50 +845,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   padding: 3
---- !u!114 &827489373548383003
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4495585090055563451}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61345c53eed047c4f93223fd8b858e12, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Healing.PlayerHealth
-  health: 0
-  maxHealth: 4
-  f_damage:
-    Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  healingProperty: 2
---- !u!114 &7736674062847826021
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4495585090055563451}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61345c53eed047c4f93223fd8b858e12, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Healing.PlayerHealth
-  health: 0
-  maxHealth: 4
-  f_damage:
-    Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  healingProperty: 2
 --- !u!114 &1897107719868957876
 MonoBehaviour:
   m_ObjectHideFlags: 0

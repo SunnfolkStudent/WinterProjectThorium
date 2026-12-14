@@ -13,7 +13,7 @@ namespace Player
 
         public new void OnTriggerStay2D(Collider2D collision)
         {
-            if ((CompareTag("Monolith")) && Keyboard.current.leftShiftKey.isPressed)
+            if (CompareTag("Monolith") && (Keyboard.current.enterKey.wasPressedThisFrame || Gamepad.current.buttonWest.wasPressedThisFrame))
             { 
                 Debug.Log("monolith script triggered"); 
                 
