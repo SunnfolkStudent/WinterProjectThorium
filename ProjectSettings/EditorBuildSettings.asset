@@ -14,7 +14,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Tester(Jonas).unity
     guid: 31b3d5255a45fba478f74c715604d52d
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/MenuScenes/PauseScreen.unity
     guid: 860f3045866e7f04b8a4bb58641cd162
   - enabled: 1

@@ -1276,6 +1276,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: PauseMenuObject
       objectReference: {fileID: 0}
+    - target: {fileID: 5473147164545559598, guid: c3cfc98a68ac71549a3be425790d1dfa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7930966997266943224, guid: c3cfc98a68ac71549a3be425790d1dfa, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5866,7 +5874,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 9.441448, y: 9.655001, z: -10}
+  m_LocalPosition: {x: 9.444707, y: 9.655001, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
