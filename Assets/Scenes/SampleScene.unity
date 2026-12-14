@@ -5938,7 +5938,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.081571, y: 7.355, z: -10}
+  m_LocalPosition: {x: 13.088593, y: 7.355, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10656,7 +10656,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3494320812823128561, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 25.851505
+      value: 26.301704
       objectReference: {fileID: 0}
     - target: {fileID: 3494320812823128561, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
@@ -10665,7 +10665,7 @@ PrefabInstance:
     - target: {fileID: 5326227737082333644, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 5536017447076905234, guid: a136ddd9a80ddb84fa67efc83bd85354, type: 3}
+      objectReference: {fileID: 5536017447076905234, guid: 329c31d8320a5ce44a773680b21eceb5, type: 3}
     - target: {fileID: 5326227737082333644, guid: 4d3ddca8633955043bf6f94bdbde391c, type: 3}
       propertyPath: m_SortingOrder
       value: -2
