@@ -411,7 +411,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639328481936206778
+  lastModified: 639328514477662559
   FileSizes:
   - Name: 
     Value: 1758
@@ -640,7 +640,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4090815878759982466}
   cacheVersion: 131861
-  cacheTime: 639328481936206778
+  cacheTime: 639328514477662559
   SerializableEventsDict:
   - key: event:/Enemys/Executioners/Arrow/Spot
     index: 0
@@ -1154,7 +1154,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639328481936177493
+  lastModified: 639328514477586100
   FileSizes: []
   Exists: 1
 --- !u!114 &9034523421275630042
