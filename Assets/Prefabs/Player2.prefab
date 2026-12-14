@@ -145,8 +145,6 @@ GameObject:
   - component: {fileID: 6256439347373595007}
   - component: {fileID: 3788100576708704691}
   - component: {fileID: 2591998564381521377}
-  - component: {fileID: 8146626542133617100}
-  - component: {fileID: 2825186295978160442}
   - component: {fileID: 781575985803236906}
   m_Layer: 0
   m_Name: Player2
@@ -583,32 +581,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClampPlayerCam
   padding: 3
---- !u!114 &8146626542133617100
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2154046741641281306}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b84de1d1eb1efda449f0cb759b2ff1b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ClampPlayerCam
-  padding: 1
---- !u!114 &2825186295978160442
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2154046741641281306}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b84de1d1eb1efda449f0cb759b2ff1b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ClampPlayerCam
-  padding: 1
 --- !u!114 &781575985803236906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -775,7 +747,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e89b1a1ba866bff499f2ca84ddf9bd8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageScript
-  damage: 3
+  damage: 1
   f_fireball:
     Guid:
       Data1: 0
