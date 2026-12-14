@@ -139,14 +139,14 @@ MonoBehaviour:
   target2: {fileID: 0}
   targetTrue: {fileID: 0}
   _canMove: 1
-  followRange: 75
-  attackRange: 40
-  fleeRange: 15
-  attackInterval: 1
+  followRange: 40
+  attackRange: 20
+  fleeRange: 5
+  attackInterval: 1.5
   archerProjectile: {fileID: 719703045242365937, guid: b718df02399ea784395f68fabb0a028a, type: 3}
   projectileSpeed: 0.75
   health: 0
-  maxhealth: 1
+  maxhealth: 3
   f_attack:
     Guid:
       Data1: -305130129
