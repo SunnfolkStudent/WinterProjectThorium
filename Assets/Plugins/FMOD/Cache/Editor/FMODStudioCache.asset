@@ -411,7 +411,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639328514477662559
+  lastModified: 639328553375732858
   FileSizes:
   - Name: 
     Value: 1758
@@ -640,7 +640,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4090815878759982466}
   cacheVersion: 131861
-  cacheTime: 639328514477662559
+  cacheTime: 639328553375732858
   SerializableEventsDict:
   - key: event:/Enemys/Executioners/Arrow/Spot
     index: 0
@@ -680,6 +680,8 @@ MonoBehaviour:
     index: 17
   - key: event:/Dragons/Buck/Attack/Headbutt
     index: 18
+  - key: event:/Menu/Cut_Scene
+    index: 19
 --- !u!114 &427595289285021567
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1154,7 +1156,7 @@ MonoBehaviour:
   Path: Assets/MusicAndSFX/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639328514477586100
+  lastModified: 639328553375682768
   FileSizes: []
   Exists: 1
 --- !u!114 &9034523421275630042

@@ -10,6 +10,7 @@ namespace Healing
     {
         public int health;
         public int maxHealth;
+        public Animator _animator;
 
         public FMODUnity.EventReference f_damage;
         
@@ -17,7 +18,9 @@ namespace Healing
 
 
         private void Start()
-        { health = maxHealth; }
+        {
+            health = maxHealth;
+        }
 
         public void TakeDamage(int damage)
         { 
@@ -32,11 +35,10 @@ namespace Healing
 
         IEnumerator DeathAnimation()
         {
-            //Play Death Animation
-            yield return new WaitForSeconds(1); //length of animation
+            _animator.Play("Death");
+            yield return new WaitForSeconds(0.5f); //length of animation
             print("Player is dead");
             transform.parent.parent.gameObject.SetActive(false); 
-            
         }
 
 
